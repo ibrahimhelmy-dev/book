@@ -191,6 +191,32 @@
   line-height: 1.9;
 }
 
+/*
+ * Phones (< 640px): let the explanation and content use nearly the full screen width.
+ * Unlayered rules beat Tailwind's layered utilities; `sm:` variants only apply at ≥ 640px,
+ * so tablets and desktop keep their spacing. Buttons and links keep their own padding.
+ */
+@media (max-width: 639.98px) {
+  main :is(.p-3, .p-4, .p-5, .p-6, .p-7, .p-8, .p-10, .p-12):not(button, a) {
+    padding: 0.5rem;
+  }
+  main :is(.px-3, .px-4, .px-5, .px-6, .px-8, .px-10):not(button, a) {
+    padding-inline: 0.375rem;
+  }
+  main :is(.py-6, .py-8, .py-10, .py-12, .py-16):not(button, a) {
+    padding-block: 0.75rem;
+  }
+  main :is(.mx-2, .mx-3, .mx-4, .mx-6) {
+    margin-inline: 0;
+  }
+  main :is(.my-4, .my-6, .my-8) {
+    margin-block: 0.5rem;
+  }
+  main :is(.rounded-2xl, .rounded-3xl) {
+    border-radius: 0.75rem;
+  }
+}
+
 /* Print Styles for Official Exam Booklets and Answer Sheets */
 @media print {
   body {

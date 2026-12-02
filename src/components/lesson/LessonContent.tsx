@@ -482,7 +482,7 @@ export function LessonContent({ lesson, quiz }: Props) {
   const isQuizMode = activeTab === "quiz";
 
   return (
-    <article className={`max-w-5xl mx-auto w-full max-w-full overflow-x-clip min-w-0 ${isQuizMode ? "px-3 sm:px-4 py-3 sm:py-8" : "px-4 py-8"}`}>
+    <article className={`max-w-5xl mx-auto w-full max-w-full overflow-x-clip min-w-0 px-1 sm:px-4 py-2 sm:py-8`}>
       {/* Lesson header (title, intro, objectives) — only on the lesson view; the questions view stays minimal */}
       {!isQuizMode && (
         <LessonHeader
