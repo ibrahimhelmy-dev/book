@@ -15,14 +15,56 @@ interface Props {
   simulators?: SimulatorMeta[];
 }
 
+/**
+ * يعرض نصًا من سطور. تنسيق خفيف:
+ *  `## عنوان`  عنوان فرعي
+ *  `- نص`      نقطة
+ *  `> نص`      جملة للتكرار والحفظ («كرر معايا»)
+ *  أي سطر آخر  فقرة عادية
+ */
 function Paragraphs({ text, className }: { text: string; className?: string }) {
-  return (
-    <div className={`space-y-2 ${className || ""}`}>
-      {text.split("\n").map((line, i) => (
-        <p key={i}>{line}</p>
-      ))}
-    </div>
-  );
+  const lines = text.split("\n").filter((l) => l.trim().length > 0);
+  const blocks: React.ReactNode[] = [];
+  let bullets: string[] = [];
+  const flushBullets = () => {
+    if (bullets.length === 0) return;
+    const items = bullets;
+    bullets = [];
+    blocks.push(
+      <ul key={`ul-${blocks.length}`} className="space-y-1.5 pr-5 list-disc marker:text-indigo-400">
+        {items.map((b, i) => (
+          <li key={i}>{b}</li>
+        ))}
+      </ul>
+    );
+  };
+  lines.forEach((line) => {
+    if (line.startsWith("- ")) {
+      bullets.push(line.slice(2));
+      return;
+    }
+    flushBullets();
+    if (line.startsWith("## ")) {
+      blocks.push(
+        <h3 key={`h-${blocks.length}`} className="pt-2 text-sm sm:text-base font-black text-indigo-200">
+          {line.slice(3)}
+        </h3>
+      );
+    } else if (line.startsWith("> ")) {
+      blocks.push(
+        <p
+          key={`q-${blocks.length}`}
+          className="rounded-xl border-r-4 border-indigo-400 bg-indigo-500/10 px-3 py-2 font-bold text-indigo-100"
+        >
+          {line.slice(2)}
+        </p>
+      );
+    } else {
+      blocks.push(<p key={`p-${blocks.length}`}>{line}</p>);
+    }
+  });
+  flushBullets();
+  return <div className={`space-y-2.5 ${className || ""}`}>{blocks}</div>;
 }
 
 /** علامة توضح أن المحتوى شرح إضافي وليس نص الكتاب */
