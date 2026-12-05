@@ -239,7 +239,7 @@ export function Navbar({ catalog }: { catalog: NavCatalog }) {
               <button
                 type="button"
                 onClick={() => setIsOfflinePackModalOpen(true)}
-                className={`relative sm:hidden p-2 rounded-lg border transition-colors cursor-pointer ${
+                className={`relative sm:hidden shrink-0 px-2 py-1.5 rounded-lg border transition-colors cursor-pointer flex items-center gap-1 text-[11px] font-bold whitespace-nowrap ${
                   isOfflinePackStale
                     ? "bg-amber-500/20 border-amber-500/50 text-amber-300"
                     : isOfflinePackReady
@@ -250,6 +250,9 @@ export function Navbar({ catalog }: { catalog: NavCatalog }) {
                 aria-label={isOfflinePackStale ? "تحديث متاح للنسخة المحفوظة محلياً" : "تحميل المنهج بدون إنترنت"}
               >
                 {isOfflinePackStale ? <RefreshCw className="w-4 h-4" /> : <DownloadCloud className="w-4 h-4" />}
+                <span aria-hidden="true">
+                  {isOfflinePackStale ? "تحديث" : isOfflinePackReady ? "محفوظ ✓" : "بدون نت"}
+                </span>
                 {isOfflinePackStale && (
                   <span className="absolute -top-1 -left-1 flex h-2.5 w-2.5" aria-hidden="true">
                     <span className="absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75 animate-ping" />

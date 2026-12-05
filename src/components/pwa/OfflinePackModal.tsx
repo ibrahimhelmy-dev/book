@@ -37,8 +37,15 @@ interface Props {
   onClose: () => void;
 }
 
-/** Inactivity timeout while waiting for service-worker progress messages. */
-const WATCHDOG_MS = 35000;
+/**
+ * Urls per service-worker message. Small batches keep each service-worker event short: mobile
+ * browsers stop a worker busy with one long event, which left a pack half downloaded.
+ */
+const BATCH_SIZE = 24;
+/** Inactivity timeout for one batch; the next batch wakes a stopped service worker up again. */
+const WATCHDOG_MS = 20000;
+/** Parallel fetches when no service worker controls the page yet. */
+const DIRECT_CONCURRENCY = 6;
 
 const formatMB = (bytes: number) => `${(bytes / (1024 * 1024)).toFixed(bytes < 10 * 1024 * 1024 ? 2 : 1)} MB`;
 
@@ -58,13 +65,13 @@ function cacheKeysFor(url: string): string[] {
   return [full];
 }
 
-async function responseSize(resp: Response): Promise<number> {
-  const len = Number(resp.headers.get("content-length"));
-  if (Number.isFinite(len) && len > 0) return len;
+/** Keeps the phone screen on while a pack downloads (a locked screen freezes the page). */
+async function requestWakeLock(): Promise<{ release: () => Promise<void> } | null> {
   try {
-    return (await resp.blob()).size;
+    const wl = (navigator as any).wakeLock;
+    return wl ? await wl.request("screen") : null;
   } catch {
-    return 0;
+    return null;
   }
 }
 
@@ -80,6 +87,7 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
 
   const busyRef = useRef(false);
   const cleanupRef = useRef<(() => void) | null>(null);
+  const unmountedRef = useRef(false);
   const packTitle = `${part.bookTitle} — ${part.partShortTitle}`;
 
   const loadList = useCallback(async (): Promise<OfflinePackList | null> => {
@@ -107,44 +115,42 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
     loadList().then(checkStatus);
   }, [isOpen, checkStatus, loadList]);
 
-  // Detach service-worker listeners / timers if the modal unmounts mid-download
-  useEffect(() => () => cleanupRef.current?.(), []);
+  // Detach service-worker listeners / timers and stop sending batches if the modal unmounts mid-download
+  useEffect(() => {
+    unmountedRef.current = false;
+    return () => {
+      unmountedRef.current = true;
+      cleanupRef.current?.();
+    };
+  }, []);
 
-  // Physical integrity audit: every listed url must be in this part's pack cache
-  const performIntegrityAudit = async (requiredUrls: string[]) => {
-    const missingUrls: string[] = [];
-    let sizeBytes = 0;
+  /**
+   * Physical integrity audit: every listed url must be in this part's pack cache. The cache's key
+   * list is read once (the service worker only stores 200 responses); matching url by url with
+   * `ignoreSearch` scans the whole cache each time and took minutes on a phone.
+   */
+  const findMissing = async (requiredUrls: string[]): Promise<string[]> => {
     try {
       const cache = await caches.open(packCacheName(part.key));
-      for (const url of requiredUrls) {
-        let match: Response | undefined;
-        for (const key of cacheKeysFor(url)) {
-          match = await cache.match(key, { ignoreSearch: true });
-          if (match) break;
-        }
-        if (match && match.status === 200) {
-          sizeBytes += await responseSize(match);
-        } else {
-          missingUrls.push(url);
-        }
-      }
+      const keys = new Set((await cache.keys()).map((req) => req.url));
+      return requiredUrls.filter((url) => !cacheKeysFor(url).some((key) => keys.has(key)));
     } catch (e) {
       console.warn("CacheStorage verification error:", e);
-      return { ok: false, missingUrls: requiredUrls, sizeBytes: 0 };
+      return requiredUrls;
     }
-    return { ok: missingUrls.length === 0, missingUrls, sizeBytes };
   };
 
   // Audit and finalize: ONLY save the pack record if every listed file is physically present
-  const runFinalVerification = async (list: OfflinePackList, allRequiredUrls: string[], reportedFailed: string[] = []) => {
+  const runFinalVerification = async (list: OfflinePackList, allRequiredUrls: string[], onVerified?: () => void) => {
     setStatus("verifying");
     setCurrentStep("🔍 جاري التحقق النهائي من سلامة واكتمال كافة الملفات محلياً...");
     setProgress(95);
 
-    const audit = await performIntegrityAudit(allRequiredUrls);
+    const missing = await findMissing(allRequiredUrls);
     busyRef.current = false;
 
-    if (audit.ok && reportedFailed.length === 0) {
+    if (missing.length === 0) {
+      onVerified?.();
       const rec: OfflinePackRecord = {
         partKey: part.key,
         contentHash: list.contentHash || part.contentHash,
@@ -152,7 +158,7 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
         downloadedAt: new Date().toISOString(),
         fileCount: allRequiredUrls.length,
         counts: list.counts,
-        sizeBytes: audit.sizeBytes || list.bytes,
+        sizeBytes: list.bytes,
       };
       await savePack(rec);
       setRecord(rec);
@@ -162,15 +168,72 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
         checkStatus(list);
       }, 800);
     } else {
-      const missing = Array.from(new Set([...reportedFailed, ...audit.missingUrls]));
       setFailedUrls(missing);
       setStatus("partial_error");
-      setErrorMessage(
-        missing.length > 0
-          ? `لم يكتمل التحميل: فشل تنزيل ${missing.length} مورد من أصل ${allRequiredUrls.length}.`
-          : "لم يكتمل التحميل: تعذر التحقق من اكتمال بعض الملفات محلياً."
-      );
+      setErrorMessage(`لم يكتمل التحميل: فشل تنزيل ${missing.length} مورد من أصل ${allRequiredUrls.length}.`);
     }
+  };
+
+  /** One batch through the controlling service worker; resolves when it reports completion or goes quiet. */
+  const swBatch = (
+    controller: ServiceWorker,
+    urls: string[],
+    runId: string,
+    batchIndex: number,
+    onProgress: (done: number) => void
+  ) =>
+    new Promise<void>((resolve) => {
+      let timer: ReturnType<typeof setTimeout> | null = null;
+      const finish = () => {
+        if (timer) clearTimeout(timer);
+        navigator.serviceWorker.removeEventListener("message", onMessage);
+        cleanupRef.current = null;
+        resolve();
+      };
+      const arm = () => {
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(finish, WATCHDOG_MS);
+      };
+      // A service worker from before batching does not echo runId / batchIndex: accept its messages too
+      const isOurs = (d: any) =>
+        d?.partKey === part.key && (d.runId === undefined || (d.runId === runId && d.batchIndex === batchIndex));
+      function onMessage(event: MessageEvent) {
+        if (!isOurs(event.data)) return;
+        if (event.data.type === "OFFLINE_PACK_PROGRESS") {
+          arm();
+          onProgress(event.data.completed || 0);
+        } else if (event.data.type === "OFFLINE_PACK_COMPLETE") {
+          finish();
+        }
+      }
+      cleanupRef.current?.();
+      cleanupRef.current = finish;
+      navigator.serviceWorker.addEventListener("message", onMessage);
+      arm();
+      controller.postMessage({ type: "CACHE_OFFLINE_PACK", partKey: part.key, urls, runId, batchIndex, prune: false });
+    });
+
+  /** One batch fetched by the page itself (no service worker controls it yet). */
+  const directBatch = async (cache: Cache, urls: string[], onProgress: (done: number) => void) => {
+    let next = 0;
+    let done = 0;
+    const worker = async () => {
+      while (next < urls.length) {
+        const url = urls[next++];
+        try {
+          const resp = await fetch(url, { cache: "no-cache" });
+          if (resp.status === 200) {
+            const [fullKey, noSlashKey] = cacheKeysFor(url);
+            await cache.put(fullKey, resp.clone());
+            if (noSlashKey) await cache.put(noSlashKey, resp.clone());
+          }
+        } catch (e: any) {
+          if (e?.name === "QuotaExceededError") throw e;
+        }
+        onProgress(++done);
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(DIRECT_CONCURRENCY, urls.length) }, worker));
   };
 
   const handleStartDownload = async (urlsToRetry?: string[]) => {
@@ -192,79 +255,60 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
 
     const fullList = list.urls.map((url) => getAssetPath(url));
     const isRetry = !!urlsToRetry && urlsToRetry.length > 0;
-    const targetUrls = isRetry ? urlsToRetry : fullList;
-    const total = targetUrls.length;
-    const stepText = (done: number, ok?: number) =>
-      `تنزيل الصفحات والبيانات والرسوم: ${done} من ${total} مورد${ok !== undefined ? ` (${ok} مكتمل)` : ""}...`;
+    const runId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+    let batchCount = 0;
+    const wakeLock = await requestWakeLock();
+
+    /** Downloads `urls` in batches; progress counts against `total`. */
+    const downloadAll = async (urls: string[], label: string) => {
+      const total = urls.length;
+      let doneBefore = 0;
+      const report = (done: number) => {
+        const overall = Math.min(total, doneBefore + done);
+        setProgress(Math.min(94, Math.round((overall / Math.max(total, 1)) * 94)));
+        setCurrentStep(`${label}: ${overall} من ${total} مورد...`);
+      };
+      report(0);
+      const directCache = "caches" in window ? await caches.open(packCacheName(part.key)) : null;
+      for (let i = 0; i < urls.length; i += BATCH_SIZE) {
+        if (unmountedRef.current) return;
+        const batch = urls.slice(i, i + BATCH_SIZE);
+        const controller = navigator.serviceWorker?.controller;
+        if (controller) {
+          await swBatch(controller, batch, runId, batchCount++, report);
+        } else if (directCache) {
+          await directBatch(directCache, batch, report);
+        }
+        doneBefore += batch.length;
+        report(0);
+      }
+    };
 
     try {
-      const controller = typeof navigator !== "undefined" ? navigator.serviceWorker?.controller : null;
-
-      if (controller) {
-        setCurrentStep(stepText(0, 0));
-        let watchdogTimer: ReturnType<typeof setTimeout> | null = null;
-
-        const cleanup = () => {
-          if (watchdogTimer) clearTimeout(watchdogTimer);
-          navigator.serviceWorker.removeEventListener("message", messageHandler);
-          cleanupRef.current = null;
-        };
-
-        const resetWatchdog = () => {
-          if (watchdogTimer) clearTimeout(watchdogTimer);
-          watchdogTimer = setTimeout(async () => {
-            cleanup();
-            await runFinalVerification(list, fullList);
-          }, WATCHDOG_MS);
-        };
-
-        const messageHandler = async (event: MessageEvent) => {
-          if (event.data?.partKey !== part.key) return;
-          if (event.data.type === "OFFLINE_PACK_PROGRESS") {
-            resetWatchdog();
-            const done = event.data.completed || 0;
-            setProgress(Math.min(94, Math.round((done / Math.max(total, 1)) * 94)));
-            setCurrentStep(stepText(done, event.data.successful || 0));
-          } else if (event.data.type === "OFFLINE_PACK_COMPLETE") {
-            cleanup();
-            await runFinalVerification(list, fullList, event.data.failedUrls || []);
-          }
-        };
-
-        cleanupRef.current?.();
-        cleanupRef.current = cleanup;
-        navigator.serviceWorker.addEventListener("message", messageHandler);
-        resetWatchdog();
-        controller.postMessage({ type: "CACHE_OFFLINE_PACK", partKey: part.key, urls: targetUrls, prune: !isRetry });
-      } else if (typeof window !== "undefined" && "caches" in window) {
-        // Direct CacheStorage fallback (no controlling service worker yet)
-        const cache = await caches.open(packCacheName(part.key));
-        const directFailed: string[] = [];
-        let completed = 0;
-
-        for (const url of targetUrls) {
-          try {
-            const resp = await fetch(url, { cache: "no-cache" });
-            if (resp && resp.status === 200) {
-              const [fullKey, noSlashKey] = cacheKeysFor(url);
-              await cache.put(fullKey, resp.clone());
-              if (noSlashKey) await cache.put(noSlashKey, resp.clone());
-            } else {
-              directFailed.push(url);
-            }
-          } catch (e: any) {
-            if (e?.name === "QuotaExceededError") throw e;
-            directFailed.push(url);
-          }
-          completed++;
-          setProgress(Math.min(94, Math.round((completed / Math.max(total, 1)) * 94)));
-          setCurrentStep(stepText(completed));
-        }
-
-        await runFinalVerification(list, fullList, directFailed);
-      } else {
+      if (!("caches" in window)) {
         await runFinalVerification(list, fullList);
+        return;
       }
+
+      await downloadAll(urlsToRetry && urlsToRetry.length > 0 ? urlsToRetry : fullList, "تنزيل الصفحات والبيانات والرسوم");
+      // One automatic second pass over whatever did not land (a dropped request, a stopped worker)
+      const missing = await findMissing(fullList);
+      if (missing.length > 0 && !unmountedRef.current) {
+        await downloadAll(missing, "إعادة تنزيل الملفات المتبقية");
+      }
+      if (unmountedRef.current) return;
+
+      await runFinalVerification(list, fullList, () => {
+        // Full download verified: drop the previous build's files from the pack cache
+        if (!isRetry) {
+          navigator.serviceWorker?.controller?.postMessage({
+            type: "FINISH_OFFLINE_PACK",
+            partKey: part.key,
+            runId,
+            batchCount,
+          });
+        }
+      });
     } catch (error: any) {
       console.error("Failed to download offline pack:", error);
       busyRef.current = false;
@@ -275,6 +319,9 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
         setStatus("partial_error");
         setErrorMessage("حدث انقطاع في الشبكة أثناء تنزيل بعض الملفات. يمكنك إعادة المحاولة.");
       }
+    } finally {
+      busyRef.current = false;
+      wakeLock?.release().catch(() => {});
     }
   };
 

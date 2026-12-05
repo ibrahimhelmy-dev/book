@@ -297,9 +297,18 @@ self.addEventListener('message', (event) => {
   }
 
   if (event.data && event.data.type === 'CACHE_OFFLINE_PACK') {
-    const { partKey } = event.data;
+    const { partKey, runId, batchIndex } = event.data;
     if (!partKey) return;
-    event.waitUntil(cacheOfflinePack(partKey, event.data.urls || [], !!event.data.prune, event.source));
+    event.waitUntil(
+      cacheOfflinePack(partKey, event.data.urls || [], !!event.data.prune, event.source, runId, batchIndex)
+    );
+    return;
+  }
+
+  if (event.data && event.data.type === 'FINISH_OFFLINE_PACK') {
+    const { partKey, runId, batchCount } = event.data;
+    if (!partKey || !runId) return;
+    event.waitUntil(finishOfflinePack(partKey, runId, batchCount, event.source));
     return;
   }
 
@@ -318,21 +327,58 @@ self.addEventListener('message', (event) => {
 });
 
 /**
- * Download every url of one part's offline pack into its own cache. `urls` are already
- * basePath-prefixed by the client. Page HTML is also scanned for `/_next/static/` chunks.
- * With `prune`, entries not written by this run are removed afterwards (only on full success),
- * so updating a pack does not leave the previous build's files behind.
+ * Batched downloads: the client sends a pack in small CACHE_OFFLINE_PACK batches that share a `runId`,
+ * so no single event outlives the browser's service-worker time limit (mobile browsers stop a worker
+ * busy with one long event, which used to leave the pack half downloaded). The keys written by every
+ * batch of a run are remembered here; FINISH_OFFLINE_PACK prunes the rest of the cache, but only if
+ * this worker saw every batch of the run (a restarted worker has lost the earlier batches' keys).
  */
-async function cacheOfflinePack(partKey, urlsToCache, prune, sourceClient) {
+const packRuns = new Map();
+
+function packRun(partKey, runId) {
+  const id = `${partKey}::${runId}`;
+  if (!packRuns.has(id)) packRuns.set(id, { writtenKeys: new Set(), cachedChunks: new Set(), batches: new Set() });
+  return packRuns.get(id);
+}
+
+async function finishOfflinePack(partKey, runId, batchCount, sourceClient) {
+  const id = `${partKey}::${runId}`;
+  const run = packRuns.get(id);
+  packRuns.delete(id);
+  let pruned = false;
+  if (run && typeof batchCount === 'number' && run.batches.size === batchCount) {
+    try {
+      const cache = await caches.open(packCacheName(partKey));
+      const requests = await cache.keys();
+      await Promise.all(requests.filter((req) => !run.writtenKeys.has(req.url)).map((req) => cache.delete(req)));
+      pruned = true;
+    } catch (pruneErr) {
+      console.warn('Offline pack prune warning:', pruneErr);
+    }
+  }
+  if (sourceClient && sourceClient.postMessage) {
+    sourceClient.postMessage({ type: 'OFFLINE_PACK_FINISHED', partKey, runId, pruned });
+  }
+}
+
+/**
+ * Download urls of one part's offline pack into its own cache. `urls` are already
+ * basePath-prefixed by the client. Page HTML is also scanned for `/_next/static/` chunks.
+ * Without a `runId` (one message for the whole pack) and with `prune`, entries not written by
+ * this call are removed afterwards (only on full success), so updating a pack does not leave the
+ * previous build's files behind. Batched runs prune in finishOfflinePack instead.
+ */
+async function cacheOfflinePack(partKey, urlsToCache, prune, sourceClient, runId, batchIndex) {
   const post = (msg) => {
-    if (sourceClient && sourceClient.postMessage) sourceClient.postMessage({ ...msg, partKey });
+    if (sourceClient && sourceClient.postMessage) sourceClient.postMessage({ ...msg, partKey, runId, batchIndex });
   };
 
+  const run = runId ? packRun(partKey, runId) : null;
   const cache = await caches.open(packCacheName(partKey));
   const total = urlsToCache.length;
   const failedUrls = [];
-  const writtenKeys = new Set();
-  const cachedChunks = new Set();
+  const writtenKeys = run ? run.writtenKeys : new Set();
+  const cachedChunks = run ? run.cachedChunks : new Set();
   let successful = 0;
 
   const put = async (key, response) => {
@@ -405,7 +451,9 @@ async function cacheOfflinePack(partKey, urlsToCache, prune, sourceClient) {
   };
   await Promise.all(Array.from({ length: Math.min(PACK_FETCH_CONCURRENCY, total) }, worker));
 
-  if (prune && failedUrls.length === 0) {
+  if (run && typeof batchIndex === 'number') run.batches.add(batchIndex);
+
+  if (!run && prune && failedUrls.length === 0) {
     try {
       const requests = await cache.keys();
       await Promise.all(requests.filter((req) => !writtenKeys.has(req.url)).map((req) => cache.delete(req)));
