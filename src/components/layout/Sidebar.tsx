@@ -22,6 +22,8 @@ import { usePWA } from "@/context/PWAContext";
 import { lessonHref } from "@/content/paths";
 import { usePart } from "./PartProvider";
 import { UnitBankLink } from "@/components/common/UnitBankLink";
+import { unitBankCount } from "@/lib/unit-bank";
+import { UnitReviewLink } from "@/components/common/UnitReviewLink";
 
 export function Sidebar() {
   const pathname = usePathname();
@@ -248,13 +250,13 @@ export function Sidebar() {
                     </div>
                     {isExpanded ? <ChevronUp className="w-3.5 h-3.5 text-slate-400" /> : <ChevronDown className="w-3.5 h-3.5 text-slate-400" />}
                   </button>
-                  {part.deepQuestionCounts[`${chapter.number}-review`] > 0 && (
+                  {unitBankCount(part, chapter) > 0 && (
                     <div className="pl-2.5">
                       <UnitBankLink
                         partKey={part.key}
                         chapterId={chapter.id}
                         chapterNumber={chapter.number}
-                        count={part.deepQuestionCounts[`${chapter.number}-review`]}
+                        count={unitBankCount(part, chapter)}
                         iconOnly
                       />
                     </div>
@@ -289,6 +291,9 @@ export function Sidebar() {
                           </Link>
                         );
                       })}
+                      {(part.unitReviewCounts?.[chapter.id] ?? 0) > 0 && (
+                        <UnitReviewLink partKey={part.key} chapterId={chapter.id} chapterNumber={chapter.number} pathname={pathname} />
+                      )}
                     </div>
                   )}
                 </div>

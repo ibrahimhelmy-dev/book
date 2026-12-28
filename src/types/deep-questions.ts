@@ -95,4 +95,6 @@ export interface DeepChallengingQuestion {
   };
   validation?: DeepQuestionValidation;
   sourceBlockIds?: string[];
+  /** Set at runtime on a unit review's questions: the link between lessons they practise. */
+  linkId?: string;
 }

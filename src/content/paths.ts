@@ -29,6 +29,11 @@ export function chapterHref(key: PartKey, chapterId: string): string {
   return partHref(key, `chapters/${chapterId}`);
 }
 
+/** The one-page unit review (no lesson uses the slug "review"). */
+export function unitReviewHref(key: PartKey, chapterId: string): string {
+  return partHref(key, `chapters/${chapterId}/review`);
+}
+
 export function lessonHref(key: PartKey, chapterId: string, lessonSlug: string): string {
   return partHref(key, `chapters/${chapterId}/${lessonSlug}`);
 }

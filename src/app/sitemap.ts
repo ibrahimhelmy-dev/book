@@ -10,6 +10,7 @@ import {
   listParts,
   partHref,
   storylineHref,
+  unitReviewHref,
 } from "@/content";
 import { absoluteUrl } from "@/lib/site";
 
@@ -38,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       entry(partHref(part.key, "simulators"), 0.8),
       ...manifest.chapters.flatMap((ch) => [
         entry(chapterHref(part.key, ch.id), 0.8),
+        ...(manifest.unitReviewCounts?.[ch.id] ? [entry(unitReviewHref(part.key, ch.id), 0.8)] : []),
         ...ch.lessons.map((l) => entry(lessonHref(part.key, ch.id, l.slug), 0.9, "weekly")),
         ...ch.lessons.filter((l) => storylines.has(l.id)).map((l) => entry(storylineHref(part.key, ch.id, l.slug), 0.7)),
       ]),

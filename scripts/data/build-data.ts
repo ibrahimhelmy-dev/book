@@ -14,6 +14,8 @@
  *     deep/<lessonKey>.json          authored deep questions ("1-1", "1-review")
  *     practice/<lessonKey>.json      deep questions converted to strict 4-option practice items
  *     traps/<chapterId>.json         «تركات الامتحان» (authored trap MCQs per chapter)
+ *     unit-reviews/<chapterId>.json            one-page unit review linking the chapter's lessons
+ *     unit-reviews/<chapterId>-questions.json  its 60 cross-lesson questions (fetched on demand)
  *     exams-index.json               counts for the exams page
  *     glossary.json  acronyms.json  simulators.json  search-lessons.json
  *     storylines/<lessonId>.json
@@ -28,6 +30,7 @@ import crypto from "crypto";
 import { listParts, getSources, readCatalog } from "../sources-config.mjs";
 import { enrichDeepQuestions } from "../../src/lib/practice";
 import { convertTrapQuestions, type RawTrapQuestion, type TrapQuestion } from "../../src/lib/traps";
+import { auditUnitReview, isolateLessonNumbers } from "../../src/lib/unit-review";
 import type { Chapter, Lesson, GlossaryTerm, AcronymTerm, SimulatorMeta, BookStats, QuestionItem } from "../../src/types";
 import type {
   Catalog,
@@ -42,6 +45,7 @@ import type { OfficialLessonAssessments } from "../../src/types/assessments";
 import type { DeepChallengingQuestion } from "../../src/types/deep-questions";
 import type { LessonStoryline } from "../../src/types/storyline";
 import type { EnglishLesson, EnglishLessonSource } from "../../src/types/english";
+import type { UnitReview } from "../../src/types/unit-review";
 import type { PresentationDeck, PresentationPlan } from "../../src/types/presentation";
 import { auditPresentationPlan, buildPresentationDeck, draftPresentationPlan } from "../../src/lib/presentation";
 import { buildBookHint, type HintConcept } from "../../src/lib/hints";
@@ -124,6 +128,23 @@ function readTrapQuestions(trapDir: string, chapters: Chapter[]): [Chapter, Trap
   const unknown = fs.readdirSync(trapDir).filter((f) => !chapters.some((c) => f === `${c.id}.json`));
   if (unknown.length) throw new Error(`${trapDir}: files for unknown chapters: ${unknown.join(", ")}`);
   return result;
+}
+
+/** authored/unit-reviews/<chapterId>/{review,questions}.json → audited reviews, in chapter order. */
+function readUnitReviews(key: string, dir: string, chapters: Chapter[]): { review: UnitReview; questions: DeepChallengingQuestion[] }[] {
+  if (!fs.existsSync(dir)) return [];
+  const unknown = fs.readdirSync(dir).filter((d) => !chapters.some((c) => c.id === d));
+  if (unknown.length) throw new Error(`${key}: unit reviews for unknown chapters: ${unknown.join(", ")}`);
+  return chapters
+    .filter((c) => fs.existsSync(path.join(dir, c.id)))
+    .map((chapter) => {
+      const read = <T,>(name: string) => JSON.parse(fs.readFileSync(path.join(dir, chapter.id, name), "utf8")) as T;
+      const review = read<UnitReview>("review.json");
+      const questions = read<DeepChallengingQuestion[]>("questions.json");
+      const errors = auditUnitReview(review, questions, chapter);
+      if (errors.length) throw new Error(`${key}: invalid unit review of ${chapter.id}\n  ${errors.join("\n  ")}`);
+      return { review, questions };
+    });
 }
 
 function readDeepQuestions(deepDir: string, chapters: Chapter[]): Record<string, DeepChallengingQuestion[]> {
@@ -334,6 +355,8 @@ function buildPart(entry: { key: string; grade: any; book: any; part: any }): Pa
   const simulators = readJson<SimulatorMeta[]>(sources.simulatorsFile, []);
   const deepByKey = readDeepQuestions(sources.deepQuestionsDir, chapters);
   const lessonsById = new Map<string, Lesson>(chapters.flatMap((c) => c.lessons.map((l) => [l.id, l] as const)));
+  // Before the merges below: quotes are checked against the book's text only, not authored answers.
+  const unitReviews = readUnitReviews(key, sources.unitReviewsDir, chapters);
   mergeEngineerAnswers(key, sources.engineerAnswersFile, lessonsById);
   mergeChallengeAnswers(key, sources.challengeAnswersFile, lessonsById);
 
@@ -365,6 +388,14 @@ function buildPart(entry: { key: string; grade: any; book: any; part: any }): Pa
     deepQuestionCounts[lessonKey] = list.length;
     writeJson(`${key}/deep/${lessonKey}.json`, withBookHints(list, conceptsById));
     writeJson(`${key}/practice/${lessonKey}.json`, practice.filter((q) => q.lessonKey === lessonKey));
+  }
+
+  // Unit reviews: the page's content, and its linking questions as a separate on-demand file
+  const unitReviewCounts: Record<string, number> = {};
+  for (const { review, questions } of unitReviews) {
+    unitReviewCounts[review.chapterId] = questions.length;
+    writeJson(`${key}/unit-reviews/${review.chapterId}.json`, isolateLessonNumbers(review));
+    writeJson(`${key}/unit-reviews/${review.chapterId}-questions.json`, isolateLessonNumbers(withBookHints(questions, conceptsById)));
   }
 
   // Companions (official assessments booklet)
@@ -535,6 +566,7 @@ function buildPart(entry: { key: string; grade: any; book: any; part: any }): Pa
     chapters: toNavChapters(chapters),
     companions,
     deepQuestionCounts,
+    unitReviewCounts,
     storylineLessonIds,
     englishLessonIds,
   };

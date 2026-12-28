@@ -5,9 +5,10 @@ import { ClipboardList, ArrowLeft } from "lucide-react";
 import type { Lesson } from "@/types";
 import type { DeepChallengingQuestion } from "@/types/deep-questions";
 import { dataUrl } from "@/content/paths";
-import { useJson } from "@/lib/fetch-json";
+import { useJsonMany } from "@/lib/fetch-json";
 import { integratedSectionId, tagChapterQuestions } from "@/lib/deep-question-kinds";
-import { UNIT_BANK_ANCHOR, UNIT_BANK_OPEN_EVENT, takePendingUnitBank } from "@/components/common/UnitBankLink";
+import { UNIT_BANK_ANCHOR, parseUnitBankHash, tagLinkQuestions, type UnitBankTarget } from "@/lib/unit-bank";
+import { UNIT_BANK_OPEN_EVENT, takePendingUnitBank } from "@/components/common/UnitBankLink";
 import { BankStatus } from "./LessonQuestionBanks";
 import { DeepComprehensionViewer } from "./DeepComprehensionViewer";
 
@@ -18,21 +19,28 @@ export interface ChapterBankLesson {
 }
 
 /**
- * The chapter's review bank (deep/<n>-review.json): every question kind, filtered by lesson.
+ * The chapter's review bank (deep/<n>-review.json): every question kind, filtered by lesson. A unit
+ * with a unit review adds its questions as the kind «ربط الدروس», filtered by link instead.
  * Fetched only after the learner opens it, like the lesson question banks.
  */
 export function ChapterQuestionBank({
   partKey,
   chapterNumber,
+  chapterId,
   lessons,
+  links,
   count,
 }: {
   partKey: string;
   chapterNumber: number;
+  chapterId: string;
   lessons: ChapterBankLesson[];
+  /** The unit review's links between lessons; empty when the unit has no review. */
+  links: { id: string; title: string }[];
   count: number;
 }) {
   const [open, setOpen] = useState(false);
+  const [target, setTarget] = useState<UnitBankTarget | undefined>();
   const rootRef = useRef<HTMLDivElement>(null);
   // Scroll only once the questions are in: before that the page is too short to bring the bank to the top.
   const scrollWhenReady = useRef(false);
@@ -50,12 +58,14 @@ export function ChapterQuestionBank({
   // Opened from the curriculum index icon: a click that navigated here, #unit-bank on arrival,
   // or the open event on this same page (already loaded → just scroll back to it).
   useEffect(() => {
-    const openHere = () => {
+    const openHere = (linkTarget?: UnitBankTarget) => {
       if (loaded.current) return scrollToBank();
+      setTarget(linkTarget);
       scrollWhenReady.current = true;
       setOpen(true);
     };
-    if (takePendingUnitBank(chapterNumber) || window.location.hash === `#${UNIT_BANK_ANCHOR}`) openHere();
+    const request = takePendingUnitBank(chapterNumber) ?? parseUnitBankHash(window.location.hash);
+    if (request) openHere(request.target);
     const onOpen = (e: Event) => {
       if ((e as CustomEvent<number>).detail === chapterNumber) openHere();
     };
@@ -82,7 +92,15 @@ export function ChapterQuestionBank({
   return (
     <div id={UNIT_BANK_ANCHOR} ref={rootRef} className="scroll-mt-20">
       {open ? (
-        <ChapterBankLoader partKey={partKey} chapterNumber={chapterNumber} lesson={pseudoLesson} onReady={handleReady} />
+        <ChapterBankLoader
+          partKey={partKey}
+          chapterNumber={chapterNumber}
+          chapterId={chapterId}
+          lesson={pseudoLesson}
+          links={links}
+          target={target}
+          onReady={handleReady}
+        />
       ) : (
         <button
           type="button"
@@ -96,7 +114,7 @@ export function ChapterQuestionBank({
             <span>
               <span className="block text-base font-black text-white">بنك أسئلة الوحدة ({count} سؤالًا)</span>
               <span className="block text-xs text-slate-400 mt-1">
-                اختيار من متعدد، وصواب وخطأ، وأكمل، ومقالي — أسئلة بمستوى الامتحان على دروس الوحدة كلها
+                اختيار من متعدد، وصواب وخطأ، وأكمل، ومقالي{links.length > 0 && "، وربط الدروس"} — أسئلة بمستوى الامتحان على دروس الوحدة كلها
               </span>
             </span>
           </span>
@@ -110,24 +128,35 @@ export function ChapterQuestionBank({
 function ChapterBankLoader({
   partKey,
   chapterNumber,
+  chapterId,
   lesson,
+  links,
+  target,
   onReady,
 }: {
   partKey: string;
   chapterNumber: number;
+  chapterId: string;
   lesson: Lesson;
+  links: { id: string; title: string }[];
+  target?: UnitBankTarget;
   onReady: () => void;
 }) {
-  const state = useJson<DeepChallengingQuestion[]>(dataUrl(partKey, `deep/${chapterNumber}-review.json`));
+  const state = useJsonMany<DeepChallengingQuestion[]>([
+    dataUrl(partKey, `deep/${chapterNumber}-review.json`),
+    ...(links.length > 0 ? [dataUrl(partKey, `unit-reviews/${chapterId}-questions.json`)] : []),
+  ]);
   useEffect(() => {
     if (state.status === "ready") onReady();
   }, [state.status, onReady]);
   return (
     <BankStatus state={state}>
-      {(questions) => (
+      {([questions, linkQuestions = []]) => (
         <DeepComprehensionViewer
           lesson={lesson}
-          questions={tagChapterQuestions(questions, chapterNumber)}
+          questions={tagChapterQuestions([...questions, ...tagLinkQuestions(linkQuestions)], chapterNumber)}
+          links={links}
+          initialLinkId={target}
           heading={`بنك أسئلة الوحدة ${chapterNumber}`}
           sectionFilterLabel="الدرس"
         />

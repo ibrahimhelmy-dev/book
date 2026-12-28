@@ -1,5 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
+import type { DeepChallengingQuestion } from "../../src/types/deep-questions";
 import {
   essayStatus,
   fillBlankStatus,
@@ -7,7 +8,9 @@ import {
   questionKind,
   splitBlanks,
   tagChapterQuestions,
+  bankKind,
 } from "../../src/lib/deep-question-kinds";
+import { parseUnitBankHash, tagLinkQuestions, unitBankHash } from "../../src/lib/unit-bank";
 
 describe("deep question kinds", () => {
   it("unknown and legacy types are four-option questions", () => {
@@ -46,6 +49,24 @@ describe("deep question kinds", () => {
       tagged.map((q) => q.sourceBlockIds),
       [["lesson-2-2"], ["chapter-2-integrated"], ["lesson-2-3"], ["chapter-2-integrated"]]
     );
+  });
+
+  it("a linking question is its own kind in the bank filter and keeps its link after tagging", () => {
+    const base = { question: "س", options: [], answer: "" } as unknown as DeepChallengingQuestion;
+    const [q] = tagChapterQuestions(
+      tagLinkQuestions([{ ...base, type: "essay", sourceBlockIds: ["link-3"], conceptIds: ["concept-4-1-01", "concept-4-2-01"] }]),
+      4
+    );
+    assert.equal(bankKind(q), "unit_link");
+    assert.equal(questionKind(q), "essay");
+    assert.equal(q.linkId, "link-3");
+    assert.deepEqual(q.sourceBlockIds, ["chapter-4-integrated"]);
+    assert.equal(bankKind({ type: "essay" }), "essay");
+  });
+
+  it("the bank hash round-trips its target", () => {
+    for (const target of [undefined, "all", "link-3"]) assert.deepEqual(parseUnitBankHash(unitBankHash(target)), target ? { target } : {});
+    assert.equal(parseUnitBankHash("#other"), null);
   });
 
   it("fill-blank and essay statuses", () => {

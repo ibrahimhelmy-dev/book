@@ -47,6 +47,9 @@ book-sources/
       authored/  deep-questions/chapter-N/lesson-X-Y.json, simulators.json, storylines/chapter-N.json,
                  committee-questions.json,
                  trap-questions/chapter-N.json  («تركات الامتحان» tab on the exams page; src/lib/traps.ts validates)
+                 unit-reviews/chapter-N/{review,questions}.json  (one-page unit review + 60 cross-lesson questions;
+                                                                  src/lib/unit-review.ts validates; so far chapter 4 only;
+                                                                  the questions show in the chapter page bank as «ربط الدروس»)
     06-build-modules/chapterN.mjs → scripts/generate-official-curriculum.mjs --part <key>
     07-validation/                               SHA-256 hashes + provenance (scripts/generate-source-manifest.mjs)
     companions/<slug>/01-pdf-document/           companion book PDFs
@@ -56,7 +59,8 @@ public/data/catalog.json
 public/data/<grade>/<book>/<part>/
   manifest.json (TOC, stats, companion TOC, contentHash), lessons/<lessonId>.json,
   assessments/<lessonId>.json, deep/<lessonKey>.json, practice/<lessonKey>.json, exams-index.json,
-  glossary.json, acronyms.json, simulators.json, search-lessons.json, storylines/<lessonId>.json
+  glossary.json, acronyms.json, simulators.json, search-lessons.json, storylines/<lessonId>.json,
+  unit-reviews/<chapterId>.json + <chapterId>-questions.json
 ```
 
 - `01-pdf-document/` and `02-page-scans/` are not in git (purged from history to keep the repo small). No build, test or CI step reads them; only `ingest:text`, `ingest:pages`, `ingest:figures` and `sources:validate` do, so a fresh clone needs them copied in by hand before running those.
@@ -78,7 +82,7 @@ public/data/<grade>/<book>/<part>/
 ## App structure
 
 - **Content API** (`src/content/`): `reader.ts` (fs reader over `public/data`, memoised; works under tsx), `route.ts` (`requirePart`, `requireCompanion` → 404 for unknown/coming-soon), `paths.ts` (client-safe href/`dataUrl` helpers), `index.ts` (`import "server-only"` barrel). Only `app/**` pages/layouts/sitemap import `@/content`; ESLint forbids it (and `@/data`) in `src/components`, `src/lib`, `src/context`.
-- **Routes**: `/` (catalog), `/g/[gradeId]/`, `/g/[gradeId]/[bookSlug]/`, and per part `/g/[gradeId]/[bookSlug]/[partId]/` with `chapters/[chapterId]/[lessonSlug]/(storyline/)`, `exams/`, `glossary/`, `simulators/`, and companion books at `[companionSlug]/[chapterId]/[lessonSlug]/`. `/dashboard/` aggregates all parts. Old URLs (`/chapters/...`, `/exams/`, `/practice/`, `/glossary/`, `/simulators/`) are static `LegacyRedirect` pages to term-1. Every dynamic page exports `generateStaticParams` from `staticParams.*` (layouts don't).
+- **Routes**: `/` (catalog), `/g/[gradeId]/`, `/g/[gradeId]/[bookSlug]/`, and per part `/g/[gradeId]/[bookSlug]/[partId]/` with `chapters/[chapterId]/[lessonSlug]/(storyline/)`, `chapters/[chapterId]/review/` (only chapters in `manifest.unitReviewCounts`), `exams/`, `glossary/`, `simulators/`, and companion books at `[companionSlug]/[chapterId]/[lessonSlug]/`. `/dashboard/` aggregates all parts. Old URLs (`/chapters/...`, `/exams/`, `/practice/`, `/glossary/`, `/simulators/`) are static `LegacyRedirect` pages to term-1. Every dynamic page exports `generateStaticParams` from `staticParams.*` (layouts don't).
 - **Data loading rule**: server pages pass only what a page renders as props; question banks (`assessments/`, `deep/`, `practice/`) and the search index are fetched on demand with `useJson`/`fetchJson` (`src/lib/fetch-json.ts`). Never import a whole dataset into a client component — that is what made lesson pages ship 4 MB of JS before the refactor.
 - **Part context**: the part layout wraps pages in `PartProvider` (`usePart()` → `PartManifest`; registers acronyms for `EyeComfortText`). The root `ActivePartProvider` lets the navbar (search, lesson index, offline pack) act on the current or last-visited part.
 - **Big views are component trees**: `components/lesson/LessonContent.tsx` + `components/quiz/LessonQuestionBanks.tsx` (lazy banks), `components/exams/*` (`ExamsView`, hooks in `use-question-banks.ts`, pure logic in `exams-logic.ts`), `components/glossary/*`, `components/companion/*`, `components/simulators/SimulatorRenderer.tsx` (one lazy chunk per simulator).

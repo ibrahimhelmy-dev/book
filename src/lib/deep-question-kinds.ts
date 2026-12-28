@@ -30,6 +30,17 @@ export function questionKind(q: Pick<DeepChallengingQuestion, "type">): DeepQues
   return "mcq";
 }
 
+/** Entry of the kind filter: a question that links lessons is its own kind there, whatever its answer format. */
+export type BankKind = DeepQuestionKind | "unit_link";
+
+export const BANK_KIND_LABELS: Record<BankKind, string> = { ...KIND_LABELS, unit_link: "ربط الدروس" };
+
+export const BANK_KIND_ORDER: BankKind[] = [...KIND_ORDER, "unit_link"];
+
+export function bankKind(q: Pick<DeepChallengingQuestion, "type" | "linkId">): BankKind {
+  return q.linkId ? "unit_link" : questionKind(q);
+}
+
 /** Splits a fill_blank question into the text around its gaps (`parts.length === gaps + 1`). */
 export function splitBlanks(text: string): string[] {
   return text.split(BLANK_PATTERN);

@@ -2,11 +2,22 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Layers } from "lucide-react";
-import { chapterHref, getLesson, lessonHref, partHref, requirePart, staticParams, type PartRouteParams } from "@/content";
+import { ArrowLeft, Layers, Network } from "lucide-react";
+import {
+  chapterHref,
+  getLesson,
+  getUnitReview,
+  lessonHref,
+  partHref,
+  requirePart,
+  staticParams,
+  unitReviewHref,
+  type PartRouteParams,
+} from "@/content";
 import { Breadcrumbs } from "@/components/catalog/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ChapterQuestionBank } from "@/components/quiz/ChapterQuestionBank";
+import { unitBankCount } from "@/lib/unit-bank";
 import { breadcrumbJsonLd, pageMetadata, partTrail } from "@/lib/seo";
 
 interface Props {
@@ -35,7 +46,8 @@ export default async function ChapterOverviewPage({ params }: Props) {
   const chapter = part.chapters.find((c) => c.id === chapterId);
   if (!chapter) notFound();
   const lessons = chapter.lessons.map((l) => getLesson(part.key, l.id)!).filter(Boolean);
-  const reviewCount = part.deepQuestionCounts[`${chapter.number}-review`] || 0;
+  const review = getUnitReview(part.key, chapter.id);
+  const bankCount = unitBankCount(part, chapter);
 
   return (
     <div className="max-w-5xl mx-auto w-full px-4 py-8">
@@ -97,13 +109,31 @@ export default async function ChapterOverviewPage({ params }: Props) {
         ))}
       </div>
 
-      {reviewCount > 0 && (
+      {review && (
+        <Link
+          href={unitReviewHref(part.key, chapter.id)}
+          className="mt-8 p-6 sm:p-7 rounded-3xl bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-4 transition-colors group shadow-lg"
+        >
+          <Network className="w-8 h-8 shrink-0" />
+          <span className="flex-1 min-w-0">
+            <span className="block text-lg font-black">مراجعة الوحدة وربط الدروس</span>
+            <span className="block text-sm text-indigo-100 mt-1 leading-relaxed">
+              الوحدة كلها في صفحة واحدة: شرح متسلسل يصل كل درس بالذي بعده.
+            </span>
+          </span>
+          <ArrowLeft className="w-5 h-5 shrink-0 group-hover:-translate-x-1 transition-transform" />
+        </Link>
+      )}
+
+      {bankCount > 0 && (
         <div className="mt-8">
           <ChapterQuestionBank
             partKey={part.key}
             chapterNumber={chapter.number}
+            chapterId={chapter.id}
+            links={(review?.links ?? []).map(({ id, title }) => ({ id, title }))}
             lessons={lessons.map((l) => ({ id: l.id, number: l.number, title: l.title }))}
-            count={reviewCount}
+            count={bankCount}
           />
         </div>
       )}

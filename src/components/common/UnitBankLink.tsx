@@ -4,20 +4,50 @@ import React from "react";
 import Link from "next/link";
 import { ClipboardList } from "lucide-react";
 import { chapterHref } from "@/content/paths";
+import { unitBankHash, type UnitBankTarget } from "@/lib/unit-bank";
 
-/** Element id of the chapter page's question bank, and the event that opens it on the same page. */
-export const UNIT_BANK_ANCHOR = "unit-bank";
+/** Opens the bank when the learner is already on its chapter page. */
 export const UNIT_BANK_OPEN_EVENT = "open-unit-bank";
 
 // Set by a click that navigates to another chapter page, so the bank opens there even if the
 // URL hash isn't in place yet when that page mounts.
-let pendingChapter: number | null = null;
+let pending: { chapterNumber: number; target?: UnitBankTarget } | null = null;
 
-/** True (once) when the curriculum index asked this chapter's bank to open. */
-export function takePendingUnitBank(chapterNumber: number): boolean {
-  if (pendingChapter !== chapterNumber) return false;
-  pendingChapter = null;
-  return true;
+/** The request (once) that a click elsewhere left for this chapter's bank, or null. */
+export function takePendingUnitBank(chapterNumber: number): { target?: UnitBankTarget } | null {
+  if (pending?.chapterNumber !== chapterNumber) return null;
+  const { target } = pending;
+  pending = null;
+  return { target };
+}
+
+/** Opens the chapter's bank on the questions that link its lessons: all of them, or those of one link. */
+export function LinkQuestionsLink({
+  partKey,
+  chapterId,
+  chapterNumber,
+  target,
+  className,
+  children,
+}: {
+  partKey: string;
+  chapterId: string;
+  chapterNumber: number;
+  target: UnitBankTarget;
+  className?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <Link
+      href={`${chapterHref(partKey, chapterId)}${unitBankHash(target)}`}
+      onClick={() => {
+        pending = { chapterNumber, target };
+      }}
+      className={className}
+    >
+      {children}
+    </Link>
+  );
 }
 
 /**
@@ -43,9 +73,9 @@ export function UnitBankLink({
   const label = `بنك أسئلة الوحدة ${chapterNumber} (${count} سؤالًا)`;
   return (
     <Link
-      href={`${chapterHref(partKey, chapterId)}#${UNIT_BANK_ANCHOR}`}
+      href={`${chapterHref(partKey, chapterId)}${unitBankHash()}`}
       onClick={() => {
-        pendingChapter = chapterNumber;
+        pending = { chapterNumber };
         window.dispatchEvent(new CustomEvent(UNIT_BANK_OPEN_EVENT, { detail: chapterNumber }));
         onNavigate?.();
       }}

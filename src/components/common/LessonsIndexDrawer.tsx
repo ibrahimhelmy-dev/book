@@ -18,6 +18,8 @@ import { getStoredProgress } from "@/lib/storage";
 import type { PartManifest } from "@/types/catalog";
 import { lessonHref, partHref } from "@/content/paths";
 import { UnitBankLink } from "./UnitBankLink";
+import { unitBankCount } from "@/lib/unit-bank";
+import { UnitReviewLink } from "./UnitReviewLink";
 
 interface Props {
   part: PartManifest;
@@ -183,13 +185,13 @@ export function LessonsIndexDrawer({ part, isOpen, onClose }: Props) {
                     <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
                   )}
                 </button>
-                {part.deepQuestionCounts[`${chapter.number}-review`] > 0 && (
+                {unitBankCount(part, chapter) > 0 && (
                   <div className="pl-3">
                     <UnitBankLink
                       partKey={part.key}
                       chapterId={chapter.id}
                       chapterNumber={chapter.number}
-                      count={part.deepQuestionCounts[`${chapter.number}-review`]}
+                      count={unitBankCount(part, chapter)}
                       onNavigate={onClose}
                     />
                   </div>
@@ -229,6 +231,15 @@ export function LessonsIndexDrawer({ part, isOpen, onClose }: Props) {
                         </Link>
                       );
                     })}
+                    {(part.unitReviewCounts?.[chapter.id] ?? 0) > 0 && (
+                      <UnitReviewLink
+                        partKey={part.key}
+                        chapterId={chapter.id}
+                        chapterNumber={chapter.number}
+                        pathname={pathname}
+                        onNavigate={onClose}
+                      />
+                    )}
                   </div>
                 )}
               </div>

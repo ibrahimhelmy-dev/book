@@ -105,6 +105,7 @@ export function getSources(keyOrAlias = 'term-1') {
     englishLessonsDir: path.join(officialRoot, 'english'),
     deepQuestionsDir: path.join(authoredRoot, 'deep-questions'),
     trapQuestionsDir: path.join(authoredRoot, 'trap-questions'),
+    unitReviewsDir: path.join(authoredRoot, 'unit-reviews'),
     committeeQuestionsFile: path.join(authoredRoot, 'committee-questions.json'),
     simulatorsFile: path.join(authoredRoot, 'simulators.json'),
     storylinesDir: path.join(authoredRoot, 'storylines'),

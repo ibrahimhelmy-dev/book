@@ -117,6 +117,8 @@ export interface PartManifest {
   companions: CompanionManifest[];
   /** lessonKey ("1-1", "1-review") → deep question count; empty when a lesson has no authored set. */
   deepQuestionCounts: Record<string, number>;
+  /** chapterId → question count of its unit review page; optional because an older cached manifest lacks it. */
+  unitReviewCounts?: Record<string, number>;
   storylineLessonIds: string[];
   /** Lessons with the official English text (language-schools edition) for the "عربي + English" view. */
   englishLessonIds: string[];

@@ -20,12 +20,15 @@ import {
 import { fireConfetti } from "@/lib/confetti";
 import { mapAllQuestionsToSections, QuestionWithSection } from "@/lib/comprehension-matcher";
 import {
+  BANK_KIND_LABELS,
+  BANK_KIND_ORDER,
   KIND_LABELS,
-  KIND_ORDER,
+  bankKind,
   essayStatus,
   fillBlankStatus,
   questionKind,
   type AnswerStatus,
+  type BankKind,
   type DeepQuestionKind,
 } from "@/lib/deep-question-kinds";
 import { EssayChecklist, EssayDraft, FillBlankActions, FillBlankSentence, TrueFalseButtons } from "./DeepAnswerPanels";
@@ -42,7 +45,13 @@ interface Props {
   /** Optional bank title, and the label of the section filter (a chapter bank filters by lesson instead of section). */
   heading?: string;
   sectionFilterLabel?: string;
+  /** Links between lessons: with the kind «ربط الدروس» selected, they replace the section filter. */
+  links?: { id: string; title: string }[];
+  /** Start on the linking questions: "all", or one link's id. */
+  initialLinkId?: string;
 }
+
+const NO_LINKS: { id: string; title: string }[] = [];
 
 /** "trick" = «تركات امتحان» (authored trap questions merged into the bank, flagged isExamTrick). */
 type SimpleDifficulty = "easy" | "medium" | "hard" | "trick";
@@ -178,6 +187,8 @@ export function DeepComprehensionViewer({
   onClearTargetSection,
   heading,
   sectionFilterLabel = "القسم",
+  links = NO_LINKS,
+  initialLinkId,
 }: Props) {
 
   // Map each question to its corresponding section in the lesson
@@ -230,8 +241,9 @@ export function DeepComprehensionViewer({
   // Current question index in the filtered list
   const [currentIndex, setCurrentIndex] = useState<number>(0);
 
-  // Question kind filter: "all" or one DeepQuestionKind
-  const [selectedKind, setSelectedKind] = useState<"all" | DeepQuestionKind>("all");
+  // Question kind filter: "all" or one kind; "unit_link" has its own second filter, by link
+  const [selectedKind, setSelectedKind] = useState<"all" | BankKind>(initialLinkId ? "unit_link" : "all");
+  const [selectedLinkId, setSelectedLinkId] = useState<string>(initialLinkId ?? "all");
 
   // User selected answers (mcq / true_false): map of questionIndex/identifier -> selectedOptionText
   const [userAnswers, setUserAnswers] = useState<Record<number, string>>({});
@@ -272,6 +284,7 @@ export function DeepComprehensionViewer({
         ...q,
         originalIndex: idx,
         kind: questionKind(q),
+        bankKind: bankKind(q),
         difficulty: diff,
         answer: answerText || q.options[0] || "",
       };
@@ -280,13 +293,13 @@ export function DeepComprehensionViewer({
 
   // Kinds present in this bank (the kind filter and badges only show when there is more than one)
   const kindCounts = useMemo(() => {
-    const counts: Partial<Record<DeepQuestionKind, number>> = {};
+    const counts: Partial<Record<BankKind, number>> = {};
     normalizedQuestions.forEach((q) => {
-      counts[q.kind] = (counts[q.kind] || 0) + 1;
+      counts[q.bankKind] = (counts[q.bankKind] || 0) + 1;
     });
     return counts;
   }, [normalizedQuestions]);
-  const presentKinds = KIND_ORDER.filter((k) => kindCounts[k]);
+  const presentKinds = BANK_KIND_ORDER.filter((k) => kindCounts[k]);
   const isMixedBank = presentKinds.length > 1;
 
   type NormalizedQuestion = (typeof normalizedQuestions)[number];
@@ -323,11 +336,12 @@ export function DeepComprehensionViewer({
     return normalizedQuestions.filter((q) => {
       const matchDiff = selectedDifficulty === "all" || q.difficulty === selectedDifficulty;
       const matchSec = selectedSectionId === "all" || q.assignedSectionId === selectedSectionId;
-      const matchKind = selectedKind === "all" || q.kind === selectedKind;
+      const matchKind = selectedKind === "all" || q.bankKind === selectedKind;
+      const matchLink = selectedKind !== "unit_link" || selectedLinkId === "all" || q.linkId === selectedLinkId;
       const matchHint = !onlyHinted || !!hintUsed[q.originalIndex];
-      return matchDiff && matchSec && matchKind && matchHint;
+      return matchDiff && matchSec && matchKind && matchLink && matchHint;
     });
-  }, [normalizedQuestions, selectedDifficulty, selectedSectionId, selectedKind, onlyHinted, hintUsed]);
+  }, [normalizedQuestions, selectedDifficulty, selectedSectionId, selectedKind, selectedLinkId, onlyHinted, hintUsed]);
   const hintedCount = normalizedQuestions.filter((q) => hintUsed[q.originalIndex]).length;
 
   const totalFiltered = filteredQuestions.length;
@@ -524,7 +538,24 @@ export function DeepComprehensionViewer({
           </h3>
         )}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-          {lesson.sections && lesson.sections.length > 1 && (
+          {selectedKind === "unit_link" ? (
+            <FilterSelect
+              label="محور الربط"
+              value={selectedLinkId}
+              className="col-span-2 sm:col-span-1"
+              onChange={(v) => {
+                setSelectedLinkId(v);
+                setCurrentIndex(0);
+              }}
+              options={[
+                { value: "all", label: `كل المحاور (${kindCounts.unit_link || 0})` },
+                ...links.map((l, i) => ({
+                  value: l.id,
+                  label: `${i + 1}. ${l.title} (${normalizedQuestions.filter((q) => q.linkId === l.id).length})`,
+                })),
+              ]}
+            />
+          ) : lesson.sections && lesson.sections.length > 1 && (
             <FilterSelect
               label={sectionFilterLabel}
               value={selectedSectionId}
@@ -548,12 +579,15 @@ export function DeepComprehensionViewer({
               label="النوع"
               value={selectedKind}
               onChange={(v) => {
-                setSelectedKind(v as "all" | DeepQuestionKind);
+                setSelectedKind(v as "all" | BankKind);
+                setSelectedLinkId("all");
+                // Linking questions span lessons, so a lesson chosen before would hide them all.
+                if (v === "unit_link") setSelectedSectionId("all");
                 setCurrentIndex(0);
               }}
               options={[
                 { value: "all", label: `كل الأنواع (${normalizedQuestions.length})` },
-                ...presentKinds.map((k) => ({ value: k, label: `${KIND_LABELS[k]} (${kindCounts[k]})` })),
+                ...presentKinds.map((k) => ({ value: k, label: `${BANK_KIND_LABELS[k]} (${kindCounts[k]})` })),
               ]}
             />
           )}
@@ -675,6 +709,15 @@ export function DeepComprehensionViewer({
                 <span className={`w-1.5 h-1.5 rounded-full ${diffConf.dotClass}`} />
                 <span>{diffConf.label}</span>
               </span>
+
+              {currentQ.linkId && (
+                <span
+                  className="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold bg-indigo-500/20 text-indigo-200 border border-indigo-500/40"
+                  title={links.find((l) => l.id === currentQ.linkId)?.title}
+                >
+                  {BANK_KIND_LABELS.unit_link}
+                </span>
+              )}
 
               {isMixedBank && (
                 <span className="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold bg-cyan-500/10 text-cyan-300 border border-cyan-500/25">

@@ -20,6 +20,7 @@ import type {
 import type { OfficialLessonAssessments } from "@/types/assessments";
 import type { DeepChallengingQuestion } from "@/types/deep-questions";
 import type { LessonStoryline } from "@/types/storyline";
+import type { UnitReview } from "@/types/unit-review";
 import { toPartKey } from "./paths";
 
 const DATA_ROOT = path.resolve(process.cwd(), "public", "data");
@@ -140,6 +141,19 @@ export function getStoryline(key: PartKey, lessonId: string): LessonStoryline | 
   return read<LessonStoryline>(`${key}/storylines/${lessonId}.json`);
 }
 
+export function getUnitReview(key: PartKey, chapterId: string): UnitReview | null {
+  return read<UnitReview>(`${key}/unit-reviews/${chapterId}.json`);
+}
+
+/** linkId → number of the unit review questions on it. */
+export function getUnitReviewLinkCounts(key: PartKey, chapterId: string): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const q of read<DeepChallengingQuestion[]>(`${key}/unit-reviews/${chapterId}-questions.json`) ?? []) {
+    for (const id of q.sourceBlockIds ?? []) counts[id] = (counts[id] ?? 0) + 1;
+  }
+  return counts;
+}
+
 export function getExamsIndex(key: PartKey): ExamsIndex {
   return mustRead<ExamsIndex>(`${key}/exams-index.json`);
 }
@@ -161,6 +175,10 @@ export const staticParams = {
   chapters: () =>
     availableParts().flatMap((p) =>
       getPartManifest(p.part.key).chapters.map((c) => ({ ...partParams(p), chapterId: c.id }))
+    ),
+  unitReviews: () =>
+    availableParts().flatMap((p) =>
+      Object.keys(getPartManifest(p.part.key).unitReviewCounts ?? {}).map((chapterId) => ({ ...partParams(p), chapterId }))
     ),
   lessons: () =>
     availableParts().flatMap((p) =>
