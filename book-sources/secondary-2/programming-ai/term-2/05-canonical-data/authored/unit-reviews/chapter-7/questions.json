@@ -1,0 +1,3215 @@
+[
+  {
+    "id": "unit-7-link-01",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 1,
+    "title": "ما الذي يتغير أثناء التدريب؟",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-1-07",
+      "concept-7-1-06",
+      "concept-7-2-05",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "بدأ فريق تدريب شبكة تفرز صور أوراق النبات إلى «سليمة» و«مصابة». أي العبارات صحيحة؟\n(1) تُقاس الخسارة بين مخرجات الشبكة والفئات المعروفة للصور.\n(2) تُعدَّل الوسوم تدريجيًا حتى تقترب من مخرجات الشبكة.\n(3) ضعف التنبؤات قبل التدريب دليل على تحيز الصور.\n(4) انخفاض الخسارة على صور التدريب لا يكفي للحكم على صور جديدة.",
+    "options": [
+      "1 و3 و4",
+      "2 و4 فقط",
+      "1 و2 فقط",
+      "1 و4 فقط"
+    ],
+    "answer": "1 و4 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "1 و4 فقط",
+    "misconceptionTrap": "الخلط بين الإجابة المستهدفة (الوسم) والقيمة التي يغيرها التدريب (المعلمة).",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nأثناء التدريب «تقاس الخسارة بين المخرجات والقيم المستهدفة، ثم تعدل المعلمات تدريجيًا لتقليلها» (ص 61)، والقيم المستهدفة هنا هي الوسوم. ثم إن «انخفاض خطأ التدريب وحده لا يكفي» (ص 62).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) ضعف البداية سببه أن المعلمات تبدأ غالبًا بتهيئة عشوائية، وليس دليلًا على تحيز البيانات.\n• (ب) الذي يُعدَّل هو المعلمات، أما الوسوم فهي الإجابات المعروفة الثابتة التي نقيس عليها.\n• (ج) العبارة 2 عكست ما يُعدَّل، وتُركت العبارة 4 وهي صحيحة بسبب احتمال فرط التخصيص.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        61,
+        62
+      ],
+      "primaryPage": 61,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقاس الخسارة بين المخرجات والقيم المستهدفة، ثم تعدل المعلمات تدريجيًا لتقليلها",
+        "page": 61
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-02",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 2,
+    "title": "الخسارة والفئات المستهدفة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-7-1-08",
+      "concept-7-1-06",
+      "concept-7-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: تحتاج شبكة التصنيف أثناء تدريبها إلى أمثلة فئاتها معروفة.\nالعبارة الثانية: تُقاس الخسارة أثناء التدريب بين مخرجات الشبكة والقيم المستهدفة.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "التعامل مع العبارتين كمعلومتين من درسين منفصلين، دون ملاحظة أن الوسم هو القيمة المستهدفة نفسها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، والثانية هي السبب: ما دامت الخسارة «بين المخرجات والقيم المستهدفة» (ص 61) فلا يمكن قياسها إذا لم تكن الفئة الصحيحة معروفة، ولهذا يستخدم التصنيف «أمثلة موسومة بفئات مستهدفة معروفة» (ص 53).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        53,
+        61
+      ],
+      "primaryPage": 61,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بين المخرجات والقيم المستهدفة",
+        "page": 61
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-03",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 3,
+    "title": "ثلاثة نماذج واختبار غير سليم",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-1-08",
+      "concept-7-2-05",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "ثلاثة نماذج تصنف الصور نفسها:\nالنموذج 1: خطأ التدريب 2%، خطأ الاختبار 19%.\nالنموذج 2: خطأ التدريب 6%، خطأ الاختبار 8%.\nالنموذج 3: خطأ التدريب 3%، خطأ الاختبار 4%، وقد دخلت صور اختباره في تعديل معلماته.\nأي نموذج لديه أقوى دليل على التعميم؟",
+    "options": [
+      "النموذج 3، لأن خطأ الاختبار عنده هو الأقل بين الثلاثة",
+      "النموذج 3، لأن الفرق بين خطأيه أصغر من فرق النموذج 2",
+      "النموذج 2، لأن خطأه أقل خطأ قيس على صور منفصلة",
+      "النموذج 1، لأن التدريب يهدف إلى تقليل الخسارة وقد قللها أكثر"
+    ],
+    "answer": "النموذج 2، لأن خطأه أقل خطأ قيس على صور منفصلة",
+    "correctAnswer": 2,
+    "correctAnswerText": "النموذج 2، لأن خطأه أقل خطأ قيس على صور منفصلة",
+    "misconceptionTrap": "اختيار أصغر رقم في عمود الاختبار دون السؤال: هل كانت بياناته منفصلة فعلًا؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالنموذج 2، لأن خطأه أقل خطأ قيس على صور منفصلة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالشرط أن «نقيّم النموذج على بيانات منفصلة لم تستخدم في تعديل معلماته» (ص 62). النموذجان 1 و2 فقط حققا الشرط، والخطأ 8% أقل من 19%.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) رقم 4% لم يُقس على بيانات منفصلة، فصور الاختبار شاركت في تعديل المعلمات.\n• (ب) الفرق صغير (1%) لأن صور الاختبار نفسها دخلت في التدريب، فلا يدل على أداء مع صور جديدة.\n• (د) خطؤه على الاختبار 19%، وانخفاض خطأ التدريب وحده لا يكفي وقد يكون فرط تخصيص.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        62
+      ],
+      "primaryPage": 62,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "نقيّم النموذج على بيانات منفصلة لم تستخدم في تعديل معلماته",
+        "page": 62
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-04",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 4,
+    "title": "كم صورة تصلح للاختبار؟",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-1-13",
+      "concept-7-2-06",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "لدى مدرسة 1200 صورة لحيوانات: 900 منها موسومة بالفئة، و300 بلا وسوم. استُخدمت 700 صورة موسومة في تعديل معلمات شبكة تصنيف.\nمن دون وسم صور جديدة، كم صورة تصلح لحساب نسبة التنبؤات الصحيحة على أمثلة لم تُشاهد من قبل؟",
+    "options": [
+      "500 صورة",
+      "200 صورة",
+      "300 صورة",
+      "900 صورة"
+    ],
+    "answer": "200 صورة",
+    "correctAnswer": 1,
+    "correctAnswerText": "200 صورة",
+    "misconceptionTrap": "الاكتفاء بشرط واحد: أن تكون الصورة جديدة، أو أن تكون موسومة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n200 صورة\n\n**توضيح المعلومة وفهمها ببساطة:**\nنحتاج إلى شرطين معًا: صورة لم تدخل التدريب، لأن التعميم هو «العمل بشكل صحيح على بيانات جديدة لم تُشاهد من قبل» (ص 65)، وإجابة صحيحة معروفة نقارن بها، أي وسم. فالعدد 900 − 700 = 200.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) هي كل ما لم يدخل التدريب (1200 − 700)، لكن 300 منها بلا وسوم فلا نعرف هل التنبؤ بها صحيح.\n• (ج) هذه الصور جديدة على الشبكة، لكنها بلا إجابات صحيحة نقارن بها.\n• (د) هي كل الصور الموسومة، ومنها 700 شاهدتها الشبكة أثناء التدريب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        65
+      ],
+      "primaryPage": 65,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "العمل بشكل صحيح على بيانات جديدة لم تُشاهد من قبل",
+        "page": 65
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-05",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 5,
+    "title": "رحلة مصنّف الصور",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-7-1-13",
+      "concept-7-1-08",
+      "concept-7-2-05",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "رتّب خطوات فريق يبني شبكة لتصنيف الصور:\n(1) قياس الخسارة بين المخرجات والفئات الصحيحة.\n(2) تهيئة المعلمات بقيم أولية.\n(3) استخدام النموذج بعد تقييمه للتنبؤ بفئة صور بلا وسوم.\n(4) قياس الأداء على صور لم تدخل التدريب.\n(5) وسم الصور بفئاتها الصحيحة.\n(6) تعديل المعلمات لتقليل الخسارة.",
+    "options": [
+      "5 ← 2 ← 6 ← 1 ← 4 ← 3",
+      "5 ← 1 ← 2 ← 6 ← 4 ← 3",
+      "5 ← 2 ← 1 ← 6 ← 4 ← 3",
+      "5 ← 2 ← 1 ← 6 ← 3 ← 4"
+    ],
+    "answer": "5 ← 2 ← 1 ← 6 ← 4 ← 3",
+    "correctAnswer": 2,
+    "correctAnswerText": "5 ← 2 ← 1 ← 6 ← 4 ← 3",
+    "misconceptionTrap": "تقديم التعديل على قياس الخسارة، أو الاستخدام على التقييم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n5 ← 2 ← 1 ← 6 ← 4 ← 3\n\n**توضيح المعلومة وفهمها ببساطة:**\nقبل التدريب «تبدأ المعلمات غالبًا بتهيئة عشوائية أو شبه عشوائية محسوبة» (ص 61)، ثم «تقاس الخسارة بين المخرجات والقيم المستهدفة، ثم تعدل المعلمات» (ص 61)، وبعد التدريب «يُقاس الأداء على بيانات تحقق أو اختبار منفصلة» (ص 61)، ثم يأتي التنبؤ بالجديد.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) عدّل المعلمات قبل قياس الخسارة، والخسارة هي ما يوجّه التعديل.\n• (ب) قاس الخسارة قبل تهيئة المعلمات، ولا مخرجات للشبكة قبل أن تكون لها معلمات.\n• (د) استخدم النموذج قبل تقييمه، والخطوة 3 تشترط أنه قُيّم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        61
+      ],
+      "primaryPage": 61,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تبدأ المعلمات غالبًا بتهيئة عشوائية أو شبه عشوائية محسوبة",
+        "page": 61
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-06",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 6,
+    "title": "ثلاث جمل من دفتر الفريق",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-7-1-08",
+      "concept-7-1-06",
+      "concept-7-2-05",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "في دفتر فريق يبني مصنّفًا للصور: (أ) «تغيرت قيم الأوزان بعد عرض الأمثلة»، (ب) «أدخلنا صورة واحدة فأخرج النموذج فئتها، ولا نعرف بعدُ هل أصاب»، (ج) «أصاب في أغلب صور لم يرها من قبل». ما المفهوم المناسب لكل جملة بالترتيب؟",
+    "options": [
+      "التدريب، ثم التعميم، ثم التنبؤ",
+      "التدريب، ثم التنبؤ، ثم التعميم",
+      "التدريب، ثم الوسم، ثم التعميم",
+      "الوسم، ثم التنبؤ، ثم التعميم"
+    ],
+    "answer": "التدريب، ثم التنبؤ، ثم التعميم",
+    "correctAnswer": 1,
+    "correctAnswerText": "التدريب، ثم التنبؤ، ثم التعميم",
+    "misconceptionTrap": "اعتبار كل مخرج على صورة جديدة تعميمًا، أو تسمية فئة النموذج وسمًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالتدريب، ثم التنبؤ، ثم التعميم\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتدريب «ضبط الأوزان بناءً على البيانات» (ص 61)، والتنبؤ «استخدام القواعد المتعلمة لتحديد الفئة التي تنتمي إليها بيانات جديدة» (ص 53)، والتعميم «العمل بشكل صحيح على بيانات جديدة لم تُشاهد من قبل» (ص 65).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الجملة (ب) مخرج واحد لم تُعرف صحته، والتعميم يحتاج إلى عمل صحيح على بيانات جديدة.\n• (ج) الفئة التي يخرجها النموذج تنبؤ، أما الوسم فهو الإجابة الصحيحة المعروفة المرفقة بالبيانات.\n• (د) تغيّر الأوزان تدريب، والوسم إجابة مرفقة بالمثال لا تتغير بعرضه.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        53,
+        61,
+        65
+      ],
+      "primaryPage": 61,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ضبط الأوزان بناءً على البيانات",
+        "page": 61
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-07",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 7,
+    "title": "من يحدد ماذا؟",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-7-1-01",
+      "concept-7-1-07",
+      "concept-7-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "في تدريب شبكة على التصنيف، يتفق جميع ما يلي مع الكتاب، ما عدا:",
+    "options": [
+      "يحدد البشر دالة الهدف، وتحدد الخوارزمية طريقة التقييم",
+      "يختار المصمم بنية الشبكة، ويعدّل التدريب معلماتها",
+      "يقدم البشر أمثلة وإجاباتها، ويتعلم النموذج الربط بينهما",
+      "تقلل الخوارزمية الخسارة، وقد لا يتحسن الأداء على أمثلة جديدة"
+    ],
+    "answer": "يحدد البشر دالة الهدف، وتحدد الخوارزمية طريقة التقييم",
+    "correctAnswer": 0,
+    "correctAnswerText": "يحدد البشر دالة الهدف، وتحدد الخوارزمية طريقة التقييم",
+    "misconceptionTrap": "الظن بأن النموذج الذي يتعلم القواعد بنفسه يحدد أيضًا كيف نحكم عليه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nيحدد البشر دالة الهدف، وتحدد الخوارزمية طريقة التقييم\n\n**توضيح المعلومة وفهمها ببساطة:**\n«ويحدد البشر المهمة والبيانات ودالة الهدف وطريقة التقييم» (ص 51)؛ فطريقة التقييم اختيار بشري، وما تتولاه الخوارزمية هو تعديل المعلمات.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) يتفق مع الكتاب: المصمم يختار البنية وفق المهمة والبيانات، والتدريب تعديل للمعلمات.\n• (ج) يتفق مع الكتاب: هذا هو التعلم الخاضع للإشراف، نموذج يربط المدخلات بالفئة المستهدفة.\n• (د) يتفق مع الكتاب: قد يحدث فرط التخصيص رغم انخفاض خطأ التدريب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ويحدد البشر المهمة والبيانات ودالة الهدف وطريقة التقييم",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-08",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 8,
+    "title": "أربعمئة صورة جديدة",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-7-1-07",
+      "concept-7-1-13",
+      "concept-7-2-06",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "خطأ شبكة تصنيف 1% على صور التدريب و15% على صور منفصلة. حصل الفريق على 400 صورة جديدة موسومة، ويريد أن يواصل التدريب بها وأن يقيس التعميم بعدها قياسًا سليمًا. ما القرار الأنسب؟",
+    "options": [
+      "التدريب على 400 صورة بوسومها، والقياس على 100 صورة منها",
+      "التدريب على 300 صورة بوسومها، والقياس على 100 الباقية",
+      "التدريب على 300 صورة بعد حذف وسومها، والقياس على 100 الباقية",
+      "التدريب على 400 صورة بوسومها، والقياس على صور التدريب القديمة"
+    ],
+    "answer": "التدريب على 300 صورة بوسومها، والقياس على 100 الباقية",
+    "correctAnswer": 1,
+    "correctAnswerText": "التدريب على 300 صورة بوسومها، والقياس على 100 الباقية",
+    "misconceptionTrap": "استخدام كل الصور في التدريب لأنها أكثر، ثم فقدان ما نقيس به.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالتدريب على 300 صورة بوسومها، والقياس على 100 الباقية\n\n**توضيح المعلومة وفهمها ببساطة:**\nالقرار يحقق شرطين: التعلم من «أمثلة موسومة بفئات مستهدفة معروفة» (ص 53)، والقياس «على بيانات منفصلة لم تستخدم في تعديل معلماته» (ص 62).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الصور المئة شاركت في تعديل المعلمات، فليست بيانات منفصلة.\n• (ج) التصنيف يتعلم من أمثلة موسومة، وحذف الوسوم يزيل القيم التي تُقاس عليها الخسارة.\n• (د) صور التدريب القديمة شاهدتها الشبكة، والخطأ عليها 1% من قبل ولا يكشف التعميم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        53,
+        62
+      ],
+      "primaryPage": 53,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "أمثلة موسومة بفئات مستهدفة معروفة",
+        "page": 53
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-09",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 9,
+    "title": "هل كل تعلم يحتاج وسومًا؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-7-1-04",
+      "concept-7-1-08",
+      "concept-7-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "ليس كل تعلم من البيانات محتاجًا إلى وسوم، أما الشبكة التي تُدرَّب على التصنيف فتحتاج إلى فئات مستهدفة معروفة.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "تعميم تعريف «بيانات التدريب» في درس الشبكات على كل أنواع التعلم الآلي.",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nالتعلم غير الخاضع للإشراف «يجد مجموعات بدون وسوم» (ص 52)، بينما «يستخدم التصنيف بيانات تدريب تحتوي على أمثلة موسومة بفئات مستهدفة معروفة» (ص 53).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        52,
+        53
+      ],
+      "primaryPage": 52,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يجد مجموعات بدون وسوم",
+        "page": 52
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-10",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 10,
+    "title": "تقرير فيه ثلاثة أخطاء",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-7-1-06",
+      "concept-7-1-08",
+      "concept-7-2-04",
+      "concept-7-2-05",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب فريق: «درّبنا شبكة على تصنيف صور طبية إلى «طبيعية» و«غير طبيعية» باستخدام صور لا نعرف فئاتها. وكانت الأوزان صحيحة قبل التدريب، فلم تتغير كثيرًا. ثم وصل خطأ التدريب إلى 1%، فأعلنّا أنها ستصيب في كل صورة جديدة». استخرج الأخطاء الثلاثة، وصحّح كل خطأ مع السبب.",
+    "options": [],
+    "answer": "1) صور بلا فئات معروفة لا تصلح لتدريب مصنّف؛ يجب وسم الصور، لأن الخسارة تُقاس بين المخرجات والفئات المستهدفة. 2) الأوزان لا تكون صحيحة قبل التدريب؛ فهي تبدأ غالبًا بتهيئة عشوائية وتكون التنبؤات عادةً ضعيفة، والتدريب هو ما يعدّلها. 3) خطأ التدريب 1% لا يثبت النجاح مع صور جديدة، فقد يكون فرط تخصيص؛ يُقاس الأداء على صور منفصلة، وحتى بعد ذلك لا تُضمن صحة كل تنبؤ.",
+    "modelAnswer": "1) صور بلا فئات معروفة لا تصلح لتدريب مصنّف؛ يجب وسم الصور، لأن الخسارة تُقاس بين المخرجات والفئات المستهدفة. 2) الأوزان لا تكون صحيحة قبل التدريب؛ فهي تبدأ غالبًا بتهيئة عشوائية وتكون التنبؤات عادةً ضعيفة، والتدريب هو ما يعدّلها. 3) خطأ التدريب 1% لا يثبت النجاح مع صور جديدة، فقد يكون فرط تخصيص؛ يُقاس الأداء على صور منفصلة، وحتى بعد ذلك لا تُضمن صحة كل تنبؤ.",
+    "keyPoints": [
+      "التصنيف يحتاج إلى صور موسومة بفئاتها",
+      "الأوزان تبدأ غالبًا عشوائية ويضبطها التدريب",
+      "خطأ التدريب المنخفض وحده لا يكفي (فرط التخصيص)",
+      "القياس على صور منفصلة، ولا ضمان لصحة كل تنبؤ"
+    ],
+    "misconceptionTrap": "تصحيح خطأ التعميم وحده وترك خطأ الوسوم، لأن أحدهما في درس والآخر في الدرس الآخر.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nمن درس التعلم الآلي: التصنيف يتعلم من «أمثلة موسومة بفئات مستهدفة معروفة» (ص 53). ومن درس الشبكات: قبل التدريب «تكون التنبؤات عادة ضعيفة قبل التعلم» (ص 61)، و«لا يضمن التدريب صحة كل تنبؤ» (ص 61).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        53,
+        61
+      ],
+      "primaryPage": 53,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "أمثلة موسومة بفئات مستهدفة معروفة",
+        "page": 53
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-11",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 11,
+    "title": "سمات باليد وسمات متعلَّمة",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-1-09",
+      "concept-7-1-01",
+      "concept-7-2-03",
+      "concept-7-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "نموذجان يفرزان الرسائل إلى مزعجة وعادية بعد التدريب على رسائل موسومة: النموذج 1 حدد المطور سماته، والنموذج 2 شبكة عميقة تعلمت تمثيلاتها. أي العبارات صحيحة؟\n(1) النموذج 1 برمجة تقليدية، لأن الإنسان حدد سماته.\n(2) كلا النموذجين تعلّم خاضع للإشراف.\n(3) تمثيل السمات قد يؤثر في أداء كل منهما.\n(4) النموذج 2 لا يحتاج إلى بشر يحددون الهدف والتقييم.",
+    "options": [
+      "1 و2 و3",
+      "2 و3 فقط",
+      "2 و3 و4",
+      "1 و3 فقط"
+    ],
+    "answer": "2 و3 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "2 و3 فقط",
+    "misconceptionTrap": "اعتبار من يحدد السمة هو من يكتب قاعدة القرار.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\n«بعض السمات يحددها المطور يدويًا، وبعض النماذج الحديثة تتعلم تمثيلاتها تلقائيًا» (ص 53)، وكلاهما تعلم آلي، «مع بقاء اختيار المهمة والبيانات والبنية والهدف والتقييم مسؤولية بشرية» (ص 63).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) في البرمجة التقليدية يكتب الإنسان قواعد القرار، وهنا حدد السمات فقط وتعلّم النموذج القواعد من الأمثلة.\n• (ج) تعلم التمثيلات لا ينقل اختيار الهدف والتقييم إلى الشبكة؛ فهما مسؤولية بشرية.\n• (د) العبارة 1 خلطت تحديد السمة بكتابة القاعدة، والعبارة 2 صحيحة لأن الرسائل موسومة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        53,
+        63
+      ],
+      "primaryPage": 53,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بعض السمات يحددها المطور يدويًا، وبعض النماذج الحديثة تتعلم تمثيلاتها تلقائيًا",
+        "page": 53
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-12",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 12,
+    "title": "من البكسل إلى الأذن",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-1-09",
+      "concept-7-1-06",
+      "concept-7-2-02",
+      "concept-7-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "شبكة عميقة تُدرَّب على تصنيف الصور إلى «كلب» و«قطة». أي العبارات صحيحة؟\n(1) قد تمثل قيم البكسلات الإدخال، وليست هي الفئات المستهدفة.\n(2) قد تلتقط طبقة وسطى شكل الأذنين دون قاعدة كتبها المطور.\n(3) تمر كل شبكة عميقة بالمسار: حواف، ثم أجزاء، ثم جسم كامل.\n(4) تعلّم السمات تلقائيًا يغني عن وسم صور التدريب.",
+    "options": [
+      "1 و2 فقط",
+      "1 و2 و3",
+      "1 و2 و4",
+      "2 و3 فقط"
+    ],
+    "answer": "1 و2 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و2 فقط",
+    "misconceptionTrap": "الخلط بين «الشبكة تعلمت السمة» و«الشبكة عرفت الإجابة الصحيحة وحدها».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و2 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالانتقال من الحواف إلى الأجسام «مثال تقريبي وليس مسارًا ثابتًا لكل شبكة» (ص 62)، والفئات المستهدفة تبقى مطلوبة لأن التصنيف يتعلم من «أمثلة موسومة بفئات مستهدفة معروفة» (ص 53).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) المسار من الحواف إلى الجسم مثال تقريبي، وكلمة «كل» جعلته قاعدة ثابتة.\n• (ج) تعلم السمات لا يعطي الإجابة الصحيحة؛ والتصنيف يحتاج إلى صور موسومة بفئاتها.\n• (د) العبارة 3 حولت المثال إلى قاعدة عامة، والعبارة 1 صحيحة: البكسلات إدخال والفئة هدف.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        53,
+        62
+      ],
+      "primaryPage": 62,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "مثال تقريبي وليس مسارًا ثابتًا لكل شبكة",
+        "page": 62
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-13",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 13,
+    "title": "سمات لم يحددها أحد",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-7-1-09",
+      "concept-7-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يمكن للشبكة العميقة أن تتعلم سمات لم يحددها المطور يدويًا.\nالعبارة الثانية: قد يؤثر اختيار تمثيل مناسب للسمات في أداء النموذج.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "اعتبار أهمية السمات سببًا لقدرة الشبكة على تعلمها، لأن العبارتين عن السمات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن أثر السمات في الأداء لا يفسر كيف تتعلمها الشبكة؛ التفسير هو أن الطبقات «تحول تمثيل البيانات إلى تمثيلات جديدة تتعلمها الشبكة» (ص 60). أما الثانية فمن قوله «قد يؤثر اختيار أو تعلم تمثيل مناسب للسمات في أداء النموذج» (ص 53).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        53,
+        60
+      ],
+      "primaryPage": 60,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تحول تمثيل البيانات إلى تمثيلات جديدة تتعلمها الشبكة",
+        "page": 60
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-14",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 14,
+    "title": "سمتان ووزن سالب",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-1-09",
+      "concept-7-2-01",
+      "concept-7-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "تستقبل وحدة في شبكة سمتين من رسالة: عدد الروابط = 3، وعدد الكلمات المألوفة = 5. وزن السمة الأولى 4، ووزن السمة الثانية −2، وحد الانحياز 6.\nما الناتج قبل تطبيق دالة التنشيط، وما أثر السمة الثانية فيه؟",
+    "options": [
+      "28، والسمة الثانية رفعت الناتج",
+      "2، والسمة الثانية خفضت الناتج",
+      "22، والسمة الثانية خفضت الناتج",
+      "8، والسمة الثانية خفضت الناتج"
+    ],
+    "answer": "8، والسمة الثانية خفضت الناتج",
+    "correctAnswer": 3,
+    "correctAnswerText": "8، والسمة الثانية خفضت الناتج",
+    "misconceptionTrap": "نسيان حد الانحياز، أو قراءة الوزن السالب كأنه مقدار بلا اتجاه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n8، والسمة الثانية خفضت الناتج\n\n**توضيح المعلومة وفهمها ببساطة:**\n(3 × 4) + (5 × −2) + 6 = 12 − 10 + 6 = 8. والوزن «معامل عددي يحدد مقدار واتجاه مساهمة قيمة ما في الحساب» (ص 61)، فالسمة ذات الوزن السالب خفضت الناتج بمقدار 10.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أهمل إشارة الوزن السالب: 12 + 10 + 6، والوزن يحدد الاتجاه لا المقدار فقط.\n• (ب) توقف عند 12 − 10 ونسي إضافة حد الانحياز 6.\n• (ج) جمع السمتين ثم ضرب في مجموع الوزنين: 8 × 2 + 6، والصحيح ضرب كل سمة في وزنها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        61
+      ],
+      "primaryPage": 61,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "معامل عددي يحدد مقدار واتجاه مساهمة قيمة ما في الحساب",
+        "page": 61
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-15",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 15,
+    "title": "سجل طبقات مختلط",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-1-06",
+      "concept-7-1-09",
+      "concept-7-2-02",
+      "concept-7-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "في شبكة صور تتبع المثال التعليمي للكتاب، سُجل ما تنتجه أربع طبقات دون ترتيب:\nس: شكل العجلة والمقود.\nع: خطوط وتغيرات لون.\nل: بنية الدراجة كاملة.\nن: درجتا الفئتين «دراجة» و«سيارة».\nما الوصف الأنسب للطبقات من الأقرب إلى الإدخال؟",
+    "options": [
+      "ع طبقة الإدخال، ثم س ثم ل مخفيتان، ون طبقة الإخراج",
+      "ع ثم س مخفيتان، ول طبقة الإخراج، ون وسم الصورة",
+      "س ثم ع ثم ل طبقات مخفية، ون طبقة الإخراج",
+      "ع ثم س ثم ل طبقات مخفية، ون طبقة الإخراج"
+    ],
+    "answer": "ع ثم س ثم ل طبقات مخفية، ون طبقة الإخراج",
+    "correctAnswer": 3,
+    "correctAnswerText": "ع ثم س ثم ل طبقات مخفية، ون طبقة الإخراج",
+    "misconceptionTrap": "اعتبار أول سمات تظهر هي الإدخال، واعتبار المخرج وسمًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nع ثم س ثم ل طبقات مخفية، ون طبقة الإخراج\n\n**توضيح المعلومة وفهمها ببساطة:**\nفي المثال تلتقط الطبقات الضحلة «سمات بسيطة مثل الخطوط وتغيرات اللون» (ص 62)، ثم الأجزاء، ثم البنية كاملة، وطبقة الإخراج «تنتج قيمًا مناسبة للمهمة، مثل درجات احتمالية الفئات» (ص 60).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) طبقة الإدخال تمثل القيم الداخلة مثل قيم البكسلات، أما الخطوط فسمات استخرجتها طبقة مخفية ضحلة.\n• (ب) الوسم إجابة معروفة مرفقة بالبيانات، أما الدرجتان فمخرج حسبته الشبكة.\n• (ج) قدّم الأجزاء على الخطوط، والسمات البسيطة تأتي في الطبقات الأقرب إلى الإدخال.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        60,
+        62
+      ],
+      "primaryPage": 62,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "سمات بسيطة مثل الخطوط وتغيرات اللون",
+        "page": 62
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-16",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 16,
+    "title": "أربعة أشياء في رسالة واحدة",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-7-1-09",
+      "concept-7-1-13",
+      "concept-7-1-12",
+      "concept-7-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "في نظام لكشف الرسائل المزعجة: (أ) طول نص الرسالة، (ب) العدد 0.8 الذي يُضرب في طول النص داخل الشبكة، (ج) كلمة «مزعجة» المرفقة برسالة من بيانات التدريب، (د) كلمة «مزعجة» التي أخرجها النموذج لرسالة وصلت اليوم. ما المصطلحات المناسبة بالترتيب؟",
+    "options": [
+      "سمة، ثم وزن، ثم وسم، ثم تنبؤ",
+      "سمة، ثم وزن، ثم تنبؤ، ثم وسم",
+      "وزن، ثم سمة، ثم وسم، ثم تنبؤ",
+      "سمة، ثم مكافأة، ثم وسم، ثم تنبؤ"
+    ],
+    "answer": "سمة، ثم وزن، ثم وسم، ثم تنبؤ",
+    "correctAnswer": 0,
+    "correctAnswerText": "سمة، ثم وزن، ثم وسم، ثم تنبؤ",
+    "misconceptionTrap": "الحكم من الكلمة المكتوبة «مزعجة» وليس من مصدرها: البيانات أم النموذج؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nسمة، ثم وزن، ثم وسم، ثم تنبؤ\n\n**توضيح المعلومة وفهمها ببساطة:**\nالسمة معلومات «تعمل كدليل مفيد للتنبؤ» (ص 53)، والوزن «معامل عددي يحدد مقدار واتجاه مساهمة قيمة ما في الحساب» (ص 61)، والوسم «الإجابة الصحيحة المعروفة المرفقة بالبيانات» (ص 57)، وما يخرجه النموذج لرسالة جديدة تنبؤ.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الكلمة المرفقة ببيانات التدريب إجابة معروفة، والتي أخرجها النموذج حكم قد يخطئ.\n• (ج) طول النص دليل في البيانات، والعدد المضروب فيه هو الوزن.\n• (د) المكافأة إشارة بعد فعل الوكيل في التعلم المعزز، وليست عددًا يُضرب في المدخل.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        53,
+        57,
+        61
+      ],
+      "primaryPage": 53,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تعمل كدليل مفيد للتنبؤ",
+        "page": 53
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-17",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 17,
+    "title": "عندما تتعلم الشبكة سماتها",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-1-09",
+      "concept-7-2-03",
+      "concept-7-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "انتقل فريق من سمات يحددها المطور إلى شبكة عميقة تتعلم تمثيلاتها. جميع النتائج التالية يؤيدها الكتاب، ما عدا:",
+    "options": [
+      "قد تتعلم الشبكة تمثيلات يصعب وصفها بقواعد يدوية",
+      "قد يفيد العمق الأكبر في بعض المسائل مع زيادة الكلفة",
+      "يزول خطر التحيز، لأن المطور لم يعد يختار السمات بيده",
+      "يبقى اختيار البيانات وطريقة التقييم من مسؤولية البشر"
+    ],
+    "answer": "يزول خطر التحيز، لأن المطور لم يعد يختار السمات بيده",
+    "correctAnswer": 2,
+    "correctAnswerText": "يزول خطر التحيز، لأن المطور لم يعد يختار السمات بيده",
+    "misconceptionTrap": "نسبة التحيز إلى يد المطور وحدها ونسيان أن مصدره البيانات أيضًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nيزول خطر التحيز، لأن المطور لم يعد يختار السمات بيده\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتحيز معناه «بيانات منحرفة تؤدي إلى أحكام منحرفة» (ص 51)، والشبكة تتعلم تمثيلاتها من هذه البيانات نفسها، فلا يزول الخطر بتغيير من يختار السمة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يؤيده الكتاب: يمكن للطبقات المتتابعة أن تتعلم تمثيلات معقدة يصعب وصفها بقواعد يدوية.\n• (ب) يؤيده الكتاب: العمق قد يفيد في بعض المسائل، لكنه يزيد الكلفة ولا يضمن التحسن.\n• (د) يؤيده الكتاب: المهمة والبيانات والبنية والهدف والتقييم مسؤولية بشرية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بيانات منحرفة تؤدي إلى أحكام منحرفة",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-18",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 18,
+    "title": "أوراق صغيرة تخطئ فيها الشبكة",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-1-07",
+      "concept-7-2-03",
+      "concept-7-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "شبكة تصنف أوراق النبات إلى سليمة ومصابة، وتخطئ كثيرًا في الأوراق الصغيرة لأنها نادرة في بيانات التدريب. ولا يستطيع الخبراء التعبير عن علامات الإصابة بقواعد كاملة. ما القرار الذي يعالج السبب ويثبت أثره؟",
+    "options": [
+      "إضافة طبقات مخفية إلى الشبكة، ثم القياس لكل حجم على صور منفصلة",
+      "إضافة صور موسومة لأوراق صغيرة، ثم القياس لكل الأحجام معًا بنسبة واحدة",
+      "إضافة صور موسومة لأوراق صغيرة، ثم القياس لكل حجم على صور منفصلة",
+      "كتابة قواعد يدوية للأوراق الصغيرة، ثم القياس لكل حجم على صور منفصلة"
+    ],
+    "answer": "إضافة صور موسومة لأوراق صغيرة، ثم القياس لكل حجم على صور منفصلة",
+    "correctAnswer": 2,
+    "correctAnswerText": "إضافة صور موسومة لأوراق صغيرة، ثم القياس لكل حجم على صور منفصلة",
+    "misconceptionTrap": "زيادة العمق لكل مشكلة أداء، حتى عندما يكون السبب في البيانات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nإضافة صور موسومة لأوراق صغيرة، ثم القياس لكل حجم على صور منفصلة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالسبب بيانات غير ممثلة، و«قد تؤدي البيانات غير الممثلة إلى فروق غير عادلة أو انخفاض الدقة لبعض الحالات» (ص 51)، و«زيادة العمق وحدها لا تضمن ذلك» (ص 62). والكتاب يطلب قياس أثر تحسين البيانات «على كل فئة» (ص 65).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) القياس سليم، لكن العمق لا يعالج نقص تمثيل الأوراق الصغيرة ولا يضمن التحسن.\n• (ب) العلاج سليم، لكن النسبة الواحدة قد تخفي استمرار الخطأ في الأوراق الصغيرة.\n• (د) الموقف ينص على أن الخبراء لا يستطيعون التعبير عن العلامات بقواعد كاملة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        62,
+        65
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد تؤدي البيانات غير الممثلة إلى فروق غير عادلة أو انخفاض الدقة لبعض الحالات",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-19",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 19,
+    "title": "وزن كبير لكلمة «جائزة»",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-7-1-09",
+      "concept-7-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا كان لسمة «وجود كلمة جائزة» وزن موجب كبير في شبكة تكشف الرسائل المزعجة، فإن وجود الكلمة يحسم تصنيف الرسالة «مزعجة».",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "الوزن الموجب الكبير يزيد مساهمة السمة في الحساب، لكنه لا يحسم التصنيف؛ لأن التنبؤ ينتج من تفاعل معلمات عديدة عبر الشبكة.",
+    "misconceptionTrap": "قراءة الوزن كأنه قاعدة قرار كتبها مبرمج: إذا وُجدت الكلمة فالرسالة مزعجة.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nالسمة دليل وليست حكمًا، و«التنبؤ ينتج من تفاعل معلمات عديدة عبر الشبكة» (ص 61).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        61
+      ],
+      "primaryPage": 61,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "التنبؤ ينتج من تفاعل معلمات عديدة عبر الشبكة",
+        "page": 61
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-20",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 20,
+    "title": "ثلاث طرق لفرز الرسائل",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-7-1-01",
+      "concept-7-1-09",
+      "concept-7-2-03",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "لفرز الرسائل المزعجة ثلاث طرق: برنامج بقواعد مكتوبة، ونموذج تعلم آلي بسمات يحددها المطور، وشبكة عميقة. قارن بينها من حيث: (1) مصدر قواعد القرار، (2) مصدر السمات أو التمثيلات في الطريقتين الأخيرتين. ثم بيّن ما يبقى على البشر في الشبكة العميقة، ولماذا لا تضمن زيادة عمقها نتيجة أفضل.",
+    "options": [],
+    "answer": "قواعد القرار: يكتبها البشر في البرنامج، ويتعلمها النموذج من الأمثلة في الطريقتين الأخريين. السمات: يحددها المطور في النموذج الثاني (مثل الكلمات وعنوان المرسل وطول النص)، وتتعلم الشبكة العميقة تمثيلات كثيرة منها من البيانات. يبقى على البشر في الشبكة اختيار المهمة والبيانات والبنية والهدف والتقييم. وزيادة العمق قد تفيد في بعض المسائل، لكنها تزيد الكلفة ولا تضمن تحسن الأداء أو التعميم؛ فالنتيجة تعتمد أيضًا على ملاءمة البيانات والبنية والتدريب والتقييم.",
+    "modelAnswer": "قواعد القرار: يكتبها البشر في البرنامج، ويتعلمها النموذج من الأمثلة في الطريقتين الأخريين. السمات: يحددها المطور في النموذج الثاني (مثل الكلمات وعنوان المرسل وطول النص)، وتتعلم الشبكة العميقة تمثيلات كثيرة منها من البيانات. يبقى على البشر في الشبكة اختيار المهمة والبيانات والبنية والهدف والتقييم. وزيادة العمق قد تفيد في بعض المسائل، لكنها تزيد الكلفة ولا تضمن تحسن الأداء أو التعميم؛ فالنتيجة تعتمد أيضًا على ملاءمة البيانات والبنية والتدريب والتقييم.",
+    "keyPoints": [
+      "القواعد: من البشر في البرمجة، ومن البيانات في التعلم الآلي",
+      "السمات: من المطور في الثانية، وتتعلمها الشبكة في الثالثة",
+      "اختيار المهمة والبيانات والبنية والهدف والتقييم يبقى بشريًا",
+      "العمق يزيد الكلفة ولا يضمن الأداء أو التعميم"
+    ],
+    "misconceptionTrap": "الخلط بين «من يحدد السمة» و«من يكتب القاعدة»، فتبدو الطريقة الثانية برمجة تقليدية.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالبشر في البرمجة التقليدية يقدمون «قواعد القرار (الإجراءات) وبيانات الإدخال» (ص 51)، وفي الشبكة العميقة العمق «يزيد الكلفة ولا يضمن تحسن الأداء أو التعميم» (ص 61).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        61
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قواعد القرار (الإجراءات) وبيانات الإدخال",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-21",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 21,
+    "title": "تضاعفت المعلمات فقط",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-2-05",
+      "concept-7-3-03",
+      "concept-7-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "ضاعف فريق عدد معلمات نموذجه اللغوي، ودربه على البيانات السابقة نفسها. أي العبارات صحيحة؟\n(1) تضمن الزيادة ظهور قدرة جديدة بعينها.\n(2) زاد جانب من الجوانب التي وصف بها الدرس «الكبر».\n(3) المعلمات المضافة قواعد لغوية يكتبها المطور في النموذج.\n(4) قد ينجح النموذج في التلخيص ويظل يخطئ في الحقائق.",
+    "options": [
+      "1 و2 و4",
+      "2 و4 فقط",
+      "2 و3 و4",
+      "1 و2 فقط"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "تحويل «قد تتحسن القدرات» إلى «تضمن قدرة جديدة».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمعلمات في الكتاب «معلمات عددية تتعلم أثناء التدريب» (ص 69)، وعددها أحد جوانب الكبر، لكن «لا يوجد حد ثابت يضمن ظهور قدرة بعينها» (ص 69). و«قد يظل النموذج يخطئ في الاستدلال أو الحقائق حتى إذا نجح في التلخيص والترجمة» (ص 69).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) لا يوجد حد ثابت يضمن ظهور قدرة بعينها، وكلمة «تضمن» أفسدت العبارة 1.\n• (ج) المعلمات قيم عددية تُتعلم أثناء التدريب، وليست قواعد مكتوبة.\n• (د) العبارة 1 جعلت التحسن الممكن ضمانًا، والعبارة 4 صحيحة وفق نص الدرس.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "معلمات عددية تتعلم أثناء التدريب",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-22",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 22,
+    "title": "مصنّف صور ومولّد نص",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-2-03",
+      "concept-7-2-07",
+      "concept-7-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "الشبكة 1 تصنف الصورة إلى «كلب» أو «قطة»، والشبكة 2 نموذج لغة توليدي يكمل جملة. أي العبارات صحيحة؟\n(1) قد تنتج كل منهما درجات أو احتمالات لعدة مرشحين.\n(2) المرشح الأعلى احتمالًا هو الصحيح في الشبكتين.\n(3) يُضاف مخرج الشبكة 2 إلى السياق قبل حساب ما بعده.\n(4) تنتج الشبكة 2 عادةً الجملة كلها في خطوة واحدة.",
+    "options": [
+      "1 و2 و3",
+      "1 و3 و4",
+      "2 و3 فقط",
+      "1 و3 فقط"
+    ],
+    "answer": "1 و3 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "1 و3 فقط",
+    "misconceptionTrap": "مساواة «الأعلى احتمالًا» بـ«الصحيح» عند الانتقال من التصنيف إلى التوليد.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nطبقة الإخراج تنتج قيمًا «مثل درجات احتمالية الفئات» (ص 60)، ونموذج اللغة يحسب «لكل رمز مرشح درجة أو احتمالًا مشروطًا بالسياق» (ص 69)، ويتحقق التوليد «بإضافة رمز بعد آخر وتحديث السياق في كل خطوة» (ص 68).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الاحتمال لا يضمن الصحة: لا التدريب يضمن كل تنبؤ، ولا هدف التنبؤ يضمن الادعاءات.\n• (ب) يُبنى النص بإضافة رمز بعد آخر، وليس الجملة كلها في خطوة واحدة.\n• (ج) العبارة 2 ساوت بين الأعلى احتمالًا والصحيح، والعبارة 1 صحيحة في الشبكتين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        60,
+        68,
+        69
+      ],
+      "primaryPage": 60,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "مثل درجات احتمالية الفئات",
+        "page": 60
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-23",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 23,
+    "title": "حدّ للعمق وحدّ للكبر",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-7-2-02",
+      "concept-7-2-05",
+      "concept-7-3-03",
+      "concept-7-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يوجد عدد طبقات متفق عليه يفصل الشبكة العميقة عن غيرها، وعدد معلمات رسمي يفصل النموذج الكبير عن غيره.\nالعبارة الثانية: يحتوي كثير من نماذج اللغة الكبيرة على مليارات القيم التي تُتعلم أثناء التدريب.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "correctAnswer": 3,
+    "correctAnswerText": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "misconceptionTrap": "استنتاج حد رسمي من معلومة صحيحة هي وجود مليارات المعلمات في كثير من النماذج.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى خاطئة، والثانية صحيحة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى خاطئة في شقيها: «ولا يوجد عدد عالمي واحد من الطبقات يفصل كل نموذج عميق عن غيره» (ص 62)، ومثلها الكبر في درس نماذج اللغة، فالكتاب ينفي وجود حد رسمي واحد له. والثانية صحيحة: «يحتوي كثير من النماذج الكبيرة على مليارات منها، وتختلف الأحجام بين النماذج» (ص 69).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        62,
+        69
+      ],
+      "primaryPage": 62,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ولا يوجد عدد عالمي واحد من الطبقات يفصل كل نموذج عميق عن غيره",
+        "page": 62
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-24",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 24,
+    "title": "عدّ الخطوات والرموز",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-2-03",
+      "concept-7-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "طلب مستخدم مكوّن من 5 رموز. أضاف نموذج اللغة كلمة قُسمت إلى رمزين، ثم نقطة هي رمز واحد. في كل خطوة تنتج طبقة الإخراج احتمالات المرشحين ثم يُختار رمز واحد.\nكم مرة أُنتجت الاحتمالات حتى الآن، وكم رمزًا صار في السياق؟",
+    "options": [
+      "مرتان، و7 رموز",
+      "3 مرات، و8 رموز",
+      "3 مرات، و5 رموز",
+      "مرتان، و8 رموز"
+    ],
+    "answer": "3 مرات، و8 رموز",
+    "correctAnswer": 1,
+    "correctAnswerText": "3 مرات، و8 رموز",
+    "misconceptionTrap": "اعتبار الرمز كلمة كاملة دائمًا، أو نسيان أن السياق يطول مع كل خطوة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 مرات، و8 رموز\n\n**توضيح المعلومة وفهمها ببساطة:**\nالرمز «قد يكون كلمة أو جزء كلمة أو علامة ترقيم» (ص 68)، والتوليد «بإضافة رمز بعد آخر وتحديث السياق في كل خطوة» (ص 68). فالخطوات 2 + 1 = 3، والسياق 5 + 3 = 8.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) عدّ الكلمة رمزًا واحدًا، مع أنها قُسمت إلى رمزين: 2 + 1 = 3 خطوات.\n• (ج) لم يحدّث السياق، والرموز المولّدة تُضاف إليه في كل خطوة: 5 + 3.\n• (د) جمع الرموز صحيح، لكنه عدّ الخطوات بعدد العناصر المكتوبة لا بعدد الرموز.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        68
+      ],
+      "primaryPage": 68,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد يكون كلمة أو جزء كلمة أو علامة ترقيم",
+        "page": 68
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-25",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 25,
+    "title": "لماذا لم يُختر الأعلى؟",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-2-03",
+      "concept-7-3-01",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "في نموذج لغة، أنتجت الطبقة الأخيرة بعد «طقس اليوم» الاحتمالات: «مشمس» 0.50، «غائم» 0.30، «حار» 0.20. واختار النظام «غائم»، وكان الجو في الواقع مشمسًا. ما التفسير الذي يتفق مع الكتاب؟",
+    "options": [
+      "قد تسمح إعدادات التوليد بذلك، والاحتمال لا يضمن مطابقة الواقع",
+      "تعطلت طبقة الإخراج، لأن التوليد يختار الرمز الأعلى احتمالًا دائمًا",
+      "30% من جمل التدريب تكمل العبارة بكلمة «غائم»، فاختارها النظام",
+      "لو اختير الرمز «مشمس» لكان ذلك دليلًا على أن النموذج تحقق من الجو"
+    ],
+    "answer": "قد تسمح إعدادات التوليد بذلك، والاحتمال لا يضمن مطابقة الواقع",
+    "correctAnswer": 0,
+    "correctAnswerText": "قد تسمح إعدادات التوليد بذلك، والاحتمال لا يضمن مطابقة الواقع",
+    "misconceptionTrap": "قراءة الاحتمال كأنه نسبة تكرار أو درجة صدق.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nقد تسمح إعدادات التوليد بذلك، والاحتمال لا يضمن مطابقة الواقع\n\n**توضيح المعلومة وفهمها ببساطة:**\n«تختار خوارزمية التوليد الرمز التالي وفق إعدادات مثل أخذ العينات ودرجة الحرارة» (ص 69)، والنموذج «لا يملك في هدف التنبؤ وحده ضمانًا لصحة الادعاءات» (ص 69).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الاختيار يتم وفق إعدادات مثل أخذ العينات ودرجة الحرارة، فلا يلزم اختيار الأعلى دائمًا.\n• (ج) النموذج لا يكتفي بعدّ التكرار، والاحتمال ناتج عن تمثيلات ومعلمات تعلمها من سياقات كثيرة.\n• (د) موافقة الواقع لا تعني تحققًا؛ فهدف التنبؤ وحده لا يتضمن ضمانًا لصحة الادعاء.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تختار خوارزمية التوليد الرمز التالي وفق إعدادات مثل أخذ العينات ودرجة الحرارة",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-26",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 26,
+    "title": "نموذج أكبر بأربع مرات",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-2-07",
+      "concept-7-3-03",
+      "concept-7-3-04",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "اختُبر نموذجان لغويان على أسئلة لم تدخل التدريب:\nالنموذج 1 (10 مليارات معلمة): ملخص مقبول 120 من 200، وحقائق صحيحة 150 من 200.\nالنموذج 2 (40 مليار معلمة، وبيانات تدريب أكبر): ملخص مقبول 126 من 150، وحقائق صحيحة 108 من 150.\nما الاستنتاج الذي تدعمه الأرقام؟",
+    "options": [
+      "ارتفعت نسبة التلخيص 6 نقاط مئوية، وانخفضت نسبة الحقائق 42 نقطة مئوية",
+      "ارتفعت نسبة التلخيص 24 نقطة مئوية، وارتفعت نسبة الحقائق معها 3 نقاط مئوية",
+      "ارتفعت نسبة التلخيص 24 نقطة مئوية، وانخفضت نسبة الحقائق 3 نقاط مئوية",
+      "ارتفعت نسبة التلخيص 24 نقطة مئوية، وسببها زيادة المعلمات وحدها"
+    ],
+    "answer": "ارتفعت نسبة التلخيص 24 نقطة مئوية، وانخفضت نسبة الحقائق 3 نقاط مئوية",
+    "correctAnswer": 2,
+    "correctAnswerText": "ارتفعت نسبة التلخيص 24 نقطة مئوية، وانخفضت نسبة الحقائق 3 نقاط مئوية",
+    "misconceptionTrap": "مقارنة الأعداد بدل النسب، أو افتراض أن الأكبر أفضل في كل شيء.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nارتفعت نسبة التلخيص 24 نقطة مئوية، وانخفضت نسبة الحقائق 3 نقاط مئوية\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتلخيص: 120 ÷ 200 = 60%، و126 ÷ 150 = 84%، فالفرق +24. الحقائق: 150 ÷ 200 = 75%، و108 ÷ 150 = 72%، فالفرق −3. وهذا يتفق مع قول الكتاب: «قد يظل النموذج يخطئ في الاستدلال أو الحقائق حتى إذا نجح في التلخيص» (ص 69).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) طرح الأعداد (126 − 120) و(150 − 108) مع أن عدد الأسئلة مختلف: 200 و150.\n• (ب) الحقائق انخفضت من 75% إلى 72%؛ والحجم الأكبر لا يضمن تحسن كل قدرة.\n• (د) تغيرت بيانات التدريب أيضًا، فلا يمكن نسبة التحسن إلى المعلمات وحدها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد يظل النموذج يخطئ في الاستدلال أو الحقائق حتى إذا نجح في التلخيص",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-27",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 27,
+    "title": "من نصوص التدريب إلى أول رمز",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-7-2-03",
+      "concept-7-2-05",
+      "concept-7-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "رتّب ما يحدث من بناء نموذج لغة إلى نهاية أول خطوة في رده على مستخدم:\n(1) إضافة الرمز المختار إلى السياق.\n(2) تعديل معلمات الشبكة لتقليل الخسارة على نصوص كثيرة.\n(3) إدخال طلب المستخدم إلى الشبكة بقيم عددية.\n(4) اختيار رمز وفق إعدادات التوليد.\n(5) حساب احتمال كل رمز مرشح.",
+    "options": [
+      "2 ← 3 ← 4 ← 5 ← 1",
+      "3 ← 2 ← 5 ← 4 ← 1",
+      "2 ← 3 ← 5 ← 4 ← 1",
+      "2 ← 3 ← 5 ← 1 ← 4"
+    ],
+    "answer": "2 ← 3 ← 5 ← 4 ← 1",
+    "correctAnswer": 2,
+    "correctAnswerText": "2 ← 3 ← 5 ← 4 ← 1",
+    "misconceptionTrap": "الخلط بين تعديل المعلمات أثناء التدريب وتحديث السياق أثناء التوليد.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 3 ← 5 ← 4 ← 1\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمعلمات في الكتاب «معلمات عددية تتعلم أثناء التدريب» (ص 69)، ثم «يحسب النموذج لكل رمز مرشح درجة أو احتمالًا مشروطًا بالسياق. ثم تختار خوارزمية التوليد الرمز التالي» (ص 69)، ثم يُحدَّث السياق.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) اختار الرمز قبل حساب الاحتمالات، والاختيار يعتمد عليها.\n• (ب) وضع التدريب بعد وصول الطلب، والمعلمات تُتعلم أثناء التدريب قبل الاستخدام.\n• (د) أضاف إلى السياق رمزًا لم يُختر بعد.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "معلمات عددية تتعلم أثناء التدريب",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-28",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 28,
+    "title": "قيمة تبقى وقيمة تتغير مع كل خطوة",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-7-2-04",
+      "concept-7-3-01",
+      "concept-7-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "في نموذج لغة أثناء كتابة رد: (أ) عدد ضبطه التدريب ويُضرب فيه أحد المدخلات، (ب) علامة استفهام أُضيفت في خطوة واحدة، (ج) العدد 0.7 المحسوب لكلمة مرشحة وفق ما سبقها، (د) الطلب وما أُضيف إليه حتى الآن. ما المصطلحات المناسبة بالترتيب؟",
+    "options": [
+      "وزن، ثم رمز، ثم احتمال، ثم سياق",
+      "احتمال، ثم رمز، ثم وزن، ثم سياق",
+      "وزن، ثم سياق، ثم احتمال، ثم رمز",
+      "وزن، ثم رمز، ثم مكافأة، ثم سياق"
+    ],
+    "answer": "وزن، ثم رمز، ثم احتمال، ثم سياق",
+    "correctAnswer": 0,
+    "correctAnswerText": "وزن، ثم رمز، ثم احتمال، ثم سياق",
+    "misconceptionTrap": "اعتبار كل عدد داخل النموذج وزنًا، واعتبار الرمز كلمة فقط.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nوزن، ثم رمز، ثم احتمال، ثم سياق\n\n**توضيح المعلومة وفهمها ببساطة:**\nالوزن «معامل عددي يحدد مقدار واتجاه مساهمة قيمة ما في الحساب» (ص 61)، والرمز «قد يكون كلمة أو جزء كلمة أو علامة ترقيم» (ص 68)، والاحتمال يكون «مشروطًا بالسياق» (ص 69).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) بدّل العددين: الذي ضبطه التدريب وزن، والمحسوب لمرشح وفق السياق احتمال.\n• (ج) ما يُضاف في الخطوة الواحدة رمز ولو كان علامة، والنص المتراكم هو السياق.\n• (د) المكافأة تقيس جودة إجراء، أما العدد هنا فاحتمال مشروط بالسياق.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        61,
+        68,
+        69
+      ],
+      "primaryPage": 61,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "معامل عددي يحدد مقدار واتجاه مساهمة قيمة ما في الحساب",
+        "page": 61
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-29",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 29,
+    "title": "حوسبة كبيرة أم شرط لازم؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-7-2-05",
+      "concept-7-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "القدرة الحاسوبية المستخدمة من جوانب «كبر» نموذج اللغة، ومع ذلك لا تُعد وحدات GPU شرطًا لكل استخدام للتعلم العميق.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "تحويل عامل ساعد على انتشار التعلم العميق إلى شرط لازم في كل استخدام.",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nمن جوانب الكبر «والقدرة الحاسوبية المستخدمة» (ص 69)، أما وحدات مثل GPU فتسرّع عمليات كثيرة «لكنها ليست شرطًا لكل استخدام أو استدلال» (ص 62).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        62,
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "والقدرة الحاسوبية المستخدمة",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-30",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 30,
+    "title": "زميل يصف نموذج اللغة الكبير",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-7-2-04",
+      "concept-7-2-05",
+      "concept-7-3-01",
+      "concept-7-3-03",
+      "concept-7-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "قال زميلك: «نموذج اللغة الكبير لا علاقة له بالشبكات العصبية؛ فهو يعدّ الكلمات الأكثر تكرارًا فقط. وهو كبير لأن عدد معلماته تجاوز حدًا رسميًا، وكلما زاد العدد صارت حقائقه مضمونة». استخرج أربعة أخطاء، وصحّح كل خطأ بالاستناد إلى درسي الشبكات العصبية ونماذج اللغة.",
+    "options": [],
+    "answer": "1) نموذج اللغة الكبير شبكة ضخمة مدربة على نصوص هائلة، ومعلماته قيم أوزان يضبطها التدريب. 2) لا يكتفي بعدّ تكرار الكلمات؛ بل يتعلم تمثيلات ومعلمات من سياقات كثيرة، ويحسب احتمال كل رمز مرشح وفق السياق. 3) لا يوجد حد رسمي واحد للكبر؛ ويوصف بثلاثة جوانب: عدد المعلمات، وحجم بيانات التدريب، والقدرة الحاسوبية. 4) زيادة المعلمات قد تحسن قدرات، لكنها لا تضمن قدرة بعينها ولا صحة الحقائق.",
+    "modelAnswer": "1) نموذج اللغة الكبير شبكة ضخمة مدربة على نصوص هائلة، ومعلماته قيم أوزان يضبطها التدريب. 2) لا يكتفي بعدّ تكرار الكلمات؛ بل يتعلم تمثيلات ومعلمات من سياقات كثيرة، ويحسب احتمال كل رمز مرشح وفق السياق. 3) لا يوجد حد رسمي واحد للكبر؛ ويوصف بثلاثة جوانب: عدد المعلمات، وحجم بيانات التدريب، والقدرة الحاسوبية. 4) زيادة المعلمات قد تحسن قدرات، لكنها لا تضمن قدرة بعينها ولا صحة الحقائق.",
+    "keyPoints": [
+      "شبكة ضخمة، ومعلماتها قيم أوزان يضبطها التدريب",
+      "لا يكتفي بعدّ التكرار، بل يحسب احتمالًا وفق السياق",
+      "لا حد رسمي، والكبر ثلاثة جوانب",
+      "زيادة المعلمات لا تضمن صحة الحقائق"
+    ],
+    "misconceptionTrap": "اعتبار نموذج اللغة موضوعًا مستقلًا، وليس شبكة عصبية بمخرج مختلف.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nنموذج اللغة الكبير «شبكة ضخمة مدرّبة على نصوص هائلة» (ص 69)، و«لا يكتفي النموذج بعدّ تكرار الكلمات؛ بل تتعلم الشبكة تمثيلات ومعلمات معقدة من سياقات كثيرة أثناء التدريب» (ص 69).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "شبكة ضخمة مدرّبة على نصوص هائلة",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-31",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 31,
+    "title": "لعبة ومساعد لغوي",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-1-05",
+      "concept-7-1-12",
+      "concept-7-1-13",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "وكيل يتعلم لعبة بالتعلم المعزز، ومساعد لغوي يُضبط بـRLHF في مساره التقليدي. أي العبارات صحيحة؟\n(1) توجّه إشارة مكافأة التعلم في الحالتين.\n(2) يرفق المقيّمون بكل سؤال رده الصحيح الوحيد وسمًا له.\n(3) يتلقى الوكيل المكافأة من البيئة، ويتلقاها المساعد من نموذج مكافأة.\n(4) يحل RLHF محل التدريب الأولي للمساعد.",
+    "options": [
+      "1 و2 و3",
+      "1 و3 و4",
+      "2 و3 فقط",
+      "1 و3 فقط"
+    ],
+    "answer": "1 و3 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "1 و3 فقط",
+    "misconceptionTrap": "فهم التفضيل البشري كأنه وسم في التعلم الخاضع للإشراف.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمكافأة في التعلم المعزز «إشارة عددية يحصل عليها الوكيل من البيئة» (ص 55)، وفي RLHF «تستخدم تفضيلات بشرية لتدريب نموذج مكافأة، ثم يستخدم التعلم المعزز هذه الإشارة لتحسين سلوك النموذج» (ص 70).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) المقيّمون يقارنون مخرجات أو يصنفونها لتكوين بيانات تفضيل، ولا يكتبون إجابة وحيدة لكل سؤال.\n• (ب) الضبط مرحلة لاحقة تأتي بعد التدريب الأولي، ولا تحل محله.\n• (ج) العبارة 2 حولت التفضيل إلى وسم كما في التصنيف، والعبارة 1 صحيحة في الحالتين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        55,
+        70
+      ],
+      "primaryPage": 55,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إشارة عددية يحصل عليها الوكيل من البيئة",
+        "page": 55
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-32",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 32,
+    "title": "إجابة غير ثابتة وضبط لاحق",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-7-1-11",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: لا يتعلم الوكيل في التعلم المعزز من إجابة صحيحة ثابتة لكل موقف.\nالعبارة الثانية: يستخدم RLHF التعلم المعزز لضبط نموذج لغة بعد تدريبه الأولي.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "اعتبار استخدام الطريقة في RLHF سببًا لخاصية أصلية فيها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن السبب في الأولى أن الوكيل يتعلم «خيارات أفضل من نتائج الإجراءات المجرَّبة» (ص 55)، وليس استخدامه في ضبط نماذج اللغة. والثانية تطبيق للطريقة: «ثم تستخدم إشارته في التعلم المعزز لضبط النموذج» (ص 70).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        55,
+        70
+      ],
+      "primaryPage": 55,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "خيارات أفضل من نتائج الإجراءات المجرَّبة",
+        "page": 55
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-33",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 33,
+    "title": "لماذا الضبط بعد التدريب الأولي؟",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-7-1-05",
+      "concept-7-1-12",
+      "concept-7-3-01",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد لا يتبع نموذج اللغة تعليمات المستخدم بصورة موثوقة بعد التدريب الأولي وحده.\nالعبارة الثانية: يتعلم نموذج اللغة في التدريب الأولي سياسة تزيد مكافآت مبنية على تفضيلات بشرية.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "correctAnswer": 2,
+    "correctAnswerText": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "misconceptionTrap": "نقل المكافأة والتفضيلات من مرحلة الضبط إلى مرحلة التدريب الأولي.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى صحيحة، والثانية خاطئة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى صحيحة: «قد لا يتبع النموذج الأساسي التعليمات أو قصد المستخدم بصورة موثوقة» (ص 69). والثانية خاطئة: التدريب الأولي «بناء نموذج لغة تعلّم استخدام الكلمات من كميات كبيرة من النصوص» (ص 70)، أما المكافأة المبنية على التفضيلات فتأتي في الضبط بعده.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        69,
+        70
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد لا يتبع النموذج الأساسي التعليمات أو قصد المستخدم بصورة موثوقة",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-34",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 34,
+    "title": "ثلاث سياسات ومصدر المكافأة",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-1-05",
+      "concept-7-1-12",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "مكافآت ثلاث سياسات جرّبها وكيل في محاكاة، خطوة بعد خطوة:\nالسياسة 1: ‎+6، +6، −5، −3\nالسياسة 2: ‎+1، +2، +2، +3\nالسياسة 3: ‎+9، −4، 0، +1\nأي سياسة تتفق مع هدف التعلم المعزز، ومن أين تأتي إشارة المكافأة إذا استُخدم المبدأ نفسه في RLHF؟",
+    "options": [
+      "السياسة 3، والإشارة من نموذج مكافأة مدرَّب على تفضيلات بشرية",
+      "السياسة 1، والإشارة من نموذج مكافأة مدرَّب على تفضيلات بشرية",
+      "السياسة 2، والإشارة من نموذج مكافأة مدرَّب على تفضيلات بشرية",
+      "السياسة 2، والإشارة من وسوم مرفقة بنصوص التدريب الأولي"
+    ],
+    "answer": "السياسة 2، والإشارة من نموذج مكافأة مدرَّب على تفضيلات بشرية",
+    "correctAnswer": 2,
+    "correctAnswerText": "السياسة 2، والإشارة من نموذج مكافأة مدرَّب على تفضيلات بشرية",
+    "misconceptionTrap": "الحكم من المكافأة الفورية بدل المجموع مع الزمن.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالسياسة 2، والإشارة من نموذج مكافأة مدرَّب على تفضيلات بشرية\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمجاميع: 6 + 6 − 5 − 3 = 4، و1 + 2 + 2 + 3 = 8، و9 − 4 + 0 + 1 = 6. والسياسة «تهدف إلى زيادة مجموع المكافآت المتوقعة مع الزمن» (ص 54). وفي RLHF «تستخدم تفضيلات بشرية لتدريب نموذج مكافأة» (ص 70).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) نظر إلى أكبر مكافأة أولى (+9)، والمجموع 6 فقط، والهدف هو المجموع مع الزمن.\n• (ب) جمع المكافآت الموجبة (12) وأهمل السالبة؛ المجموع الصحيح 4.\n• (د) المجموع صحيح، لكن إشارة RLHF لا تأتي من نصوص التدريب الأولي بل من بيانات التفضيل.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        54,
+        70
+      ],
+      "primaryPage": 54,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تهدف إلى زيادة مجموع المكافآت المتوقعة مع الزمن",
+        "page": 54
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-35",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 35,
+    "title": "مئة رد قبل الضبط وبعده",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-1-14",
+      "concept-7-3-05",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "فُحص 100 رد لمساعد لغوي قبل ضبطه بـRLHF، و100 رد بعده:\nاتبع التعليمات: 55 قبل، و88 بعد.\nفيه معلومة غير مدعومة: 20 قبل، و22 بعد.\nما القراءة التي تتفق مع الأرقام والكتاب؟",
+    "options": [
+      "فشل الضبط، لأن الردود ذات المعلومات غير المدعومة لم تنقص",
+      "تحسنت صحة المعلومات 33 نقطة مئوية، لأن اتباع التعليمات زاد بهذا القدر",
+      "تحسن اتباع التعليمات 33 نقطة مئوية، فأصبح نشر الردود دون مراجعة آمنًا",
+      "تحسن اتباع التعليمات 33 نقطة مئوية، وبقيت مراجعة المعلومات لازمة"
+    ],
+    "answer": "تحسن اتباع التعليمات 33 نقطة مئوية، وبقيت مراجعة المعلومات لازمة",
+    "correctAnswer": 3,
+    "correctAnswerText": "تحسن اتباع التعليمات 33 نقطة مئوية، وبقيت مراجعة المعلومات لازمة",
+    "misconceptionTrap": "اعتبار اتباع التعليمات وصحة المعلومات شيئًا واحدًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتحسن اتباع التعليمات 33 نقطة مئوية، وبقيت مراجعة المعلومات لازمة\n\n**توضيح المعلومة وفهمها ببساطة:**\n88 − 55 = 33 نقطة مئوية. و«قد يحسن RLHF اتباع التعليمات والأسلوب وبعض جوانب السلامة، لكنه لا يضمن الحقيقة أو الأمان أو ملاءمة كل مخرج» (ص 70)، فيبقى دور من «يراجع أو يوافق على ناتج النموذج» (ص 57).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) هدف الضبط تحسين السلوك، وقد ارتفع اتباع التعليمات؛ ولم يَعِد الكتاب بضمان الحقيقة.\n• (ب) اتباع التعليمات مقياس آخر، والمعلومات غير المدعومة لم تنقص بل صارت 22.\n• (ج) بقي 22 ردًا من 100 فيه معلومة غير مدعومة، وRLHF لا يضمن الحقيقة أو الأمان.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        57,
+        70
+      ],
+      "primaryPage": 70,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد يحسن RLHF اتباع التعليمات والأسلوب وبعض جوانب السلامة، لكنه لا يضمن الحقيقة أو الأمان أو ملاءمة كل مخرج",
+        "page": 70
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-36",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 36,
+    "title": "أين يقف الإنسان في المسار؟",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-7-1-14",
+      "concept-7-1-12",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "رتّب مسار مساعد لغوي ضُبط بـRLHF التقليدي حتى استخدام رده:\n(1) تدريب نموذج مكافأة من بيانات التفضيل.\n(2) بناء نموذج لغة من كميات كبيرة من النصوص.\n(3) مقارنة المقيّمين بين مخرجات النموذج.\n(4) موافقة شخص مسؤول على رد المساعد المضبوط قبل نشره.\n(5) ضبط النموذج بالتعلم المعزز.",
+    "options": [
+      "2 ← 1 ← 3 ← 5 ← 4",
+      "2 ← 3 ← 1 ← 5 ← 4",
+      "2 ← 3 ← 5 ← 1 ← 4",
+      "2 ← 4 ← 1 ← 5 ← 3"
+    ],
+    "answer": "2 ← 3 ← 1 ← 5 ← 4",
+    "correctAnswer": 1,
+    "correctAnswerText": "2 ← 3 ← 1 ← 5 ← 4",
+    "misconceptionTrap": "الخلط بين دورين بشريين: التقييم أثناء الضبط، والمراجعة أثناء الاستخدام.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 3 ← 1 ← 5 ← 4\n\n**توضيح المعلومة وفهمها ببساطة:**\nبعد التدريب الأولي «يقارن مقيّمون مخرجات أو يصنفونها لتكوين بيانات تفضيل» (ص 70)، ثم «يدرّب في المسار التقليدي نموذج مكافأة من بيانات التفضيل، ثم تستخدم إشارته في التعلم المعزز» (ص 70). أما الموافقة على الناتج فهي الإنسان في الحلقة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) درّب نموذج المكافأة قبل مقارنات المقيّمين التي تكوّن بيانات التفضيل.\n• (ج) بدأ التعلم المعزز قبل وجود نموذج المكافأة الذي يعطي الإشارة.\n• (د) بدّل بين مقارنة المقيّمين أثناء الضبط وموافقة المسؤول على الرد النهائي.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        70
+      ],
+      "primaryPage": 70,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يقارن مقيّمون مخرجات أو يصنفونها لتكوين بيانات تفضيل",
+        "page": 70
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-37",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 37,
+    "title": "أربعة أدوار تشبه التقييم",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-7-1-12",
+      "concept-7-1-13",
+      "concept-7-1-14",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في أربعة مواقف: (أ) حصل روبوت محاكاة على ‎+10 عند خروجه من المتاهة، (ب) فضّل شخصان ردًا على آخر لتكوين بيانات تضبط المساعد، (ج) صحح محرر رد المساعد ثم وافق على نشره، (د) أُرفقت كلمة «عادية» برسالة قديمة لتدريب مصنّف. ما المصطلحات المناسبة بالترتيب؟",
+    "options": [
+      "مكافأة، ثم إنسان في الحلقة، ثم تقييم بشري في RLHF، ثم وسم",
+      "مكافأة، ثم تقييم بشري في RLHF، ثم إنسان في الحلقة، ثم وسم",
+      "وسم، ثم تقييم بشري في RLHF، ثم إنسان في الحلقة، ثم مكافأة",
+      "مكافأة، ثم وسم، ثم إنسان في الحلقة، ثم تقييم بشري في RLHF"
+    ],
+    "answer": "مكافأة، ثم تقييم بشري في RLHF، ثم إنسان في الحلقة، ثم وسم",
+    "correctAnswer": 1,
+    "correctAnswerText": "مكافأة، ثم تقييم بشري في RLHF، ثم إنسان في الحلقة، ثم وسم",
+    "misconceptionTrap": "اعتبار كل تدخل بشري نوعًا واحدًا، دون السؤال: أثناء التدريب أم الضبط أم الاستخدام؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمكافأة، ثم تقييم بشري في RLHF، ثم إنسان في الحلقة، ثم وسم\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمكافأة «قيمة تقيس مدى جودة إجراء ما» (ص 54)، والمقيّمون يعملون «لتكوين بيانات تفضيل وفق معايير محددة» (ص 70)، والإنسان في الحلقة «شخص يراجع أو يوافق على ناتج النموذج» (ص 57)، والوسم «الإجابة الصحيحة المعروفة المرفقة بالبيانات» (ص 57).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) تفضيل الشخصين يكوّن بيانات للضبط، أما المحرر فيوافق على ناتج جاهز.\n• (ج) +10 إشارة عددية بعد فعل، وكلمة «عادية» إجابة صحيحة مرفقة بمثال.\n• (د) التفضيل بين ردين ليس إجابة صحيحة مرفقة بمدخل، والموقف (د) هو الوسم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        54,
+        57,
+        70
+      ],
+      "primaryPage": 54,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قيمة تقيس مدى جودة إجراء ما",
+        "page": 54
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-38",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 38,
+    "title": "أربعة أوصاف لـRLHF",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-7-1-11",
+      "concept-7-1-12",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "يعرف طالب التعلم المعزز في الألعاب، ويريد أن يصف RLHF في مساره التقليدي. جميع أوصافه التالية سليمة، ما عدا:",
+    "options": [
+      "تتحدد جودة المساعد بمقارنات المقيّمين وحدها بعد اكتمال الضبط",
+      "تأتي إشارة المكافأة من نموذج مدرَّب، لا من بيئة كما في الألعاب",
+      "يأتي استخدام التعلم المعزز بعد بناء نموذج لغة من النصوص",
+      "قد يتحسن الأسلوب واتباع التعليمات من دون ضمان الحقيقة"
+    ],
+    "answer": "تتحدد جودة المساعد بمقارنات المقيّمين وحدها بعد اكتمال الضبط",
+    "correctAnswer": 0,
+    "correctAnswerText": "تتحدد جودة المساعد بمقارنات المقيّمين وحدها بعد اكتمال الضبط",
+    "misconceptionTrap": "اعتبار الضبط بالتفضيلات البشرية العامل الوحيد في جودة المساعد.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتتحدد جودة المساعد بمقارنات المقيّمين وحدها بعد اكتمال الضبط\n\n**توضيح المعلومة وفهمها ببساطة:**\nكلمة «وحدها» أفسدت الوصف، فالكتاب يقول: «وتعتمد جودة المساعد أيضًا على التدريب المسبق وطرق الضبط الأخرى وتصميم النظام والأدوات والتقييم المستمر» (ص 70).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) وصف سليم: يُدرَّب نموذج مكافأة على التفضيلات ثم تُستخدم إشارته في الضبط.\n• (ج) وصف سليم: التدريب الأولي هو المرحلة الأولى والضبط هو الثالثة.\n• (د) وصف سليم: يحسن بعض الجوانب ولا يضمن الحقيقة أو الأمان.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        70
+      ],
+      "primaryPage": 70,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وتعتمد جودة المساعد أيضًا على التدريب المسبق وطرق الضبط الأخرى وتصميم النظام والأدوات والتقييم المستمر",
+        "page": 70
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-39",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 39,
+    "title": "ذراع آلية ومساعد لغوي",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-7-1-05",
+      "concept-7-3-05",
+      "concept-7-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "شركة تطور نظامين: ذراعًا آلية تتعلم رص الصناديق بالتجربة ولها هدف يمكن قياسه، ونموذج لغة أساسيًا يكتب جيدًا لكنه لا يتبع التعليمات بصورة موثوقة. ما الخطة الأنسب للنظامين بالترتيب؟",
+    "options": [
+      "تجربة بمكافأة في المخزن المزدحم، ثم مقارنات بشرية لبناء نموذج مكافأة",
+      "تجربة بمكافأة في محاكاة، ثم مقارنات بشرية لبناء نموذج مكافأة",
+      "تجربة بمكافأة في محاكاة، ثم زيادة نصوص التدريب الأولي وحدها",
+      "تجميع لبيانات الحركات في محاكاة، ثم مقارنات بشرية لبناء نموذج مكافأة"
+    ],
+    "answer": "تجربة بمكافأة في محاكاة، ثم مقارنات بشرية لبناء نموذج مكافأة",
+    "correctAnswer": 1,
+    "correctAnswerText": "تجربة بمكافأة في محاكاة، ثم مقارنات بشرية لبناء نموذج مكافأة",
+    "misconceptionTrap": "اختيار الطريقة الصحيحة في البيئة الخطأ، أو علاج مشكلة السلوك بمزيد من النصوص.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتجربة بمكافأة في محاكاة، ثم مقارنات بشرية لبناء نموذج مكافأة\n\n**توضيح المعلومة وفهمها ببساطة:**\nيناسب التعلم المعزز وكيلًا يستطيع «التفاعل مع بيئة آمنة ومناسبة» (ص 55)، أما نظام الكتابة فينطبق عليه: «قد لا يتبع النموذج الأساسي التعليمات أو قصد المستخدم بصورة موثوقة» (ص 69)، فيحتاج إلى ضبط مثل RLHF.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التعلم المعزز يحتاج إلى بيئة آمنة، وغالبًا تُستخدم المحاكيات لتجنب مخاطر العالم الحقيقي.\n• (ج) النموذج يكتب جيدًا، والمشكلة في اتباع التعليمات، ولهذا تُستخدم مراحل ضبط لاحقة.\n• (د) التجميع يبحث عن بنية في بيانات بلا أهداف، ولا يتعلم اختيار الأفعال بالتجربة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        55,
+        69
+      ],
+      "primaryPage": 55,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "التفاعل مع بيئة آمنة ومناسبة",
+        "page": 55
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-40",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 40,
+    "title": "المكافأة في اللعبة وفي المساعد",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-7-1-05",
+      "concept-7-1-06",
+      "concept-7-1-12",
+      "concept-7-3-05",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "قارن بين تعلم وكيل في لعبة وضبط مساعد لغوي بـRLHF من حيث: (1) مصدر المكافأة، (2) ما الذي يتحسن. ثم علّل: لماذا لا تُعد مقارنات المقيّمين وسومًا كوسوم التصنيف؟ ولماذا قد يحصل رد على مكافأة عالية وفيه معلومة خاطئة؟",
+    "options": [],
+    "answer": "المصدر: في اللعبة تأتي المكافأة من البيئة بعد فعل الوكيل، وفي RLHF من نموذج مكافأة دُرّب على تفضيلات بشرية. ما يتحسن: في اللعبة سياسة اختيار الأفعال لزيادة مجموع المكافآت، وفي RLHF سلوك النموذج مثل اتباع التعليمات والأسلوب وبعض جوانب السلامة. المقارنات ليست وسومًا لأن الوسم إجابة صحيحة معروفة مرفقة بالمدخل، أما المقارنة فتبيّن تفضيل مخرج على آخر وفق معايير محددة. وقد يحصل رد خاطئ على مكافأة عالية لأن المكافأة مبنية على التفضيل لا على ضمان الحقيقة، والهلوسة قد تأتي بصياغة مقنعة.",
+    "modelAnswer": "المصدر: في اللعبة تأتي المكافأة من البيئة بعد فعل الوكيل، وفي RLHF من نموذج مكافأة دُرّب على تفضيلات بشرية. ما يتحسن: في اللعبة سياسة اختيار الأفعال لزيادة مجموع المكافآت، وفي RLHF سلوك النموذج مثل اتباع التعليمات والأسلوب وبعض جوانب السلامة. المقارنات ليست وسومًا لأن الوسم إجابة صحيحة معروفة مرفقة بالمدخل، أما المقارنة فتبيّن تفضيل مخرج على آخر وفق معايير محددة. وقد يحصل رد خاطئ على مكافأة عالية لأن المكافأة مبنية على التفضيل لا على ضمان الحقيقة، والهلوسة قد تأتي بصياغة مقنعة.",
+    "keyPoints": [
+      "المكافأة: من البيئة، أو من نموذج مكافأة مبني على تفضيلات",
+      "ما يتحسن: سياسة الأفعال، أو سلوك النموذج وأسلوبه",
+      "الوسم إجابة صحيحة معروفة، والمقارنة تفضيل بين مخرجات",
+      "التفضيل لا يضمن الحقيقة، والخطأ قد يبدو مقنعًا"
+    ],
+    "misconceptionTrap": "اعتبار رضا المقيّم دليلًا على صحة المعلومة.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالوسم «الإجابة الصحيحة المعروفة المرفقة بالبيانات» (ص 57)، وRLHF «لا يضمن الحقيقة أو الأمان أو ملاءمة كل مخرج» (ص 70).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        57,
+        70
+      ],
+      "primaryPage": 57,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الإجابة الصحيحة المعروفة المرفقة بالبيانات",
+        "page": 57
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-41",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 41,
+    "title": "قارئ الإيصالات",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-1-03",
+      "concept-7-1-14",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "يقرأ نظام صور الإيصالات ويكتب ملخصًا لها. أخطأ في خطوط يد نادرة في بيانات تدريبه، وذكر في ملخص آخر بندًا لا وجود له بصياغة واثقة. أي العبارات صحيحة؟\n(1) قد يرجع الخطأ الأول إلى بيانات غير ممثلة.\n(2) الخطأ الأول هو مشكلة الصندوق الأسود.\n(3) الخطأ الثاني هلوسة، والصياغة الواثقة لا تنفي ذلك.\n(4) تزداد الحاجة إلى المراجعة إذا بُنيت على الملخص قرارات مالية مؤثرة في الناس.",
+    "options": [
+      "1 و3 و4",
+      "1 و2 و3",
+      "1 و3 فقط",
+      "2 و3 و4"
+    ],
+    "answer": "1 و3 و4",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و3 و4",
+    "misconceptionTrap": "تسمية كل خطأ في النموذج «صندوقًا أسود».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 و4\n\n**توضيح المعلومة وفهمها ببساطة:**\n«وقد تؤدي البيانات غير الممثلة إلى فروق غير عادلة أو انخفاض الدقة لبعض الحالات» (ص 51)، والهلوسة «معلومة غير صحيحة أو مختلقة أو غير مدعومة بالمصدر، مع صياغة قد تبدو مقنعة» (ص 69)، والرقابة «تزداد الحاجة إليها في القرارات المؤثرة في الناس» (ص 51).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الصندوق الأسود صعوبة رؤية أساس الحكم، أما الموقف فذكر سبب الخطأ: ندرة الخطوط في التدريب.\n• (ج) العبارة 4 صحيحة: تزداد الحاجة إلى الرقابة في القرارات المؤثرة في الناس.\n• (د) العبارة 2 سمّت ضعف التمثيل صندوقًا أسود، والعبارة 1 صحيحة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        69
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وقد تؤدي البيانات غير الممثلة إلى فروق غير عادلة أو انخفاض الدقة لبعض الحالات",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-42",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 42,
+    "title": "تفوق على الأطباء في اختبار واحد",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-1-03",
+      "concept-7-1-14",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "تفوقت شبكة على أداء البشر في اختبار محدد لفرز صور الأشعة، ويصعب تفسير أحكامها. أي العبارات صحيحة؟\n(1) يعني تفوقها أنها تفهم الطب فهمًا عامًا.\n(2) قد يضعف أداؤها خارج ظروف ذلك الاختبار.\n(3) صعوبة تفسير حكمها تثبت أن الحكم خاطئ.\n(4) لا يلغي تفوقها مراجعة طبيب للحالات المؤثرة.\n(5) قد تخطئ في صورة مع أن أداءها العام مرتفع.",
+    "options": [
+      "2 و4 و5",
+      "2 و3 و4",
+      "1 و4 و5",
+      "2 و4 فقط"
+    ],
+    "answer": "2 و4 و5",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و4 و5",
+    "misconceptionTrap": "الانتقال من «تفوق في اختبار» إلى «يفهم»، ومن «لا نعرف السبب» إلى «الحكم خاطئ».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 و5\n\n**توضيح المعلومة وفهمها ببساطة:**\nقد يتفوق التعلم العميق في اختبار محدد «لكنه قد يفشل خارج ظروف التقييم ولا يعني امتلاك ذكاء عام» (ص 63)، والصندوق الأسود «يصعب رؤية أساس الحكم» (ص 51)، «ولا يضمن التدريب صحة كل تنبؤ» (ص 61).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الصندوق الأسود يعني صعوبة رؤية أساس الحكم، ولا يعني أن الحكم خاطئ.\n• (ج) التفوق في اختبار محدد لا يعني فهمًا عامًا ولا ذكاءً عامًا.\n• (د) العبارة 5 صحيحة: لا يضمن التدريب صحة كل تنبؤ.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        61,
+        63
+      ],
+      "primaryPage": 63,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لكنه قد يفشل خارج ظروف التقييم ولا يعني امتلاك ذكاء عام",
+        "page": 63
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-43",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 43,
+    "title": "اسم مختلق ونموذج غامض",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-7-1-03",
+      "concept-7-3-01",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد يذكر نموذج لغة اسمًا مختلقًا بصياغة تبدو مقنعة.\nالعبارة الثانية: قد يصعب على المستخدم رؤية أساس الحكم في بعض نماذج التعلم الآلي.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "اعتبار الصندوق الأسود سببًا للهلوسة لأن كليهما من حدود النماذج.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن صعوبة رؤية أساس الحكم لا تُنتج المعلومة المختلقة؛ فالكتاب يربط ظهورها بأن النموذج «لا يملك في هدف التنبؤ وحده ضمانًا لصحة الادعاءات» (ص 69). أما الثانية فتصف مشكلة الصندوق الأسود: «يصعب رؤية أساس الحكم» (ص 51).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا يملك في هدف التنبؤ وحده ضمانًا لصحة الادعاءات",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-44",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 44,
+    "title": "نسبة كلية تخفي مجموعة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-2-06",
+      "concept-7-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "نموذج يقرأ الأرقام المكتوبة بخط اليد. نتيجة الاختبار على صور منفصلة:\nخطوط مدارس المدينة: 864 صحيحة من 900.\nخطوط مدارس القرى: 60 صحيحة من 100.\nوكانت خطوط القرى 2% فقط من أمثلة التدريب. ما القراءة الأنسب؟",
+    "options": [
+      "النسبة الكلية 92.4%، وهي تدل على أداء متقارب في المجموعتين",
+      "الفرق بين المجموعتين 36 نقطة مئوية، وقد يرجع إلى ضعف تمثيل خطوط القرى",
+      "النسبة الكلية 78%، وقد خفضها ضعف تمثيل خطوط القرى",
+      "الفرق بين المجموعتين 36 نقطة مئوية، ويدل على فرط تخصيص لخطوط القرى"
+    ],
+    "answer": "الفرق بين المجموعتين 36 نقطة مئوية، وقد يرجع إلى ضعف تمثيل خطوط القرى",
+    "correctAnswer": 1,
+    "correctAnswerText": "الفرق بين المجموعتين 36 نقطة مئوية، وقد يرجع إلى ضعف تمثيل خطوط القرى",
+    "misconceptionTrap": "الاكتفاء بالنسبة الكلية التي تسيطر عليها المجموعة الأكبر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالفرق بين المجموعتين 36 نقطة مئوية، وقد يرجع إلى ضعف تمثيل خطوط القرى\n\n**توضيح المعلومة وفهمها ببساطة:**\n864 ÷ 900 = 96%، و60 ÷ 100 = 60%، والفرق 36 نقطة مئوية. و«قد تؤدي البيانات غير الممثلة إلى فروق غير عادلة أو انخفاض الدقة لبعض الحالات» (ص 51)، لذلك نقيس الأداء «على كل فئة» (ص 65).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) النسبة الكلية صحيحة حسابيًا (924 ÷ 1000)، لكنها أخفت 96% مقابل 60%.\n• (ج) حسب متوسط النسبتين (96 و60) وأهمل اختلاف عدد الصور؛ النسبة الكلية 92.4%.\n• (د) الفرق صحيح، لكن خطوط القرى قليلة في التدريب، ولم يُذكر أداء مرتفع عليها فيه.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        65
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد تؤدي البيانات غير الممثلة إلى فروق غير عادلة أو انخفاض الدقة لبعض الحالات",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-45",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 45,
+    "title": "أربعون ادعاءً في مقال",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-7-1-14",
+      "concept-7-3-02",
+      "concept-7-3-09"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب مساعد لغوي مقالًا فيه 40 ادعاءً. قابلها محرر مسؤول بالمصدر المعتمد:\n28 ادعاءً أيدها المصدر.\n7 ادعاءات خالفها المصدر.\n5 ادعاءات لا يدعمها المصدر ولا أي مصدر آخر وجده.\nما نسبة الادعاءات التي ينطبق عليها وصف الهلوسة في الكتاب؟",
+    "options": [
+      "17.5%",
+      "12.5%",
+      "42.9%",
+      "30%"
+    ],
+    "answer": "30%",
+    "correctAnswer": 3,
+    "correctAnswerText": "30%",
+    "misconceptionTrap": "حصر الهلوسة في ما ثبت خطؤه، وترك ما لا يدعمه مصدر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n30%\n\n**توضيح المعلومة وفهمها ببساطة:**\nالهلوسة «معلومة غير صحيحة أو مختلقة أو غير مدعومة قد تبدو مقنعة» (ص 68)، فالعدد 7 + 5 = 12، والنسبة 12 ÷ 40 = 30%. وكشفها المحرر بالتحقق من الحقائق: «التحقق من صحة ادعاء ما بمقارنته بمصدر موثوق» (ص 73).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) حسب المخالفة للمصدر فقط (7 ÷ 40)، والتعريف يشمل غير المدعوم أيضًا.\n• (ب) حسب غير المدعوم فقط (5 ÷ 40)، والمعلومة غير الصحيحة هلوسة كذلك.\n• (ج) البسط صحيح (12)، لكنه قسم على الادعاءات المؤيدة (28) بدل كل الادعاءات (40).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        68,
+        73
+      ],
+      "primaryPage": 68,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "معلومة غير صحيحة أو مختلقة أو غير مدعومة قد تبدو مقنعة",
+        "page": 68
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-46",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 46,
+    "title": "أربع شكاوى من أربعة أنظمة",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-1-03",
+      "concept-7-2-07",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "أربع شكاوى: (أ) «يخطئ كثيرًا مع سكان القرى، وأغلب بيانات تدريبه من المدن»، (ب) «أصاب في صور تدريبه كلها، وأخطأ في نصف صور جديدة من المصدر نفسه»، (ج) «ذكر بثقة كتابًا لا وجود له»، (د) «رفض الطلب، ولا يستطيع أحد معرفة أساس الرفض». ما المشكلة المناسبة لكل شكوى بالترتيب؟",
+    "options": [
+      "فرط تخصيص، ثم تحيز، ثم هلوسة، ثم صندوق أسود",
+      "تحيز، ثم فرط تخصيص، ثم صندوق أسود، ثم هلوسة",
+      "تحيز، ثم فرط تخصيص، ثم هلوسة، ثم صندوق أسود",
+      "صندوق أسود، ثم فرط تخصيص، ثم هلوسة، ثم تحيز"
+    ],
+    "answer": "تحيز، ثم فرط تخصيص، ثم هلوسة، ثم صندوق أسود",
+    "correctAnswer": 2,
+    "correctAnswerText": "تحيز، ثم فرط تخصيص، ثم هلوسة، ثم صندوق أسود",
+    "misconceptionTrap": "الخلط بين ضعف التعميم على كل جديد وضعف الأداء على فئة بعينها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتحيز، ثم فرط تخصيص، ثم هلوسة، ثم صندوق أسود\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتحيز «بيانات منحرفة تؤدي إلى أحكام منحرفة» (ص 51)، وفرط التخصيص يظهر حين يكون «انخفاض خطأ التدريب وحده لا يكفي» (ص 62)، والهلوسة «معلومة غير صحيحة أو مختلقة أو غير مدعومة» (ص 68)، والصندوق الأسود «يصعب رؤية أساس الحكم» (ص 51).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الشكوى (أ) سببها بيانات غير ممثلة لفئة، و(ب) فرق بين أداء التدريب وأداء الصور الجديدة.\n• (ب) الكتاب المختلق هلوسة، وغياب أساس الحكم هو الصندوق الأسود.\n• (د) الشكوى (أ) ذكرت السبب وهو انحراف البيانات، و(د) لم تذكر فئة مظلومة بل حكمًا بلا أساس ظاهر.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        62,
+        68
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بيانات منحرفة تؤدي إلى أحكام منحرفة",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-47",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 47,
+    "title": "ضوابط لطلبات القروض",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-7-1-03",
+      "concept-7-1-14",
+      "concept-7-2-07",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "يستخدم بنك نموذجًا يشير إلى طلبات القروض الخطرة، ومساعدًا لغويًا يكتب رسائل للعملاء. جميع الضوابط التالية يؤيدها الكتاب، ما عدا:",
+    "options": [
+      "مراجعة موظف للطلبات التي أشار إليها النموذج قبل القرار",
+      "قبول شرح المساعد لسبب الرفض إذا كانت صياغته واثقة ومتسقة",
+      "قياس أداء النموذج لكل فئة من العملاء على طلبات منفصلة",
+      "مقابلة المعلومات المهمة في الرسائل بمصدر موثوق قبل إرسالها"
+    ],
+    "answer": "قبول شرح المساعد لسبب الرفض إذا كانت صياغته واثقة ومتسقة",
+    "correctAnswer": 1,
+    "correctAnswerText": "قبول شرح المساعد لسبب الرفض إذا كانت صياغته واثقة ومتسقة",
+    "misconceptionTrap": "علاج غموض نموذج بكلام مقنع من نموذج آخر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nقبول شرح المساعد لسبب الرفض إذا كانت صياغته واثقة ومتسقة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالشرح الواثق قد يكون هلوسة، فالكتاب يقول: «الطلاقة لا تساوي الحقيقة، والتحقق ضروري» (ص 71)، وصعوبة رؤية أساس حكم النموذج الأول لا يحلها نص مقنع.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يؤيده الكتاب: يشير النموذج إلى الطلبات ليراجعها موظف بشري، والقرار مؤثر في الناس.\n• (ج) يؤيده الكتاب: التقييم على بيانات منفصلة، واختبار أثر البيانات على كل فئة.\n• (د) يؤيده الكتاب: التحقق من الادعاءات المهمة ضروري لأن الطلاقة لا تضمن الحقيقة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        71
+      ],
+      "primaryPage": 71,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الطلاقة لا تساوي الحقيقة، والتحقق ضروري",
+        "page": 71
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-48",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 48,
+    "title": "مقال عن معلم محلي",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-7-1-14",
+      "concept-7-3-08",
+      "concept-7-3-09",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب مساعد توليدي مضبوط بـRLHF مقالًا عن معلم محلي لموقع المدرسة، وفيه تواريخ وأسماء. ما الإجراء الذي يتفق مع الكتاب قبل النشر؟",
+    "options": [
+      "مراجعة التواريخ والأسماء في مصادر مستقلة، ثم موافقة شخص مسؤول",
+      "سؤال المساعد نفسه عن صحة التواريخ والأسماء، ثم موافقة شخص مسؤول",
+      "مراجعة التواريخ والأسماء في مصادر مستقلة، ثم نشر آلي بلا مسؤول",
+      "توليد المقال مرتين والإبقاء على المتكرر، ثم موافقة شخص مسؤول"
+    ],
+    "answer": "مراجعة التواريخ والأسماء في مصادر مستقلة، ثم موافقة شخص مسؤول",
+    "correctAnswer": 0,
+    "correctAnswerText": "مراجعة التواريخ والأسماء في مصادر مستقلة، ثم موافقة شخص مسؤول",
+    "misconceptionTrap": "اعتبار الضبط بـRLHF أو تكرار الإجابة بديلًا عن المصدر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمراجعة التواريخ والأسماء في مصادر مستقلة، ثم موافقة شخص مسؤول\n\n**توضيح المعلومة وفهمها ببساطة:**\nيطلب الكتاب أمرين معًا: «راجع التواريخ والأسماء والأماكن في مصادر موثوقة ومستقلة» (ص 73)، و«اجعل شخصًا مسؤولًا يراجع النص قبل النشر» (ص 73).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) المساعد ليس مصدرًا مستقلًا، وقد يكرر المعلومة المختلقة بصياغة مقنعة.\n• (ج) التحقق سليم، لكن الكتاب يطلب شخصًا مسؤولًا يراجع النص قبل النشر.\n• (د) تكرار المعلومة من النموذج نفسه لا يقابلها بمصدر موثوق.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        73
+      ],
+      "primaryPage": 73,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "راجع التواريخ والأسماء والأماكن في مصادر موثوقة ومستقلة",
+        "page": 73
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-49",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 49,
+    "title": "بيانات متوازنة بلا هلوسة؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا صارت بيانات تدريب نموذج اللغة ممثلة لكل الفئات زالت الهلوسة؛ لأن تحيز البيانات هو سببها الوحيد.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "البيانات الممثلة قد تقلل التحيز، لكنها لا تضمن زوال الهلوسة؛ فللهلوسة أسباب متعددة، وهدف التنبؤ بالرمز التالي لا يضمن وحده صحة الادعاءات.",
+    "misconceptionTrap": "إرجاع كل خطأ في النظام إلى تحيز البيانات.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\n«وللهلوسة أسباب متعددة، فلا تنسب إلى عامل واحد فقط» (ص 69)، أما التحيز فهو «بيانات منحرفة تؤدي إلى أحكام منحرفة» (ص 51).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وللهلوسة أسباب متعددة، فلا تنسب إلى عامل واحد فقط",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-50",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 50,
+    "title": "نظامان في مستشفى",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-1-14",
+      "concept-7-2-07",
+      "concept-7-3-02",
+      "concept-7-3-09"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "في مستشفى نظامان: شبكة تصنف صور الأشعة إلى «طبيعية» و«غير طبيعية» وأصابت في 98% من صور تدريبها، ومساعد لغوي يكتب ملخص الحالة بأسلوب واثق. علّل لماذا لا يكفي كل من الدليلين للثقة بالنظام، ثم اقترح ضمانة تخص كل نظام وضمانة مشتركة بينهما.",
+    "options": [],
+    "answer": "نسبة 98% قيست على صور التدريب، فقد يكون هناك فرط تخصيص ولا نعرف مدى التعميم. والأسلوب الواثق لا يثبت الصحة، لأن المساعد يولد رمزًا بعد آخر وفق الاحتمال وقد يهلوس. ضمانة الشبكة: قياس الأداء على صور منفصلة، ولكل فئة من المرضى لكشف التحيز. ضمانة المساعد: مقابلة ما في الملخص بالسجلات أو بمصدر موثوق. الضمانة المشتركة: طبيب مسؤول يراجع الناتج قبل القرار، لأن القرار الطبي مؤثر في الناس وعالي الخطورة.",
+    "modelAnswer": "نسبة 98% قيست على صور التدريب، فقد يكون هناك فرط تخصيص ولا نعرف مدى التعميم. والأسلوب الواثق لا يثبت الصحة، لأن المساعد يولد رمزًا بعد آخر وفق الاحتمال وقد يهلوس. ضمانة الشبكة: قياس الأداء على صور منفصلة، ولكل فئة من المرضى لكشف التحيز. ضمانة المساعد: مقابلة ما في الملخص بالسجلات أو بمصدر موثوق. الضمانة المشتركة: طبيب مسؤول يراجع الناتج قبل القرار، لأن القرار الطبي مؤثر في الناس وعالي الخطورة.",
+    "keyPoints": [
+      "98% على صور التدريب لا تثبت التعميم",
+      "الثقة في الصياغة لا تنفي الهلوسة",
+      "للشبكة: صور منفصلة وقياس لكل فئة",
+      "للمساعد: مقابلة المعلومات بمصدر موثوق",
+      "للاثنين: إنسان مسؤول يراجع قبل القرار"
+    ],
+    "misconceptionTrap": "اقتراح ضمانة واحدة للنظامين وإهمال أن لكل منهما خطأ مختلفًا.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nبعد التدريب «يُقاس الأداء على بيانات تحقق أو اختبار منفصلة لمعرفة مدى التعميم على أمثلة جديدة» (ص 61)، و«الطلاقة لا تساوي الحقيقة» (ص 71)، و«يزداد الاحتياج إلى رقابة بشرية كلما ارتفعت خطورة القرار» (ص 51).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        61,
+        71
+      ],
+      "primaryPage": 61,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يُقاس الأداء على بيانات تحقق أو اختبار منفصلة لمعرفة مدى التعميم على أمثلة جديدة",
+        "page": 61
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-51",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 51,
+    "title": "ثلاث مهام في مدرسة واحدة",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-1-08",
+      "concept-7-1-10",
+      "concept-7-1-14",
+      "concept-7-3-02",
+      "concept-7-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "تنفذ مدرسة ثلاث مهام: 1- التنبؤ بالطلاب المحتاجين إلى دعم من سجلات سابقة فئاتها معروفة. 2- تقسيم عادات الدراسة دون فئات معروفة. 3- كتابة رسالة لولي الأمر بمساعد لغوي. أي العبارات صحيحة؟\n(1) المهمة الأولى تصنيف، والثانية تجميع.\n(2) قد تحتوي الرسالة على معلومة غير مدعومة رغم سلامة لغتها.\n(3) ناتج المهمة الثانية يثبت أن المجموعات حقيقية.\n(4) تحتاج نتائج المهام الثلاث إلى فحص بشري قبل الاعتماد عليها.",
+    "options": [
+      "1 و2 و3",
+      "1 و4 فقط",
+      "2 و3 و4",
+      "1 و2 و4"
+    ],
+    "answer": "1 و2 و4",
+    "correctAnswer": 3,
+    "correctAnswerText": "1 و2 و4",
+    "misconceptionTrap": "اعتبار ناتج التجميع حقيقة مكتشفة لا يلزم تفسيرها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و2 و4\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتجميع قد يكشف بنية محتملة، وبعد التشغيل «يجب تفسير النتائج وفحص معقوليتها» (ص 54)، والتصنيف يعتمد على فئات معروفة، والهلوسة «قد تبدو مقنعة» (ص 68)، والإنسان في الحلقة «شخص يراجع أو يوافق على ناتج النموذج» (ص 57).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التجميع يكشف بنية محتملة وفق السمات والمقياس، ولا يثبت أن المجموعات حقيقية.\n• (ب) العبارة 2 صحيحة: الهلوسة قد تأتي بصياغة تبدو مقنعة.\n• (ج) العبارة 3 حولت الاحتمال إلى إثبات، والعبارة 1 صحيحة لأن الفرق هو وجود الوسوم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        54,
+        57,
+        68
+      ],
+      "primaryPage": 54,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يجب تفسير النتائج وفحص معقوليتها",
+        "page": 54
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-52",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 52,
+    "title": "ملاحظة مصورة يلخصها مساعد",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-2-03",
+      "concept-7-3-06",
+      "concept-7-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "يقرأ مساعد متعدد الوسائط صورة ملاحظة مكتوبة بخط اليد ثم يلخصها كتابة. أي العبارات صحيحة؟\n(1) دعمه للصورة والنص يعني أنه يدعم الفيديو أيضًا.\n(2) الربط بين الوسيطين يغني عن فحص خصوصية الصورة.\n(3) قد تحول الطبقات المخفية قيم الصورة إلى تمثيلات جديدة.\n(4) قد يخطئ أكثر في خطوط قليلة التمثيل في بيانات تدريبه.",
+    "options": [
+      "1 و3 و4",
+      "2 و3 و4",
+      "3 و4 فقط",
+      "1 و4 فقط"
+    ],
+    "answer": "3 و4 فقط",
+    "correctAnswer": 2,
+    "correctAnswerText": "3 و4 فقط",
+    "misconceptionTrap": "فهم «متعدد الوسائط» على أنه «كل الوسائط».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nتعدد الوسائط «لا يعني أن كل نظام يدعم جميع الأنواع» (ص 70)، و«لا يلغي الحاجة إلى فحص الدقة والخصوصية وحقوق الاستخدام والتحيز والسلامة في كل وسيط» (ص 71)، والطبقة المخفية «تحول تمثيل البيانات إلى تمثيلات جديدة تتعلمها الشبكة» (ص 60).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) تعدد الوسائط لا يعني دعم جميع الأنواع؛ فالقدرات تختلف بحسب النظام.\n• (ب) تعدد الوسائط لا يلغي فحص الدقة والخصوصية والتحيز في كل وسيط.\n• (د) العبارة 1 عممت من وسيطين إلى الكل، والعبارة 3 صحيحة: هذا دور الطبقات المخفية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        60,
+        70,
+        71
+      ],
+      "primaryPage": 70,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا يعني أن كل نظام يدعم جميع الأنواع",
+        "page": 70
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-53",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 53,
+    "title": "تحيز في كل وسيط",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-2-03",
+      "concept-7-3-06",
+      "concept-7-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يحتاج النظام الذي يعالج الصور والنصوص إلى فحص التحيز في كل وسيط منهما.\nالعبارة الثانية: تُمثَّل الصور والنصوص داخل الحاسوب بقيم عددية.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "الربط بين العبارتين لأن موضوعهما واحد، مع أن السبب هو البيانات لا شكل تمثيلها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن التمثيل العددي ليس سبب فحص التحيز؛ السبب أن «بيانات منحرفة تؤدي إلى أحكام منحرفة» (ص 51) في أي وسيط. أما الثانية فحقيقة مستقلة: «تمثل البيانات داخل الحاسوب بقيم عددية» (ص 71).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        71
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بيانات منحرفة تؤدي إلى أحكام منحرفة",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-54",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 54,
+    "title": "ملخص سليم اللغة قبل قرار مؤثر",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-7-1-14",
+      "concept-7-3-01",
+      "concept-7-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يحتاج ملخص يكتبه نموذج لغة إلى مراجعة إنسان قبل قرار مؤثر، ولو كانت لغته سليمة.\nالعبارة الثانية: هدف التنبؤ بالرمز التالي لا يضمن وحده صحة الادعاءات.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "الحكم بعدم التفسير لأن إحدى العبارتين عن الإنسان والأخرى عن الاحتمالات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، والثانية هي السبب: النموذج «لا يملك في هدف التنبؤ وحده ضمانًا لصحة الادعاءات» (ص 69)، فسلامة اللغة لا تكفي، ويلزم «شخص يراجع أو يوافق على ناتج النموذج» (ص 57).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        57,
+        69
+      ],
+      "primaryPage": 69,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا يملك في هدف التنبؤ وحده ضمانًا لصحة الادعاءات",
+        "page": 69
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-55",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 55,
+    "title": "من الشكوى إلى الرد",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-7-1-13",
+      "concept-7-2-05",
+      "concept-7-2-07",
+      "concept-7-3-08",
+      "concept-7-3-09"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "تبني شركة شبكة تصنف الشكاوى ومساعدًا يصوغ الردود. رتّب الخطوات:\n(1) وسم شكاوى قديمة بفئاتها المحددة.\n(2) تحديد المهمة وفئاتها وطريقة التقييم.\n(3) قياس أداء الشبكة على شكاوى لم تدخل التدريب.\n(4) تعديل معلمات الشبكة لتقليل الخسارة.\n(5) مقابلة معلومات الرد بمصدر موثوق.\n(6) صياغة المساعد ردًا على شكوى صنفتها الشبكة المقيَّمة.",
+    "options": [
+      "1 ← 2 ← 4 ← 3 ← 6 ← 5",
+      "2 ← 1 ← 3 ← 4 ← 6 ← 5",
+      "2 ← 1 ← 4 ← 3 ← 5 ← 6",
+      "2 ← 1 ← 4 ← 3 ← 6 ← 5"
+    ],
+    "answer": "2 ← 1 ← 4 ← 3 ← 6 ← 5",
+    "correctAnswer": 3,
+    "correctAnswerText": "2 ← 1 ← 4 ← 3 ← 6 ← 5",
+    "misconceptionTrap": "البدء بالبيانات قبل تحديد المهمة، أو الخلط بين اختبار الشبكة والتحقق من الرد.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 1 ← 4 ← 3 ← 6 ← 5\n\n**توضيح المعلومة وفهمها ببساطة:**\n«ويحدد البشر المهمة والبيانات ودالة الهدف وطريقة التقييم» (ص 51)، ثم تُعدَّل المعلمات، ثم «يُقاس الأداء على بيانات تحقق أو اختبار منفصلة» (ص 61)، وبعد توليد الرد يأتي «التحقق من صحة ادعاء ما بمقارنته بمصدر موثوق» (ص 73).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) وسم الشكاوى قبل تحديد الفئات، والخطوة 1 تعتمد على فئات محددة.\n• (ب) قاس التعميم قبل التدريب، والقياس على بيانات منفصلة يأتي بعده.\n• (ج) تحقق من معلومات رد لم يُكتب بعد.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        61,
+        73
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ويحدد البشر المهمة والبيانات ودالة الهدف وطريقة التقييم",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-56",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 56,
+    "title": "أربع مهام وأربع طرق",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-7-1-04",
+      "concept-7-1-08",
+      "concept-7-1-10",
+      "concept-7-1-11",
+      "concept-7-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "أربع مهام: (أ) تقسيم عملاء متجر دون فئات معروفة، (ب) تحديد فئة منتج جديد من أمثلة عُرفت فئاتها، (ج) تعلم روبوت حركاته من إشارات بيئة محاكاة، (د) تحسين ردود مساعد بإشارة مبنية على ما يفضله مقيّمون. ما الطريقة المناسبة لكل مهمة بالترتيب؟",
+    "options": [
+      "تجميع، ثم تصنيف، ثم تعلم معزز ببيئة، ثم RLHF",
+      "تصنيف، ثم تجميع، ثم تعلم معزز ببيئة، ثم RLHF",
+      "تجميع، ثم تصنيف، ثم RLHF، ثم تعلم معزز ببيئة",
+      "تجميع، ثم تعلم معزز ببيئة، ثم تصنيف، ثم RLHF"
+    ],
+    "answer": "تجميع، ثم تصنيف، ثم تعلم معزز ببيئة، ثم RLHF",
+    "correctAnswer": 0,
+    "correctAnswerText": "تجميع، ثم تصنيف، ثم تعلم معزز ببيئة، ثم RLHF",
+    "misconceptionTrap": "الاعتماد على كلمتي «تقسيم» و«فئة» دون السؤال: هل الفئات معروفة مسبقًا؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتجميع، ثم تصنيف، ثم تعلم معزز ببيئة، ثم RLHF\n\n**توضيح المعلومة وفهمها ببساطة:**\n«يكمن الفرق بين التجميع والتصنيف في ما إذا كانت الإجابات الصحيحة (الوسوم) مُعطاة» (ص 54). والمكافأة في التعلم المعزز «إشارة عددية يحصل عليها الوكيل من البيئة» (ص 55)، وRLHF هو «الضبط بجعل التقييم البشري مكافأة» (ص 69).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الفاصل هو الوسوم: غير موجودة في (أ)، وموجودة في (ب).\n• (ج) إشارة الروبوت من البيئة، وإشارة المساعد من تفضيلات بشرية.\n• (د) أمثلة معروفة الفئات تعني تصنيفًا، وتعلم الحركات من الإشارات تعلم معزز.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        54,
+        55,
+        69
+      ],
+      "primaryPage": 54,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يكمن الفرق بين التجميع والتصنيف في ما إذا كانت الإجابات الصحيحة (الوسوم) مُعطاة",
+        "page": 54
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-57",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 57,
+    "title": "كلمات متقاربة اللفظ",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-7-1-06",
+      "concept-7-1-09",
+      "concept-7-2-02",
+      "concept-7-2-03",
+      "concept-7-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "في نظام يتعرف على الحيوانات: (أ) الصورة في مقابل التسجيل الصوتي، بوصفهما نوعين من البيانات، (ب) كلمة «قطة» المرفقة بصورة تدريب، (ج) وحدات بين الإدخال والإخراج تحول التمثيل، (د) شكل الأذنين بوصفه دليلًا على الفئة. ما المصطلحات المناسبة بالترتيب؟",
+    "options": [
+      "وسيط، ثم وسم، ثم طبقة وسطى، ثم سمة",
+      "وسم، ثم وسيط، ثم طبقة وسطى، ثم سمة",
+      "وسيط، ثم سمة، ثم طبقة وسطى، ثم وسم",
+      "طبقة وسطى، ثم وسم، ثم وسيط، ثم سمة"
+    ],
+    "answer": "وسيط، ثم وسم، ثم طبقة وسطى، ثم سمة",
+    "correctAnswer": 0,
+    "correctAnswerText": "وسيط، ثم وسم، ثم طبقة وسطى، ثم سمة",
+    "misconceptionTrap": "تشابه ألفاظ «وسم» و«وسيط» و«وسطى» و«سمة»، مع اختلاف ما تشير إليه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nوسيط، ثم وسم، ثم طبقة وسطى، ثم سمة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالوسيط «نوع واحد من البيانات» (ص 70)، والوسم «الإجابة الصحيحة المعروفة المرفقة بالبيانات» (ص 57)، والطبقة المخفية (الوسطى) «تحول تمثيل البيانات إلى تمثيلات جديدة تتعلمها الشبكة» (ص 60)، والسمة «دليل في البيانات مفيد للتنبؤ» (ص 52).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) نوع البيانات هو الوسيط، والإجابة المرفقة بالصورة هي الوسم.\n• (ج) كلمة «قطة» هي الإجابة الصحيحة، وشكل الأذنين دليل يساعد على التنبؤ بها.\n• (د) الوسيط نوع من البيانات، أما الوحدات التي تحول التمثيل فطبقة داخل الشبكة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        52,
+        57,
+        60,
+        70
+      ],
+      "primaryPage": 70,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "نوع واحد من البيانات",
+        "page": 70
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-58",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 58,
+    "title": "خمسة آلاف سجل موسوم",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-7-1-07",
+      "concept-7-1-14",
+      "concept-7-2-07",
+      "concept-7-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "لدى مدرسة 5000 سجل موسوم بـ«احتاج إلى دعم» أو «لم يحتج»، وتريد التنبؤ بمن يحتاج إلى دعم هذا العام. والقرار مؤثر في الطلاب. ما الخطة الأنسب؟",
+    "options": [
+      "مصنّف يُدرَّب على كل السجلات ويُختبر عليها نفسها، ويقرر المعلم",
+      "تجميع للسجلات بعد حذف وسومها وتفسير المجموعات، ويقرر المعلم",
+      "نموذج لغة كبير يكتب الحكم وسببه لكل طالب، ويُنفَّذ الحكم مباشرة",
+      "مصنّف يُدرَّب على جزء من السجلات ويُختبر على الباقي، ويقرر المعلم"
+    ],
+    "answer": "مصنّف يُدرَّب على جزء من السجلات ويُختبر على الباقي، ويقرر المعلم",
+    "correctAnswer": 3,
+    "correctAnswerText": "مصنّف يُدرَّب على جزء من السجلات ويُختبر على الباقي، ويقرر المعلم",
+    "misconceptionTrap": "اختيار النموذج الأضخم بدل السؤال عن الوسوم والتقييم ومن يقرر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمصنّف يُدرَّب على جزء من السجلات ويُختبر على الباقي، ويقرر المعلم\n\n**توضيح المعلومة وفهمها ببساطة:**\nالوسوم موجودة ونريد التنبؤ بجديد، فالطريقة هي التعلم الخاضع للإشراف، ثم «نقيّم النموذج على بيانات منفصلة لم تستخدم في تعديل معلماته» (ص 62)، والرقابة «تزداد الحاجة إليها في القرارات المؤثرة في الناس» (ص 51).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الاختبار على سجلات التدريب لا يقيس التعميم على طلاب جدد.\n• (ب) الهدف التنبؤ بفئة معروفة والوسوم متاحة، والتجميع يبحث عن بنية محتملة.\n• (ج) الصياغة المقنعة لا تضمن صحة السبب، والقرار المؤثر يحتاج إلى إنسان مسؤول.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        62
+      ],
+      "primaryPage": 62,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "نقيّم النموذج على بيانات منفصلة لم تستخدم في تعديل معلماته",
+        "page": 62
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-59",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 59,
+    "title": "ثلاث حاجات لمتجر واحد",
+    "cognitiveLevel": "تطبيق على موقف",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-7-1-01",
+      "concept-7-1-08",
+      "concept-7-3-08",
+      "concept-7-3-09"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد متجر: خصم 10% لكل فاتورة تزيد على 500 جنيه، ومعرفة هل تعليق العميل «راضٍ» أم «غاضب» ولديه آلاف التعليقات الموسومة، وصياغة مسودات ردود على التعليقات. ما الاختيار الأنسب للحاجات الثلاث بالترتيب؟",
+    "options": [
+      "تعلم خاضع للإشراف، ثم تصنيف، ثم نموذج توليدي تُراجع ردوده",
+      "قاعدة مبرمجة، ثم تجميع، ثم نموذج توليدي تُراجع ردوده",
+      "قاعدة مبرمجة، ثم تصنيف، ثم نموذج توليدي تُراجع ردوده",
+      "قاعدة مبرمجة، ثم تصنيف، ثم نموذج توليدي تُرسل ردوده آليًا"
+    ],
+    "answer": "قاعدة مبرمجة، ثم تصنيف، ثم نموذج توليدي تُراجع ردوده",
+    "correctAnswer": 2,
+    "correctAnswerText": "قاعدة مبرمجة، ثم تصنيف، ثم نموذج توليدي تُراجع ردوده",
+    "misconceptionTrap": "استخدام التعلم الآلي في كل حاجة، حتى التي لها قاعدة واضحة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nقاعدة مبرمجة، ثم تصنيف، ثم نموذج توليدي تُراجع ردوده\n\n**توضيح المعلومة وفهمها ببساطة:**\nيُستخدم التعلم الآلي «في المشكلات التي يصعب فيها على البشر التعبير عن القواعد بالكلمات» (ص 51)، وقاعدة الخصم ليست منها. والتعليقات لها وسوم فتناسب التصنيف، والردود المولدة: «تحقق من الادعاءات المهمة في مصادر موثوقة» (ص 73).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) قاعدة الخصم بسيطة ومعروفة ويمكن كتابتها، فلا تحتاج إلى تعلم من البيانات.\n• (ب) الفئتان معروفتان والتعليقات موسومة، فالمطلوب تصنيف لا بحث عن مجموعات.\n• (د) الاختيار الأخير أسقط المراجعة، والطلاقة لا تضمن صحة ما في الرد.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        73
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "في المشكلات التي يصعب فيها على البشر التعبير عن القواعد بالكلمات",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-7-link-60",
+    "lessonId": "chapter-7-connections",
+    "lessonNumber": "7-connections",
+    "index": 60,
+    "title": "تطبيق بلاغات الطرق",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-7-1-02",
+      "concept-7-1-07",
+      "concept-7-1-14",
+      "concept-7-2-07",
+      "concept-7-3-02",
+      "concept-7-3-06",
+      "concept-7-3-09"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "تريد بلدية تطبيقًا يصور فيه المواطن حفرة، فتصنفها شبكة إلى «خطرة» أو «غير خطرة»، ثم يكتب مساعد لغوي بلاغًا عنها. لديها صور قديمة موسومة، أغلبها من حي واحد. ضع خطة تبيّن: (1) نوع التعلم وسببه، (2) المشكلة المتوقعة من البيانات وعلاجها، (3) طريقة قياس الشبكة، (4) خطر المساعد وضمانته، (5) موضع القرار البشري.",
+    "options": [],
+    "answer": "1) تعلم خاضع للإشراف (تصنيف)، لأن الصور موسومة بفئتين معروفتين. 2) قد يظهر تحيز لأن أغلب الصور من حي واحد؛ العلاج إضافة صور موسومة من الأحياء الأخرى. 3) قياس الأداء على صور منفصلة لم تدخل التدريب، مع نتيجة لكل حي وليس نسبة كلية فقط. 4) قد يهلوس المساعد فيذكر مكانًا أو سببًا غير صحيح بصياغة مقنعة؛ الضمانة مقابلة معلومات البلاغ بالصورة وبمصدر موثوق. 5) موظف مسؤول يراجع التصنيف والبلاغ قبل القرار، لأن الخطأ يؤثر في سلامة الناس.",
+    "modelAnswer": "1) تعلم خاضع للإشراف (تصنيف)، لأن الصور موسومة بفئتين معروفتين. 2) قد يظهر تحيز لأن أغلب الصور من حي واحد؛ العلاج إضافة صور موسومة من الأحياء الأخرى. 3) قياس الأداء على صور منفصلة لم تدخل التدريب، مع نتيجة لكل حي وليس نسبة كلية فقط. 4) قد يهلوس المساعد فيذكر مكانًا أو سببًا غير صحيح بصياغة مقنعة؛ الضمانة مقابلة معلومات البلاغ بالصورة وبمصدر موثوق. 5) موظف مسؤول يراجع التصنيف والبلاغ قبل القرار، لأن الخطأ يؤثر في سلامة الناس.",
+    "keyPoints": [
+      "تعلم خاضع للإشراف لأن الفئات معروفة وموسومة",
+      "تحيز محتمل، وعلاجه صور موسومة من أحياء أخرى",
+      "اختبار على صور منفصلة ونتيجة لكل حي",
+      "هلوسة محتملة في البلاغ، وضمانتها التحقق من مصدر موثوق",
+      "موظف مسؤول يراجع قبل القرار"
+    ],
+    "misconceptionTrap": "علاج خطأ الشبكة وخطأ المساعد بالإجراء نفسه، أو نسيان القياس لكل حي.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالوسوم المعروفة تعني تعلمًا خاضعًا للإشراف، و«قد تؤدي البيانات غير الممثلة إلى فروق غير عادلة أو انخفاض الدقة لبعض الحالات» (ص 51)، و«يُقاس الأداء على بيانات تحقق أو اختبار منفصلة» (ص 61)، و«اجعل شخصًا مسؤولًا يراجع النص قبل النشر» (ص 73).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-7-connections",
+      "pages": [
+        51,
+        61,
+        73
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد تؤدي البيانات غير الممثلة إلى فروق غير عادلة أو انخفاض الدقة لبعض الحالات",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  }
+]

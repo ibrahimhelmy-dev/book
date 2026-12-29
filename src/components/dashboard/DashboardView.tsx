@@ -7,6 +7,7 @@ import { getAllProgress, getStoredProfile, saveProfile } from "@/lib/storage";
 import { lessonHref } from "@/content/paths";
 import { Award, Bookmark, BookOpen, Flame, Sparkles, School, Edit2 } from "lucide-react";
 import Link from "next/link";
+import { lessonNo } from "@/lib/bidi";
 
 export interface DashboardPart {
   key: PartKey;
@@ -64,7 +65,7 @@ export function DashboardView({ parts }: { parts: DashboardPart[] }) {
 
   const totalLessons = parts.reduce((acc, p) => acc + p.totalLessons, 0) || 1;
   const lessonTitles = new Map<string, string>(
-    parts.flatMap((p) => p.chapters.flatMap((ch) => ch.lessons.map((l) => [`${p.key}|${l.id}`, `${l.number} ${l.title} — ${p.title}`] as const)))
+    parts.flatMap((p) => p.chapters.flatMap((ch) => ch.lessons.map((l) => [`${p.key}|${l.id}`, `${lessonNo(l.number)} ${l.title} — ${p.title}`] as const)))
   );
   const completedCount = progress.completedLessons.filter((id) => lessonTitles.has(id)).length;
   const progressPercent = Math.min(100, Math.round((completedCount / totalLessons) * 100));
@@ -254,7 +255,7 @@ export function DashboardView({ parts }: { parts: DashboardPart[] }) {
               >
                 <div>
                   <span className="text-[10px] font-mono text-pink-400 font-bold block">
-                    الدرس {l.number} • {l.partTitle}
+                    الدرس {lessonNo(l.number)} • {l.partTitle}
                   </span>
                   <span className="text-xs font-bold text-white group-hover:text-pink-300">{l.title}</span>
                 </div>

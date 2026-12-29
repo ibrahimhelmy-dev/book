@@ -28,6 +28,7 @@ import {
   FileText,
   X,
 } from "lucide-react";
+import { lessonNo } from "@/lib/bidi";
 
 interface Props {
   lesson: Pick<Lesson, "number" | "title">;
@@ -125,7 +126,7 @@ export function LessonOfficialAssessments({ lesson, assessments }: Props) {
   }, [allQuestions]);
 
   const handleCopyAll = async () => {
-    let fullText = `=== أسئلة التقييمات الرسمية للوزارة: الدرس ${lesson.number} (${lesson.title}) ===\n\n`;
+    let fullText = `=== أسئلة التقييمات الرسمية للوزارة: الدرس ${lessonNo(lesson.number)} (${lesson.title}) ===\n\n`;
     filteredQuestions.forEach((q, idx) => {
       fullText += `[س${idx + 1}] (${q.sectionNameAr} - كتاب التقييمات ص ${q.pageInPdf}):\n${q.question}\n`;
       if (q.type === "mcq" && q.options) {

@@ -121,7 +121,7 @@ describe("Exams page logic (index-driven scope, filters, presets)", () => {
   it("scope summaries describe the selection", () => {
     const lessonCount = chapters.reduce((n, c) => n + c.lessons.length, 0);
     assert.ok(practiceScopeSummary(chapters, scopeOf({}), unitReviewInfo(index)).includes(`${lessonCount} درساً`));
-    assert.ok(officialScopeSummary(chapters, scopeOf({ lessonKeys: ["1-1"], officialType: "mcq" })).startsWith("الدرس 1-1"));
+    assert.ok(officialScopeSummary(chapters, scopeOf({ lessonKeys: ["1-1"], officialType: "mcq" })).startsWith("الدرس \u20661-1\u2069"));
     assert.equal(practiceScopeSummary(chapters, scopeOf({ lessonKeys: [NO_LESSONS] }), null), "لم يتم تحديد أي درس");
   });
 });

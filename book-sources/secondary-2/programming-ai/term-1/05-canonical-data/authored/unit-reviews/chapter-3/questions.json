@@ -1,0 +1,3219 @@
+[
+  {
+    "id": "unit-3-link-01",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 1,
+    "title": "الخطأ الداخلي بين أسلوبين",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-03",
+      "concept-3-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "سجل خادم متجر في دقيقة واحدة:\nGET: 40 طلبًا (34 برمز 200، و4 برمز 404، و2 برمز 500).\nPOST: 10 طلبات (7 برمز 200، و3 برمز 500).\nما نسبة الطلبات التي أبلغ رمزها عن خطأ داخلي في الجانب الذي تعمل عليه الواجهة الخلفية؟ ومع أي أسلوب كانت هذه النسبة أعلى؟",
+    "options": [
+      "18%، والنسبة أعلى مع POST",
+      "10%، والنسبة أعلى مع POST",
+      "10%، والنسبة أعلى مع GET",
+      "18%، والنسبة أعلى مع GET"
+    ],
+    "answer": "10%، والنسبة أعلى مع POST",
+    "correctAnswer": 1,
+    "correctAnswerText": "10%، والنسبة أعلى مع POST",
+    "misconceptionTrap": "عدّ كل طلب لم ينجح خطأً داخليًا، ثم مقارنة الأعداد بدل النسب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n10%، والنسبة أعلى مع POST\n\n**توضيح المعلومة وفهمها ببساطة:**\nالرمز 500 وحده يعني «خطأ داخلي في الخادم منعه من إكمال الطلب» (ص 58)، وعدد طلباته 2 + 3 = 5 من 50، أي 10%. ونسبته مع GET 5%، ومع POST 30%. والواجهة الخلفية هي «الجزء الذي يعمل على الخادم» (ص 51).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أضاف طلبات 404 الأربعة (9 ÷ 50)، و404 يصف موردًا غير موجود بالعنوان، لا خطأً داخليًا.\n• (ج) النسبة الكلية صحيحة، لكن داخل كل أسلوب: 2 ÷ 40 = 5% مع GET، و3 ÷ 10 = 30% مع POST.\n• (د) جمع 404 مع 500، ثم قارن أعداد الطلبات الفاشلة (6 و3) بدل نسبها داخل كل أسلوب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "خطأ داخلي في الخادم منعه من إكمال الطلب",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-02",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 2,
+    "title": "ذاكرة مخبأة في منتصف الطريق",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-03",
+      "concept-3-1-04",
+      "concept-3-2-01",
+      "concept-3-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "نفّذ زوار متجر 12 عملية بحث، وأرسل المتصفح في كل عملية طلب HTTP واحدًا. وجدت الواجهة الخلفية نتائج 7 عمليات في قاعدة بيانات، ونتائج 5 عمليات في ذاكرة مخبأة. وفق نموذج الكتاب، كم طلبًا أرسله العميل؟ وكم عملية وفّرت طبقة البيانات نتائجها؟",
+    "options": [
+      "12 طلبًا، و7 عمليات",
+      "7 طلبات، و7 عمليات",
+      "12 طلبًا، و12 عملية",
+      "24 طلبًا، و12 عملية"
+    ],
+    "answer": "12 طلبًا، و12 عملية",
+    "correctAnswer": 2,
+    "correctAnswerText": "12 طلبًا، و12 عملية",
+    "misconceptionTrap": "حصر طبقة البيانات في قاعدة بيانات تقليدية.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n12 طلبًا، و12 عملية\n\n**توضيح المعلومة وفهمها ببساطة:**\nطبقة البيانات «تحفظ البيانات وتوفرها عند الحاجة؛ وقد تشمل قواعد بيانات أو تخزين ملفات وكائنات أو ذاكرة مخبأة أو خدمات بيانات خارجية» (ص 51)، فالعمليات 7 + 5 كلها منها. والمتصفح أرسل 12 طلبًا، واحدًا لكل بحث.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أخرج الذاكرة المخبأة من طبقة البيانات، مع أن تعريف الكتاب يذكرها ضمن ما قد تشمله.\n• (ب) ربط عدد طلبات العميل بمكان وجود النتيجة، والعميل أرسل طلبًا في كل عملية بحث.\n• (د) عدّ الاستجابة طلبًا ثانيًا؛ العميل يرسل الطلب، والخادم هو الذي يعيد الاستجابة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تحفظ البيانات وتوفرها عند الحاجة؛ وقد تشمل قواعد بيانات أو تخزين ملفات وكائنات أو ذاكرة مخبأة أو خدمات بيانات خارجية",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-03",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 3,
+    "title": "ضغطة «إتمام الطلب» وما وراءها",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-01",
+      "concept-3-1-02",
+      "concept-3-2-03",
+      "concept-3-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "ضغط عميل متجر زر «إتمام الطلب»، فأرسل المتصفح بيانات الطلب إلى خادم المتجر، ثم طُلب الدفع من خدمة دفع، ووصل إلى المتصفح الرمز 200. أي العبارات صحيحة؟\n(1) الأسلوب الأنسب لإرسال بيانات الطلب هو POST.\n(2) تتولى الواجهة الأمامية إرسال طلب الدفع، لأنها استقبلت الضغطة.\n(3) رمز الحالة جزء من استجابة خادم المتجر للمتصفح.\n(4) إرسال طلب الدفع والتعامل مع نتيجته من مهام الواجهة الخلفية.",
+    "options": [
+      "1 و2 و3 فقط",
+      "1 و3 و4 فقط",
+      "3 و4 فقط",
+      "1 و4 فقط"
+    ],
+    "answer": "1 و3 و4 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "1 و3 و4 فقط",
+    "misconceptionTrap": "إسناد كل ما يلي الضغطة إلى الطبقة التي استقبلت الضغطة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nمن مهام الواجهة الخلفية في المتجر «إرسال طلبات الدفع والتعامل مع نتائجها» (ص 53)، وPOST يُستخدم عادةً «لإرسال بيانات» (ص 58) ليعالجها الخادم. أما الرمز فمكانه الاستجابة: «تتضمن الاستجابات المرسلة من الخادم إلى العميل رقمًا يشير إلى نتيجة المعالجة» (ص 58).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 2 خلطت استقبال عملية الطلب (الواجهة الأمامية) بإرسال طلب الدفع (الواجهة الخلفية).\n• (ج) أسقط العبارة 1، وPOST هو ما يُستخدم عادةً لإرسال بيانات ليعالجها الخادم.\n• (د) أسقط العبارة 3، ورمز الحالة تتضمنه الاستجابة المرسلة من الخادم إلى العميل.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        53,
+        58
+      ],
+      "primaryPage": 53,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إرسال طلبات الدفع والتعامل مع نتائجها",
+        "page": 53
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-04",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 4,
+    "title": "سلامة الاتصال وصحة الدرجة",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-2-02",
+      "concept-3-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "أخطأ معلم فسجّل درجة طالب 45 بدل 54، ثم فتح الطالب صفحته عبر HTTPS فعاد الرمز 200 وظهرت الدرجة 45. أي العبارات صحيحة؟\n(1) كان على TLS أن يصحح الدرجة، لأنه يحمي سلامة الاتصال.\n(2) وصلت الدرجة 45 كما هي محفوظة، فلا دليل هنا على خلل في النقل.\n(3) الرمز 200 يعني أن الدرجة المعروضة صحيحة.\n(4) يُصلَح الخطأ بتعديل القيمة المحفوظة في طبقة البيانات.",
+    "options": [
+      "2 و4 فقط",
+      "1 و4 فقط",
+      "2 و3 و4 فقط",
+      "2 و3 فقط"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "فهم «سلامة الاتصال» على أنها صحة البيانات نفسها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nيمنع TLS المتجسس من «قراءة المحتوى أو تعديله بسهولة أثناء النقل» (ص 58)، والخطأ هنا وقع قبل النقل. و200 يعني «نجاح (تمت معالجة الطلب بنجاح)» (ص 58)؛ فقد أُعيدت القيمة المحفوظة كما هي، والحفظ مهمة طبقة البيانات.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) سلامة الاتصال تتعلق بتعديل المحتوى أثناء النقل، لا بخطأ حدث قبل الحفظ.\n• (ج) 200 يخبر بنجاح معالجة الطلب، ولا يحكم على صحة القيمة المحفوظة.\n• (د) أخذ 200 دليلًا على صحة الدرجة، وأسقط العبارة 4 مع أن الخطأ في القيمة المحفوظة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قراءة المحتوى أو تعديله بسهولة أثناء النقل",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-05",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 5,
+    "title": "شراء بثلاثة شروط",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-2-03",
+      "concept-3-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "وضع متجر ثلاثة شروط: لا يُطلب الدفع قبل التأكد من المخزون، ولا يُحفظ الطلب قبل معرفة نتيجة الدفع، ولا يُبلَّغ المتصفح قبل حفظ الطلب. رتّب:\n(1) إرسال طلب الدفع إلى خدمة الدفع.\n(2) وصول POST ببيانات الطلب إلى الخادم.\n(3) التحقق من المخزون.\n(4) إرسال استجابة فيها رمز الحالة.\n(5) الإضافة إلى سجل الطلبات.\n(6) التعامل مع نتيجة الدفع.",
+    "options": [
+      "2 ← 1 ← 3 ← 6 ← 5 ← 4",
+      "2 ← 3 ← 1 ← 5 ← 6 ← 4",
+      "2 ← 3 ← 1 ← 6 ← 4 ← 5",
+      "2 ← 3 ← 1 ← 6 ← 5 ← 4"
+    ],
+    "answer": "2 ← 3 ← 1 ← 6 ← 5 ← 4",
+    "correctAnswer": 3,
+    "correctAnswerText": "2 ← 3 ← 1 ← 6 ← 5 ← 4",
+    "misconceptionTrap": "ظن أن رمز الحالة يخرج فور وصول الطلب، لا بعد انتهاء المعالجة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 3 ← 1 ← 6 ← 5 ← 4\n\n**توضيح المعلومة وفهمها ببساطة:**\nيبدأ عمل الخادم بوصول POST، ثم تنفذ الواجهة الخلفية «التحقق من المخزون؛ إرسال طلبات الدفع والتعامل مع نتائجها» (ص 53)، ثم يُحفظ الطلب، ثم يخرج رمز الحالة لأنه «رقمًا يشير إلى نتيجة المعالجة» (ص 58)، فيأتي بعدها.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) طلب الدفع قبل التحقق من المخزون، فخالف الشرط الأول.\n• (ب) أضاف الطلب إلى السجل قبل معرفة نتيجة الدفع، فخالف الشرط الثاني.\n• (ج) أبلغ المتصفح برمز الحالة قبل حفظ الطلب، فخالف الشرط الثالث.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        53,
+        58
+      ],
+      "primaryPage": 53,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "التحقق من المخزون؛ إرسال طلبات الدفع والتعامل مع نتائجها",
+        "page": 53
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-06",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 6,
+    "title": "الخلفية حين تطلب",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-01",
+      "concept-3-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يمكن أن تكون الواجهة الخلفية لتطبيق ما عميلًا في اتصالها بخدمة أخرى.\nالعبارة الثانية: تتحقق الواجهة الخلفية من تسجيل دخول المستخدمين.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "قبول الثانية تفسيرًا لأنها صحيحة وتتحدث عن الواجهة الخلفية نفسها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن التحقق من تسجيل الدخول لا يجعل الواجهة الخلفية عميلًا. السبب هو تعريف العميل: «برنامج أو جهاز يرسل طلبًا إلى خدمة أخرى» (ص 57)، والواجهة الخلفية للمتجر مثلًا ترسل طلبات الدفع.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        57
+      ],
+      "primaryPage": 57,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "برنامج أو جهاز يرسل طلبًا إلى خدمة أخرى",
+        "page": 57
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-07",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 7,
+    "title": "ثلاث «نتائج» في بحث واحد",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-3-1-03",
+      "concept-3-1-02",
+      "concept-3-2-04",
+      "concept-3-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "وصف مهندس بحثًا عن كتاب بثلاث جمل، وسمّى كل شيء فيها «النتيجة»:\n(أ) «وجدنا ثلاثة سجلات محفوظة تطابق كلمة البحث.»\n(ب) «أخبرنا المتصفح برقم واحد أن معالجة طلبه تمت.»\n(ج) «كتبنا بيانات الكتب الثلاثة نصًا من كائنات ومصفوفة.»\nما المقصود بكل نتيجة بالترتيب؟",
+    "options": [
+      "نتائج طبقة البيانات، ثم طريقة طلب HTTP، ثم بيانات JSON",
+      "رمز حالة HTTP، ثم نتائج طبقة البيانات، ثم بيانات JSON",
+      "نتائج طبقة البيانات، ثم رمز حالة HTTP، ثم قواعد API",
+      "نتائج طبقة البيانات، ثم رمز حالة HTTP، ثم بيانات JSON"
+    ],
+    "answer": "نتائج طبقة البيانات، ثم رمز حالة HTTP، ثم بيانات JSON",
+    "correctAnswer": 3,
+    "correctAnswerText": "نتائج طبقة البيانات، ثم رمز حالة HTTP، ثم بيانات JSON",
+    "misconceptionTrap": "الاعتماد على كلمة «نتيجة» بدل السؤال: سجل محفوظ أم رقم أم صيغة نص؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nنتائج طبقة البيانات، ثم رمز حالة HTTP، ثم بيانات JSON\n\n**توضيح المعلومة وفهمها ببساطة:**\nطبقة البيانات تعيد السجلات المطابقة، ورمز الحالة «رقمًا يشير إلى نتيجة المعالجة» (ص 58)، وJSON صيغة نصية «لتمثيل وتبادل البيانات المهيكلة باستخدام كائنات ومصفوفات وقيم بسيطة» (ص 58).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) طريقة الطلب توضح نوع العملية المطلوبة وتأتي في الطلب، ولا تخبر بنتيجة المعالجة.\n• (ب) بدّل (أ) و(ب): السجلات المحفوظة تأتي من طبقة البيانات، والرقم الواحد هو رمز الحالة.\n• (ج) API قواعد يُطلب بها، أما النص المكوّن من كائنات ومصفوفة فصيغة JSON.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "رقمًا يشير إلى نتيجة المعالجة",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-08",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 8,
+    "title": "نموذجان في صفحة المكتبة",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-01",
+      "concept-3-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "في صفحة مكتبة نموذجان: الأول يكتب فيه الطالب كلمات ليسترجع الكتب المطابقة، والثاني يرسل فيه طلب تجديد استعارة. وللمكتبة قاعدة: لا يُجدَّد الكتاب أكثر من مرتين. أي تصميم يتفق مع الدرسين 3-1 و3-2 معًا؟",
+    "options": [
+      "POST للنموذجين لأن فيهما كتابة، وتطبق الواجهة الخلفية القاعدة",
+      "GET للأول وPOST للثاني، وتطبق الواجهة الخلفية القاعدة",
+      "GET للأول وPOST للثاني، وتطبق الواجهة الأمامية القاعدة وحدها",
+      "GET للأول وPOST للثاني، وتطبق قاعدة البيانات القاعدة بنفسها"
+    ],
+    "answer": "GET للأول وPOST للثاني، وتطبق الواجهة الخلفية القاعدة",
+    "correctAnswer": 1,
+    "correctAnswerText": "GET للأول وPOST للثاني، وتطبق الواجهة الخلفية القاعدة",
+    "misconceptionTrap": "اختيار الأسلوب بحسب وجود كتابة، والخلط بين «قاعدة التطبيق» و«قاعدة البيانات».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nGET للأول وPOST للثاني، وتطبق الواجهة الخلفية القاعدة\n\n**توضيح المعلومة وفهمها ببساطة:**\nمن أمثلة GET «عرض صفحة ويب، استرجاع نتائج البحث» (ص 58)، ومن أمثلة POST «إرسال معلومات تسجيل الدخول، إرسال محتويات نموذج» (ص 58). والحد الأقصى للتجديد قاعدة تطبيق، والواجهة الخلفية هي التي تعالج الطلبات وتطبق القواعد.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الغرض من الأول استرجاع نتائج البحث، وهو من أمثلة GET ولو كتب المستخدم الكلمات.\n• (ج) الواجهة الأمامية تعرض وتجمع، أما تطبيق قواعد التطبيق فدور الواجهة الخلفية.\n• (د) طبقة البيانات تحفظ عدد مرات التجديد وتوفره، ولا تتخذ القرار في نموذج الكتاب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عرض صفحة ويب، استرجاع نتائج البحث",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-09",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 9,
+    "title": "خدمة واحدة ودوران",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-3-1-03",
+      "concept-3-2-02",
+      "concept-3-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا طلبت الواجهة الخلفية لتطبيق طقس التوقعات من خدمة بيانات خارجية عبر API، فيمكن وصف هذه الخدمة بأنها خادم في هذا الاتصال، وبأنها جزء من طبقة البيانات في نموذج التطبيق.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "ظن أن للشيء الواحد وصفًا واحدًا، فإما «خادم» وإما «طبقة بيانات».",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nالخدمة تستقبل الطلب وتعيد الاستجابة، فهي خادم في هذا الاتصال: «الجانب الذي يعالج الطلبات ويعيد الاستجابات» (ص 57). وهي مصدر بيانات للتطبيق، وطبقة البيانات قد تشمل «خدمات بيانات خارجية» (ص 51). الوصف الأول للاتصال، والثاني لتوزيع المسؤوليات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        57
+      ],
+      "primaryPage": 57,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الجانب الذي يعالج الطلبات ويعيد الاستجابات",
+        "page": 57
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-10",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 10,
+    "title": "حجز موعد بأربعة أخطاء",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-1-04",
+      "concept-3-2-03",
+      "concept-3-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب طالب: «لحجز موعد، يرسل المتصفح بيانات الحجز في طلب GET يحمل الرمز 200. تقرر طبقة البيانات هل الوقت متاح ثم تحفظ الحجز، وتعيد النتيجة إلى الواجهة الأمامية مباشرة». استخرج أربعة أخطاء، وصحح كلًّا منها مع السبب.",
+    "options": [],
+    "answer": "(1) الأسلوب GET: الأنسب POST، لأن المتصفح يرسل بيانات ليعالجها الخادم.\n(2) الرمز 200 في الطلب: رمز الحالة مكانه الاستجابة، لأنه يشير إلى نتيجة المعالجة، ولم تبدأ المعالجة بعد.\n(3) طبقة البيانات تقرر: القرار للواجهة الخلفية لأنها تعالج الطلب وتطبق قواعد التطبيق، وطبقة البيانات تحفظ وتوفر.\n(4) إعادة النتيجة مباشرة: في تدفق الكتاب تعيد طبقة البيانات النتائج إلى الواجهة الخلفية، وهي التي تجهزها للواجهة الأمامية.",
+    "modelAnswer": "(1) الأسلوب GET: الأنسب POST، لأن المتصفح يرسل بيانات ليعالجها الخادم.\n(2) الرمز 200 في الطلب: رمز الحالة مكانه الاستجابة، لأنه يشير إلى نتيجة المعالجة، ولم تبدأ المعالجة بعد.\n(3) طبقة البيانات تقرر: القرار للواجهة الخلفية لأنها تعالج الطلب وتطبق قواعد التطبيق، وطبقة البيانات تحفظ وتوفر.\n(4) إعادة النتيجة مباشرة: في تدفق الكتاب تعيد طبقة البيانات النتائج إلى الواجهة الخلفية، وهي التي تجهزها للواجهة الأمامية.",
+    "keyPoints": [
+      "POST بدل GET لأن البيانات تُرسل للمعالجة",
+      "رمز الحالة في الاستجابة لا في الطلب",
+      "قرار الإتاحة للواجهة الخلفية لا لطبقة البيانات",
+      "النتيجة تمر بالواجهة الخلفية قبل الواجهة الأمامية"
+    ],
+    "misconceptionTrap": "تصحيح أسماء الطبقات فقط، ونسيان أن موضع رمز الحالة خطأ أيضًا.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالأسلوب: POST يُستخدم عادةً «لإرسال بيانات» (ص 58) ليعالجها الخادم. القرار: الواجهة الخلفية «يعالج الطلبات ويطبق قواعد التطبيق» (ص 51). المسار: «تعيد طبقة البيانات النتائج المطلوبة إلى الواجهة الخلفية» (ص 52).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        52,
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لإرسال بيانات",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-11",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 11,
+    "title": "ساعات الفريق ومقامان",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-01",
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-3-01",
+      "concept-3-3-02",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "ساعات عمل فريق متجر إلكتروني:\nكتابة عناوين المنتجات وروابطها: 8\nضبط الألوان والخطوط: 6\nتحديث عدّاد السلة على الشاشة عند الضغط: 6\nالتحقق من المخزون: 12\nتخزين سجل الطلبات: 8\nما نصيب الواجهة الأمامية من كل الساعات؟ وما نصيب JavaScript من ساعات الواجهة الأمامية؟",
+    "options": [
+      "50%، ثم 15%",
+      "80%، ثم 30%",
+      "80%، ثم 15%",
+      "50%، ثم 30%"
+    ],
+    "answer": "50%، ثم 30%",
+    "correctAnswer": 3,
+    "correctAnswerText": "50%، ثم 30%",
+    "misconceptionTrap": "تبديل المقام بين السؤالين، وعدّ كل ما يخص الشراء عملًا للشاشة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n50%، ثم 30%\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعناوين والروابط (HTML) والألوان (CSS) وتحديث العدّاد (JavaScript) كلها واجهة أمامية: 8 + 6 + 6 = 20 من 40، أي 50%. ثم 6 ÷ 20 = 30%. أما «التحقق من المخزون» (ص 53) فللواجهة الخلفية، وتخزين «سجل الطلبات» لطبقة البيانات. وJavaScript «يُفعّل الاستجابات عند الضغط على الأزرار وتحديثات جزء فقط من الشاشة» (ص 63).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) النسبة الثانية قُسمت على كل الساعات (6 ÷ 40)، والمطلوب من ساعات الواجهة الأمامية.\n• (ب) حسب التحقق من المخزون ضمن الواجهة الأمامية (32 ÷ 40)، وهو عمل الواجهة الخلفية.\n• (ج) جمع الخطأين: أدخل عمل الواجهة الخلفية في الأمامية، وقسم ساعات JavaScript على الكل.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        53,
+        63
+      ],
+      "primaryPage": 53,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "التحقق من المخزون",
+        "page": 53
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-12",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 12,
+    "title": "أربع صفحات وتقنيات غائبة",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-01",
+      "concept-3-1-05",
+      "concept-3-3-01",
+      "concept-3-3-02",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "أربع صفحات في تطبيق ويب، والتقنيات المستخدمة في كل منها:\nالأخبار: HTML وCSS\nالدخول: HTML وJavaScript\nالاتصال بنا: HTML\nالمتجر: HTML وCSS وJavaScript\nكم صفحة ينقصها ما يفعّل الاستجابة للضغط على زر؟ وكم صفحة لا تصلح أن تكون جزءًا من الواجهة الأمامية؟",
+    "options": [
+      "صفحتان، ثم صفحة واحدة",
+      "صفحتان، ثم ثلاث صفحات",
+      "صفحتان، ثم لا توجد أي صفحة",
+      "ثلاث صفحات، ثم لا توجد أي صفحة"
+    ],
+    "answer": "صفحتان، ثم لا توجد أي صفحة",
+    "correctAnswer": 2,
+    "correctAnswerText": "صفحتان، ثم لا توجد أي صفحة",
+    "misconceptionTrap": "تحويل «ثلاث تقنيات تؤدي أدوارًا» إلى «ثلاث تقنيات لازمة».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nصفحتان، ثم لا توجد أي صفحة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالاستجابة للضغط دور JavaScript، وهو غائب عن «الأخبار» و«الاتصال بنا» فقط. أما الواجهة الأمامية فهي «الجزء الذي يراه المستخدم ويتعامل معه في المتصفح» (ص 51)، و«يمكن أن تستخدم الصفحة HTML وحده» (ص 64).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) ظن أن صفحة HTML وحده ليست واجهة أمامية، مع أن المستخدم يراها في المتصفح.\n• (ب) اشترط اجتماع التقنيات الثلاث في كل صفحة، والكتاب ينفي ضرورة ذلك.\n• (د) عدّ كل صفحة تنقصها أي تقنية، والمطلوب ما ينقصه JavaScript فقط.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        64
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الجزء الذي يراه المستخدم ويتعامل معه في المتصفح",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-13",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 13,
+    "title": "العدد الذي عاد إلى أصله",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-03",
+      "concept-3-3-03",
+      "concept-3-3-06",
+      "concept-3-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "في صفحة نادٍ يضغط الزائر «سجّل» فيزيد عدد المسجلين أمامه، ثم يفتح الصفحة من جديد فيجد العدد القديم. وفق نموذج الكتاب، أي العبارات صحيحة؟\n(1) زيادة العدد أمام الزائر من عمل JavaScript.\n(2) زيادة العدد أمام الزائر تثبت أنه حُفظ.\n(3) بقاء العدد الجديد للزيارة التالية يحتاج إلى طبقة البيانات.\n(4) بناء الزر من جديد بـ React يكفي ليبقى العدد محفوظًا.",
+    "options": [
+      "1 و3 فقط",
+      "1 و2 و3 فقط",
+      "1 و3 و4 فقط",
+      "3 و4 فقط"
+    ],
+    "answer": "1 و3 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و3 فقط",
+    "misconceptionTrap": "ما يتغير على الشاشة ليس بالضرورة ما يُحفظ.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nJavaScript يفعّل «تحديثات جزء فقط من الشاشة» (ص 63)، أما الحفظ والتوفير لاحقًا فدور طبقة البيانات: «حيث تُخزن البيانات وتُدار» (ص 53). وReact «مكتبة JavaScript لبناء واجهات المستخدم» (ص 65).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) العبارة 2 خلطت تحديث الشاشة بالحفظ، وعودة العدد القديم تنقضها.\n• (ج) React يبني الواجهة ويحدّثها عند تغير البيانات، ولا يحفظ البيانات بدل طبقتها.\n• (د) أسقط العبارة 1 الصحيحة، ونسب إلى React دور طبقة البيانات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        53,
+        63,
+        65
+      ],
+      "primaryPage": 63,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تحديثات جزء فقط من الشاشة",
+        "page": 63
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-14",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 14,
+    "title": "تطوير السلة خطوة خطوة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-01",
+      "concept-3-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "متجر يعمل بالفعل، ويريد فريقه تطوير شاشة السلة أولًا، ثم بقية الشاشات تدريجيًا. أي العبارات صحيحة؟\n(1) وصف Vue في جدول الكتاب يناسب البدء بميزة صغيرة.\n(2) بعد استخدام مكتبة للواجهة ينتقل التحقق من المخزون إلى شاشة السلة.\n(3) يعفي إطار العمل المطورين من كتابة أي كود.\n(4) وصف React في الجدول يناسب استخدام مكوّن السعر نفسه في شاشات عدة.",
+    "options": [
+      "1 و4 فقط",
+      "1 و2 و4 فقط",
+      "1 و3 و4 فقط",
+      "3 و4 فقط"
+    ],
+    "answer": "1 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و4 فقط",
+    "misconceptionTrap": "الفرق بين «كامل الكود» و«أي كود».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nVue «له بنية بسيطة ويتيح بناء تطبيقات الويب تدريجيًا بدءًا من ميزات صغيرة» (ص 65)، وReact لبناء الواجهات «من مكونات قابلة لإعادة الاستخدام» (ص 65). ومع إطار العمل «لا يحتاج المطورون إلى كتابة كامل الكود البرمجي من الصفر» (ص 65)، والتحقق من المخزون يبقى للواجهة الخلفية.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) المكتبة تبني الشاشة، ولا تنقل قواعد التطبيق من الواجهة الخلفية إليها.\n• (ج) الكتاب ينفي الحاجة إلى كتابة «كامل» الكود، لا كتابة أي كود.\n• (د) قبل المبالغة في العبارة 3، وأسقط العبارة 1 التي تطابق خاصية Vue.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        65
+      ],
+      "primaryPage": 65,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "له بنية بسيطة ويتيح بناء تطبيقات الويب تدريجيًا بدءًا من ميزات صغيرة",
+        "page": 65
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-15",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 15,
+    "title": "لون جديد ونتائج خاطئة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: إذا كانت المنتجات التي يعيدها البحث لا تطابق كلمات المستخدم، فلن يحل تعديل CSS المشكلة.\nالعبارة الثانية: يحدد CSS مظهر ما يُعرض، أما إيجاد المنتجات المطابقة فتتعاون فيه الواجهة الخلفية وطبقة البيانات.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "الحكم بأن الثانية معلومة عامة، دون ملاحظة أنها تقدم سبب الأولى.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالثانية هي سبب الأولى: «تطلب الواجهة الخلفية من طبقة البيانات المنتجات التي تطابق عبارة البحث» (ص 52)، وCSS «يحدد مظهر صفحة الويب» (ص 63) فلا يغير أي المنتجات أُعيدت.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        52,
+        63
+      ],
+      "primaryPage": 52,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تطلب الواجهة الخلفية من طبقة البيانات المنتجات التي تطابق عبارة البحث",
+        "page": 52
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-16",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 16,
+    "title": "كلمة «بنية» في ثلاثة محاضر",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-3-1-04",
+      "concept-3-3-01",
+      "concept-3-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب ثلاثة مطورين كلمة «البنية» في محاضرهم:\n(أ) «اتفقنا في البنية على من يعرض، ومن يقرر، ومن يخزن.»\n(ب) «البنية ناقصة: لا عنوان للفقرة ولا رابط بعدها.»\n(ج) «بدأنا من بنية فيها وظائف ومكونات شائعة بدل كتابتها كلها.»\nما المفهوم المقصود في كل محضر بالترتيب؟",
+    "options": [
+      "الطبقات الثلاث، ثم إطار العمل، ثم HTML",
+      "HTML، ثم الطبقات الثلاث، ثم إطار العمل",
+      "الطبقات الثلاث، ثم HTML، ثم إطار العمل",
+      "إطار العمل، ثم HTML، ثم الطبقات الثلاث"
+    ],
+    "answer": "الطبقات الثلاث، ثم HTML، ثم إطار العمل",
+    "correctAnswer": 2,
+    "correctAnswerText": "الطبقات الثلاث، ثم HTML، ثم إطار العمل",
+    "misconceptionTrap": "كلمة «بنية» تصف في الوحدة تطبيقًا كاملًا، وصفحة واحدة، وأساسًا جاهزًا للتطوير.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالطبقات الثلاث، ثم HTML، ثم إطار العمل\n\n**توضيح المعلومة وفهمها ببساطة:**\n(أ) توزيع أدوار التطبيق على طبقاته. (ب) HTML «يصف عناصر مثل العناوين والفقرات والصور والروابط» (ص 63). (ج) إطار العمل «بنية توفر مسبقًا وظائف ومكونات شائعة الاستخدام» (ص 65).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل (ب) و(ج): الفقرات والروابط يصفها HTML، والوظائف الجاهزة يوفرها إطار العمل.\n• (ب) بدّل (أ) و(ب): من يعرض ومن يقرر ومن يخزن هو توزيع الطبقات، لا عناصر صفحة.\n• (د) بدّل (أ) و(ج): توزيع المسؤوليات ليس مكونات جاهزة، والمكونات الجاهزة ليست طبقات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        63,
+        65
+      ],
+      "primaryPage": 63,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يصف عناصر مثل العناوين والفقرات والصور والروابط",
+        "page": 63
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-17",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 17,
+    "title": "تعديلان فقط لموقع المكتبة",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-3-04",
+      "concept-3-3-05",
+      "concept-3-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "نتائج البحث في موقع مكتبة صحيحة، لكن أعمدة القائمة تتداخل على الشاشات الصغيرة، ولا يميّز قارئ الشاشة روابط التنقل من المحتوى الرئيس. الوقت يكفي لتعديلين فقط. أي زوج تختار؟",
+    "options": [
+      "تخطيط يتكيف مع حجم الشاشة، وعنصرا <nav> و<main>",
+      "تخطيط يتكيف مع حجم الشاشة، ولون مميز لشريط التنقل",
+      "عنصرا <nav> و<main>، وطريقة بحث جديدة في الواجهة الخلفية",
+      "تخطيط يتكيف مع حجم الشاشة، وعنصرا <header> و<footer>"
+    ],
+    "answer": "تخطيط يتكيف مع حجم الشاشة، وعنصرا <nav> و<main>",
+    "correctAnswer": 0,
+    "correctAnswerText": "تخطيط يتكيف مع حجم الشاشة، وعنصرا <nav> و<main>",
+    "misconceptionTrap": "علاج مشكلة قارئ الشاشة بتغيير بصري.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتخطيط يتكيف مع حجم الشاشة، وعنصرا <nav> و<main>\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتداخل مشكلة تخطيط يعالجها مفهوم «يُضبط فيه التخطيط تلقائيًا وفقًا لأحجام الشاشات المختلفة» (ص 64). والتمييز مشكلة دلالة: «يساعد HTML الدلالي قارئ الشاشة على فهم بنية الصفحة والتنقل فيها» (ص 64). والواجهة الخلفية تؤدي دورها كما ينبغي.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) اللون يغير المظهر، ولا يوضح لقارئ الشاشة وظيفة أجزاء الصفحة.\n• (ج) نتائج البحث صحيحة، فضاع تعديل على ما يعمل وبقي تداخل الأعمدة.\n• (د) هذان العنصران لأعلى الصفحة وأسفلها، والمشكلة في تمييز التنقل من المحتوى الرئيس.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        64
+      ],
+      "primaryPage": 64,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يُضبط فيه التخطيط تلقائيًا وفقًا لأحجام الشاشات المختلفة",
+        "page": 64
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-18",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 18,
+    "title": "تعديلات تقف عند الشاشة",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-3-1-01",
+      "concept-3-1-02",
+      "concept-3-3-04",
+      "concept-3-3-05",
+      "concept-3-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "يعمل فريق على الواجهة الأمامية لموقع فيديو، ولا يُسمح له بتغيير الواجهة الخلفية أو طبقة البيانات. وفق جدول الخدمات في الكتاب، جميع ما يلي يدخل في عمله ما عدا:",
+    "options": [
+      "بناء شاشة التشغيل من مكونات React",
+      "تغيير طريقة اختيار الفيديوهات الموصى بها",
+      "ضبط تخطيط شاشة البحث للأجهزة اللوحية",
+      "وضع محتوى الصفحة الرئيس في عنصر <main>"
+    ],
+    "answer": "تغيير طريقة اختيار الفيديوهات الموصى بها",
+    "correctAnswer": 1,
+    "correctAnswerText": "تغيير طريقة اختيار الفيديوهات الموصى بها",
+    "misconceptionTrap": "القائمة الموصى بها تظهر على الشاشة، لكن اختيار ما فيها ليس من عمل الشاشة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتغيير طريقة اختيار الفيديوهات الموصى بها\n\n**توضيح المعلومة وفهمها ببساطة:**\nفي جدول الكتاب، عمل الواجهة الخلفية لموقع الفيديو «اختيار الفيديوهات الموصى بها؛ تجميع عدد المشاهدات» (ص 53)، والواجهة الأمامية «عرض شاشات تشغيل الفيديو والبحث؛ استقبال إجراءات المستخدم» (ص 53).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) React مكتبة لبناء واجهات المستخدم، فهذا عمل أمامي مسموح.\n• (ج) ضبط التخطيط حسب حجم الشاشة تصميم متجاوب، وهو من الواجهة الأمامية.\n• (د) استخدام عنصر دلالي تغيير في HTML، أي في الواجهة الأمامية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        53
+      ],
+      "primaryPage": 53,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "اختيار الفيديوهات الموصى بها؛ تجميع عدد المشاهدات",
+        "page": 53
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-19",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 19,
+    "title": "تغيير لا تراه العين",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-3-1-01",
+      "concept-3-3-02",
+      "concept-3-3-04",
+      "concept-3-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "استبدال صناديق عادية بعناصر مثل <nav> و<main> مع بقاء مظهر الصفحة كما هو تعديل في الواجهة الأمامية، ويمكن أن يستفيد منه مستخدم قارئ الشاشة.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "فهم «الجزء الذي يراه المستخدم» على أن كل تعديل لا يغيّر المظهر يقع خارج الواجهة الأمامية.",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nالعناصر جزء من HTML الصفحة التي يتعامل معها المستخدم في المتصفح، فالتعديل أمامي ولو لم يتغير المظهر الذي يحدده CSS. وفائدته أن «يساعد HTML الدلالي قارئ الشاشة على فهم بنية الصفحة والتنقل فيها» (ص 64).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        64
+      ],
+      "primaryPage": 64,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يساعد HTML الدلالي قارئ الشاشة على فهم بنية الصفحة والتنقل فيها",
+        "page": 64
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-20",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 20,
+    "title": "فصلان على مستويين",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-3-1-04",
+      "concept-3-3-01",
+      "concept-3-3-02",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "قارن بين «تنظيم التطبيق في طبقات ثلاث» و«استخدام HTML وCSS وJavaScript كلًّا حسب دوره» وفق ثلاثة معايير: ما الذي يُوزَّع؟ أين يقع كل منهما من الآخر؟ هل اجتماع الثلاثة لازم دائمًا؟ ثم اذكر تعديلًا واحدًا يستفيد من الفصلين معًا.",
+    "options": [],
+    "answer": "ما يُوزَّع: الطبقات توزع مسؤوليات التطبيق كله (عرض، ومعالجة، وبيانات)، والتقنيات الثلاث توزع أدوار الصفحة (بنية، ومظهر، وسلوك).\nالموقع: التقنيات الثلاث تعمل داخل الواجهة الأمامية، فهي تفصيل لطبقة واحدة من الثلاث.\nاللزوم: لا في الحالتين؛ فالطبقات نموذج للتعلم قد تختلف عنه البنية الفعلية، والصفحة قد تستخدم HTML وحده.\nالتعديل: تغيير ألوان صفحة المنتجات يقع في CSS فقط، فلا يمس بنية الصفحة ولا سلوكها، ولا معالجة الطلبات ولا البيانات المخزنة.",
+    "modelAnswer": "ما يُوزَّع: الطبقات توزع مسؤوليات التطبيق كله (عرض، ومعالجة، وبيانات)، والتقنيات الثلاث توزع أدوار الصفحة (بنية، ومظهر، وسلوك).\nالموقع: التقنيات الثلاث تعمل داخل الواجهة الأمامية، فهي تفصيل لطبقة واحدة من الثلاث.\nاللزوم: لا في الحالتين؛ فالطبقات نموذج للتعلم قد تختلف عنه البنية الفعلية، والصفحة قد تستخدم HTML وحده.\nالتعديل: تغيير ألوان صفحة المنتجات يقع في CSS فقط، فلا يمس بنية الصفحة ولا سلوكها، ولا معالجة الطلبات ولا البيانات المخزنة.",
+    "keyPoints": [
+      "الطبقات لمسؤوليات التطبيق، والتقنيات لأدوار الصفحة",
+      "التقنيات الثلاث داخل الواجهة الأمامية",
+      "لا يلزم اجتماع الثلاثة في أي من الحالتين",
+      "مثال لتعديل ينحصر في موضع واحد مع التعليل"
+    ],
+    "misconceptionTrap": "مقابلة كل طبقة بتقنية (HTML للأمامية، وCSS للخلفية، وJavaScript للبيانات).",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالطبقات: «وهذا نموذج للتعلم وليس بنية إلزامية لكل تطبيق» (ص 55). والتقنيات: «تؤدي التقنيات التالية أدوارًا مختلفة في كثير من صفحات الويب؛ وليس من الضروري أن تستخدم الصفحة الثلاث كلها معًا» (ص 63).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        55,
+        63
+      ],
+      "primaryPage": 55,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وهذا نموذج للتعلم وليس بنية إلزامية لكل تطبيق",
+        "page": 55
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-21",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 21,
+    "title": "مكوّن واحد وكائنات كثيرة",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-2-06",
+      "concept-3-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "أعادت API هذا النص، والكائن فيه بين { } والمصفوفة بين [ ]:\n{ \"books\": [ {\"title\": \"A\"}, {\"title\": \"B\"}, {\"title\": \"C\"} ] }\nبنى الفريق بـ React مكوّنًا واحدًا يعرض كتابًا واحدًا. كم كائنًا في النص كله؟ وكم مرة يُستخدم المكوّن لعرض الكتب كلها؟",
+    "options": [
+      "3 كائنات، و3 مرات",
+      "4 كائنات، ومرة واحدة",
+      "4 كائنات، و3 مرات",
+      "3 كائنات، ومرة واحدة"
+    ],
+    "answer": "4 كائنات، و3 مرات",
+    "correctAnswer": 2,
+    "correctAnswerText": "4 كائنات، و3 مرات",
+    "misconceptionTrap": "عدّ الكتب بدل الكائنات، ثم الخلط بين بناء المكوّن واستخدامه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n4 كائنات، و3 مرات\n\n**توضيح المعلومة وفهمها ببساطة:**\nفي النص كائن لكل كتاب (3) وكائن خارجي يضم المصفوفة، فالمجموع 4؛ وJSON تمثل البيانات «باستخدام كائنات ومصفوفات وقيم بسيطة» (ص 58). ويبني React الواجهات «من مكونات قابلة لإعادة الاستخدام» (ص 65)، فيُكتب المكوّن مرة ويُستخدم 3 مرات.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أغفل الكائن الخارجي الذي يضم المصفوفة كلها.\n• (ب) خلط بين كتابة المكوّن مرة واحدة واستخدامه لكل كتاب.\n• (د) أغفل الكائن الخارجي، ونسي أن المكوّن يُعاد استخدامه مع كل كتاب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        65
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "باستخدام كائنات ومصفوفات وقيم بسيطة",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-22",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 22,
+    "title": "مصفوفة فارغة ورسالة مخيفة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-2-04",
+      "concept-3-2-06",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "بحث طالب عن كتاب في موقع المكتبة، فوصلت الاستجابة الآتية، و[ ] مصفوفة بلا عناصر:\n200\n{ \"results\": [ ] }\nثم كتب JavaScript على الشاشة: «عنوان الصفحة غير موجود». ما التشخيص الأدق؟",
+    "options": [
+      "العنوان غير موجود فعلًا، لأن المصفوفة الفارغة تعني 404",
+      "أخفق الخادم في إكمال الطلب، فالرسالة الأنسب عن خطأ داخلي",
+      "عولج الطلب ولا كتب مطابقة، فالخطأ في الرسالة المعروضة",
+      "وصلت الكتب المطابقة، لكن CSS لم يعرضها بالتنسيق المناسب"
+    ],
+    "answer": "عولج الطلب ولا كتب مطابقة، فالخطأ في الرسالة المعروضة",
+    "correctAnswer": 2,
+    "correctAnswerText": "عولج الطلب ولا كتب مطابقة، فالخطأ في الرسالة المعروضة",
+    "misconceptionTrap": "الخلط بين «لا توجد نتائج» و«لا يوجد المورد بهذا العنوان».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nعولج الطلب ولا كتب مطابقة، فالخطأ في الرسالة المعروضة\n\n**توضيح المعلومة وفهمها ببساطة:**\n200 يعني «نجاح (تمت معالجة الطلب بنجاح)» (ص 58)، و404 يعني «المورد المطلوب غير موجود بهذا العنوان» (ص 58). فالبحث تم ولم يجد كتبًا، والرسالة التي وضعها JavaScript وصفت حالة أخرى.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) رمز النتيجة مكتوب صراحة: 200. وخلو المصفوفة من العناصر لا يغير الرمز.\n• (ب) الخطأ الداخلي رمزه 500، والوارد هنا رمز النجاح.\n• (د) البيانات نفسها بلا عناصر، فلا يوجد كتاب يُنسَّق أو يُخفى.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "نجاح (تمت معالجة الطلب بنجاح)",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-23",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 23,
+    "title": "ثلاث ضغطات على «المزيد»",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-2-03",
+      "concept-3-2-04",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "طلب متصفح صفحة أخبار فوصلت بالرمز 200 وفيها 10 أخبار. كل ضغطة على «المزيد» ترسل طلب GET، فإن عاد 200 أضاف JavaScript عشرة أخبار، وإن عاد غيره لم يغيّر شيئًا. ضغط الزائر ثلاث مرات، فعادت الرموز: 200، ثم 500، ثم 200. كم خبرًا على الشاشة؟ وكم طلبًا أعاد رمز النجاح؟",
+    "options": [
+      "30 خبرًا، وطلبان",
+      "40 خبرًا، و4 طلبات",
+      "20 خبرًا، وطلبان",
+      "30 خبرًا، و3 طلبات"
+    ],
+    "answer": "30 خبرًا، و3 طلبات",
+    "correctAnswer": 3,
+    "correctAnswerText": "30 خبرًا، و3 طلبات",
+    "misconceptionTrap": "نسيان أن فتح الصفحة نفسه طلب، أو ظن أن 500 يلغي ما بعده.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n30 خبرًا، و3 طلبات\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأخبار: 10 + 10 + 0 + 10 = 30. والطلبات الناجحة: الصفحة والضغطة الأولى والثالثة = 3. فمن أمثلة GET «عرض صفحة ويب، استرجاع نتائج البحث» (ص 58)، ولكل استجابة رمز يخص طلبها، وJavaScript يجري «تحديثات جزء فقط من الشاشة» (ص 63).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) نسي طلب الصفحة نفسها، وقد عاد هو أيضًا بالرمز 200.\n• (ب) عدّ الضغطة التي عادت بالرمز 500 ناجحة.\n• (ج) توقف عند أول خطأ وأهمل الضغطة الثالثة الناجحة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        63
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عرض صفحة ويب، استرجاع نتائج البحث",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-24",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 24,
+    "title": "بيانات مهيكلة وهيكل صفحة",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-2-05",
+      "concept-3-2-06",
+      "concept-3-3-01",
+      "concept-3-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "تطلب صفحة أخبار وتطبيق هاتف العناوين من API واحدة تعيدها بصيغة JSON. أي العبارات صحيحة؟\n(1) يمكن أن تظهر العناوين نفسها بتخطيطين مختلفين في الصفحة والتطبيق.\n(2) JSON تمثل بيانات مهيكلة، فتغني الصفحة عن HTML الذي يحدد هيكلها.\n(3) إذا أعاد الخادم 404 لطلب العناوين، فتعديل تخطيط الصفحة لا يجلبها.\n(4) عندما تصغر الشاشة يجب أن تعيد API صيغة أخرى غير JSON.",
+    "options": [
+      "1 و3 فقط",
+      "1 و2 و3 فقط",
+      "1 و3 و4 فقط",
+      "2 و3 فقط"
+    ],
+    "answer": "1 و3 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و3 فقط",
+    "misconceptionTrap": "التشابه بين «البيانات المهيكلة» و«هيكل الصفحة».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nJSON صيغة «لتمثيل وتبادل البيانات المهيكلة» (ص 58)، وHTML «يحدد بنية (هيكل) صفحة الويب» (ص 63). والتخطيط هو الذي يُضبط «تلقائيًا وفقًا لأحجام الشاشات المختلفة» (ص 64)، و404 مشكلة عنوان لا مشكلة تخطيط.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) «مهيكلة» تصف تنظيم البيانات، أما هيكل الصفحة (عناوين وفقرات وروابط) فيحدده HTML.\n• (ج) التكيف مع الشاشة عمل التصميم المتجاوب في التخطيط، لا في صيغة البيانات.\n• (د) قبل الخلط بين البيانات والصفحة، وأسقط العبارة 1 مع أن الصيغة لا تفرض تخطيطًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        63,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لتمثيل وتبادل البيانات المهيكلة",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-25",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 25,
+    "title": "ما يحتاج إليه طلب GET",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-3-2-03",
+      "concept-3-3-01",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: لا يستطيع المتصفح أن يطلب صفحة ويب بأسلوب GET إلا إذا كانت الصفحة تستخدم JavaScript.\nالعبارة الثانية: يمكن لصفحة ويب أن تستخدم HTML وحده.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "correctAnswer": 3,
+    "correctAnswerText": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "misconceptionTrap": "ربط كل «طلب» بالتفاعل، مع أن فتح صفحة ثابتة طلب أيضًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى خاطئة، والثانية صحيحة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى خاطئة: من أمثلة GET «عرض صفحة ويب، استرجاع نتائج البحث» (ص 58)، دون شرط يخص تقنيات الصفحة. والثانية صحيحة: «يمكن أن تستخدم الصفحة HTML وحده، أو HTML مع CSS وJavaScript بحسب الوظائف التي تحتاج إليها» (ص 64).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عرض صفحة ويب، استرجاع نتائج البحث",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-26",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 26,
+    "title": "صيغة واحدة ولغات كثيرة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-3-2-06",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يمكن أن يقرأ برنامج غير مكتوب بـ JavaScript بيانات بصيغة JSON.\nالعبارة الثانية: يستطيع JavaScript أن يحدّث جزءًا من الشاشة دون بقيتها.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "ربط العبارتين لمجرد ورود JavaScript فيهما.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن قدرة JavaScript على تحديث الشاشة لا تفسر قراءة برامج أخرى لبيانات JSON. السبب أن JSON صيغة نصية «وتدعمها لغات وأدوات برمجية كثيرة» (ص 58)، أما الثانية فعن «تحديثات جزء فقط من الشاشة» (ص 63).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        63
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وتدعمها لغات وأدوات برمجية كثيرة",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-27",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 27,
+    "title": "ثلاث شكاوى من «التنقل»",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-3-2-03",
+      "concept-3-3-04",
+      "concept-3-3-06",
+      "concept-3-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "وصلت إلى فريق يعمل بـ React ثلاث شكاوى:\n(أ) «قارئ الشاشة لا يعرف أي الصناديق خُصص للتنقل بين الأقسام.»\n(ب) «يمكن قراءة الرسائل بسهولة وهي تنتقل بين المتصفح والخادم.»\n(ج) «نكتب بأنفسنا توجيه الصفحات في كل مشروع.»\nما الذي يعالج كل شكوى بالترتيب؟",
+    "options": [
+      "<nav>، ثم HTTP، ثم Next.js",
+      "<nav>، ثم HTTPS، ثم Next.js",
+      "<header>، ثم HTTPS، ثم Next.js",
+      "<nav>، ثم HTTPS، ثم Vue"
+    ],
+    "answer": "<nav>، ثم HTTPS، ثم Next.js",
+    "correctAnswer": 1,
+    "correctAnswerText": "<nav>، ثم HTTPS، ثم Next.js",
+    "misconceptionTrap": "كلمة واحدة لثلاثة أشياء: تنقل القارئ، وانتقال الرسائل، وتوجيه الصفحات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n<nav>، ثم HTTPS، ثم Next.js\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعناصر الدلالية منها «<nav> للتنقل» (ص 64). وHTTPS هو «استخدام HTTP عبر اتصال TLS (Transport Layer Security) آمن» (ص 58). وNext.js «إطار مبني على React لبناء تطبيقات ويب، ويوفر التوجيه» (ص 65).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) HTTP قواعد لتبادل الرسائل، والحماية تأتي من استخدامه عبر اتصال TLS.\n• (ج) <header> لأعلى الصفحة، أما العنصر المخصص للتنقل فهو <nav>.\n• (د) توفير التوجيه مذكور في وصف Next.js المبني على React، لا في وصف Vue.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64,
+        65
+      ],
+      "primaryPage": 64,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "<nav> للتنقل",
+        "page": 64
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-28",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 28,
+    "title": "رسالة «تم الاشتراك» في وقتها",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-3-2-03",
+      "concept-3-2-04",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد نادٍ أن تُرسل بيانات الاشتراك ليعالجها الخادم مع حماية محتواها أثناء النقل، وألا يرى المشترك رسالة «تم الاشتراك» داخل الصفحة إلا إذا نجحت المعالجة فعلًا. أي تصميم يحقق ذلك كله؟",
+    "options": [
+      "POST عبر HTTPS، وتظهر الرسالة فور الضغط على زر الاشتراك",
+      "POST عبر HTTPS، وتظهر الرسالة بعد وصول الرمز 200",
+      "POST عبر HTTP، وتظهر الرسالة بعد وصول الرمز 200",
+      "GET عبر HTTPS، وتظهر الرسالة بعد وصول الرمز 200"
+    ],
+    "answer": "POST عبر HTTPS، وتظهر الرسالة بعد وصول الرمز 200",
+    "correctAnswer": 1,
+    "correctAnswerText": "POST عبر HTTPS، وتظهر الرسالة بعد وصول الرمز 200",
+    "misconceptionTrap": "اعتبار استجابة الزر للضغط دليلًا على نجاح المعالجة على الخادم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nPOST عبر HTTPS، وتظهر الرسالة بعد وصول الرمز 200\n\n**توضيح المعلومة وفهمها ببساطة:**\nPOST يُستخدم عادةً «لإرسال بيانات» (ص 58) ليعالجها الخادم، وTLS يساعد على «حماية سرية الاتصال وسلامته» (ص 58)، و200 هو الذي يخبر بنجاح المعالجة. بعد وصوله يحدّث JavaScript الجزء الخاص بالرسالة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الضغط يسبق المعالجة، فقد تظهر الرسالة ثم يعود الرمز 500.\n• (ج) نجاح المعالجة لا يعني حماية المحتوى؛ الحماية من اتصال TLS.\n• (د) الغرض إرسال بيانات للمعالجة، وهو الاستخدام المعتاد لأسلوب POST.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لإرسال بيانات",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-29",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 29,
+    "title": "ما لا يجتمع مع 200",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-3-2-04",
+      "concept-3-3-04",
+      "concept-3-3-05",
+      "concept-3-3-03",
+      "concept-3-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "طلب المتصفح صفحة، فعادت الاستجابة بالرمز 200. جميع المشكلات الآتية يمكن أن تكون في هذه الصفحة ما عدا:",
+    "options": [
+      "ألا يميّز قارئ الشاشة روابط التنقل من المحتوى",
+      "أن يتداخل تخطيط الأعمدة على شاشة الهاتف",
+      "ألا يوجد المورد المطلوب بالعنوان الذي طُلب",
+      "ألا يستجيب أحد الأزرار عند الضغط عليه"
+    ],
+    "answer": "ألا يوجد المورد المطلوب بالعنوان الذي طُلب",
+    "correctAnswer": 2,
+    "correctAnswerText": "ألا يوجد المورد المطلوب بالعنوان الذي طُلب",
+    "misconceptionTrap": "توسيع معنى 200 ليشمل جودة الصفحة كلها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nألا يوجد المورد المطلوب بالعنوان الذي طُلب\n\n**توضيح المعلومة وفهمها ببساطة:**\n200 حكم على معالجة الطلب، فيبقى احتمال أي مشكلة في الدلالة أو التخطيط أو السلوك. أما «المورد المطلوب غير موجود بهذا العنوان» (ص 58) فهو معنى 404، ولا يجتمع في الاستجابة نفسها مع «نجاح (تمت معالجة الطلب بنجاح)» (ص 58).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) هذا نقص في HTML الدلالية، ورمز الحالة لا يصف بنية الصفحة.\n• (ب) هذه مشكلة تصميم متجاوب تظهر بعد وصول الصفحة بنجاح.\n• (د) هذا سلوك من عمل JavaScript، ولا يخبر عنه رمز طلب الصفحة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "المورد المطلوب غير موجود بهذا العنوان",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-30",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 30,
+    "title": "تقرير صيانة عالج المكان الخطأ",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-3-2-04",
+      "concept-3-2-06",
+      "concept-3-3-02",
+      "concept-3-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "جاء في تقرير صيانة:\n(أ) عاد الرمز 404 عند طلب صفحة الأنشطة، فغيّرنا ملف CSS.\n(ب) عاد الرمز 500 عند طلب النتائج، فكتبنا أن السبب المؤكد خطأ في صيغة JSON.\n(ج) عاد الرمز 200، لكن الأعمدة تتداخل على الهاتف، فطلبنا إصلاح الخادم.\nبيّن خطأ كل بند، واكتب الإجراء الأنسب.",
+    "options": [],
+    "answer": "(أ) 404 يعني أن المورد غير موجود بهذا العنوان، وCSS يغيّر المظهر فقط. الإجراء: مراجعة العنوان المطلوب ووجود الصفحة به.\n(ب) 500 خطأ داخلي في الخادم، والرمز وحده لا يحدد السبب، فكلمة «المؤكد» بلا دليل. الإجراء: فحص المعالجة على الخادم لمعرفة السبب التفصيلي.\n(ج) 200 يعني أن الطلب عولج بنجاح، والتداخل مشكلة تخطيط. الإجراء: ضبط التخطيط ليتكيف مع أحجام الشاشات (تصميم متجاوب).",
+    "modelAnswer": "(أ) 404 يعني أن المورد غير موجود بهذا العنوان، وCSS يغيّر المظهر فقط. الإجراء: مراجعة العنوان المطلوب ووجود الصفحة به.\n(ب) 500 خطأ داخلي في الخادم، والرمز وحده لا يحدد السبب، فكلمة «المؤكد» بلا دليل. الإجراء: فحص المعالجة على الخادم لمعرفة السبب التفصيلي.\n(ج) 200 يعني أن الطلب عولج بنجاح، والتداخل مشكلة تخطيط. الإجراء: ضبط التخطيط ليتكيف مع أحجام الشاشات (تصميم متجاوب).",
+    "keyPoints": [
+      "404: مراجعة العنوان لا المظهر",
+      "500: السبب يحتاج إلى فحص، والرمز وحده لا يكفي",
+      "200 مع تداخل: تصميم متجاوب لا إصلاح للخادم",
+      "التمييز بين نتيجة الطلب وما يراه المستخدم"
+    ],
+    "misconceptionTrap": "قراءة الرمز صحيحة، ثم اختيار إجراء في طبقة أخرى.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\n404: «المورد المطلوب غير موجود بهذا العنوان» (ص 58). و500: «ولا يحدد الرمز وحده السبب التفصيلي» (ص 58). والتداخل يعالجه التصميم المتجاوب: «يساعد التصميم المتجاوب الصفحة على التكيف مع أحجام الشاشات المختلفة» (ص 64).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "المورد المطلوب غير موجود بهذا العنوان",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-31",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 31,
+    "title": "أثر التخطيط وحده",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-04",
+      "concept-3-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "فتح 100 مريض صفحة حجز، وأرسلت كل صفحة طلبًا واحدًا للأوقات المتاحة: عاد 200 مع الأوقات في 80 طلبًا، وعاد 500 في 20. ومن الثمانين الذين وصلتهم الأوقات، رآها 12 متداخلة على هواتفهم. يريد فريق الواجهة الأمامية نسبة من رأوها سليمة التخطيط من بين من وصلتهم فعلًا. كم النسبة؟",
+    "options": [
+      "85%",
+      "68%",
+      "80%",
+      "88%"
+    ],
+    "answer": "85%",
+    "correctAnswer": 0,
+    "correctAnswerText": "85%",
+    "misconceptionTrap": "تحميل التخطيط فشلًا وقع في جانب الخادم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n85%\n\n**توضيح المعلومة وفهمها ببساطة:**\nمن وصلتهم الأوقات 80، ورآها سليمة 80 − 12 = 68، فالنسبة 68 ÷ 80 = 85%. والعشرون الباقون أصابهم «خطأ داخلي في الخادم منعه من إكمال الطلب» (ص 58)، ولا علاقة له بتصميم «يُضبط فيه التخطيط تلقائيًا وفقًا لأحجام الشاشات المختلفة» (ص 64).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) قسم 68 على كل المرضى، وفيهم 20 لم تصلهم أوقات تُعرض أصلًا.\n• (ج) هذه نسبة نجاح طلبات الأوقات (80 ÷ 100)، لا سلامة التخطيط.\n• (د) طرح 12 من 100، فأدخل من عاد لهم الرمز 500 ضمن من رأوا الأوقات سليمة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "خطأ داخلي في الخادم منعه من إكمال الطلب",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-32",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 32,
+    "title": "أربعة أسطر من السجل",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-03",
+      "concept-3-2-04",
+      "concept-3-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "سجل موقع مكتبة:\n10:01 GET /books 200\n10:02 GET /boks 404\n10:03 POST /borrow 500\n10:04 GET /books 200\nالمسار /books هو المسار الصحيح لصفحة الكتب. أي قراءة يسندها السجل؟",
+    "options": [
+      "يُفحص سبب 10:02 على الخادم، وتُصحَّح كتابة مسار 10:03",
+      "تُصحَّح كتابة مسار 10:02، ويثبت سطر 10:04 زوال سبب 10:03",
+      "تُصحَّح كتابة مسار 10:02، ويُحوَّل طلب 10:03 إلى GET",
+      "تُصحَّح كتابة مسار 10:02، ويُفحص سبب 10:03 على الخادم"
+    ],
+    "answer": "تُصحَّح كتابة مسار 10:02، ويُفحص سبب 10:03 على الخادم",
+    "correctAnswer": 3,
+    "correctAnswerText": "تُصحَّح كتابة مسار 10:02، ويُفحص سبب 10:03 على الخادم",
+    "misconceptionTrap": "اعتبار نجاح طلب لاحق دليلًا على حل مشكلة طلب سابق مختلف.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتُصحَّح كتابة مسار 10:02، ويُفحص سبب 10:03 على الخادم\n\n**توضيح المعلومة وفهمها ببساطة:**\n404 يعني «المورد المطلوب غير موجود بهذا العنوان» (ص 58)، والمسار ينقصه حرف. و500 «خطأ داخلي في الخادم منعه من إكمال الطلب؛ ولا يحدد الرمز وحده السبب التفصيلي» (ص 58)، فيلزم فحصه. وكل رمز يصف نتيجة طلبه هو.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل الرمزين: 404 يتعلق بالعنوان، و500 بخطأ داخلي في الخادم.\n• (ب) سطر 10:04 طلب آخر لصفحة أخرى، فنجاحه لا يخبر عن طلب الاستعارة.\n• (ج) لا يذكر الرمز 500 أن الأسلوب خاطئ، والاستعارة ترسل بيانات ليعالجها الخادم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "المورد المطلوب غير موجود بهذا العنوان",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-33",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 33,
+    "title": "أين تضيع الثانية؟",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-03",
+      "concept-3-1-04",
+      "concept-3-2-02",
+      "concept-3-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "أزمنة عرض نتائج البحث بالثانية:\nانتقال الطلب والاستجابة: 0.4\nمعالجة الواجهة الخلفية: 0.3\nاسترجاع طبقة البيانات: 1.5\nالعرض في المتصفح: 0.3\nالوقت يكفي لأحد إجراءين: ذاكرة مخبأة تجعل زمن طبقة البيانات ثلث ما هو عليه، أو تبسيط CSS ليصبح زمن العرض 0.1. أي إجراء أفضل للزمن الكلي؟ وكم يصبح؟",
+    "options": [
+      "الذاكرة المخبأة، ويصبح 2 ثانية",
+      "الذاكرة المخبأة، ويصبح 0.5 ثانية",
+      "الذاكرة المخبأة، ويصبح 1.5 ثانية",
+      "تبسيط CSS، ويصبح 2.3 ثانية"
+    ],
+    "answer": "الذاكرة المخبأة، ويصبح 1.5 ثانية",
+    "correctAnswer": 2,
+    "correctAnswerText": "الذاكرة المخبأة، ويصبح 1.5 ثانية",
+    "misconceptionTrap": "الخلط بين «إلى الثلث» و«بمقدار الثلث»، وتحسين ما يُرى قبل ما يستهلك الوقت.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالذاكرة المخبأة، ويصبح 1.5 ثانية\n\n**توضيح المعلومة وفهمها ببساطة:**\nالزمن الحالي 0.4 + 0.3 + 1.5 + 0.3 = 2.5. مع الذاكرة المخبأة: 1.5 ÷ 3 = 0.5، فيصبح 1.5. ومع CSS: 2.5 − 0.2 = 2.3. وقد تشمل طبقة البيانات «ذاكرة مخبأة» (ص 51)، أما CSS فأثره في المظهر: «يحدد مظهر صفحة الويب» (ص 63).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) طرح ثلث الزمن (0.5) بدل جعل الزمن الثلث، فأبقى طبقة البيانات عند ثانية كاملة.\n• (ب) هذا زمن طبقة البيانات وحدها بعد التحسين، والمطلوب الزمن الكلي.\n• (د) الرقم صحيح لهذا الإجراء، لكنه أكبر من الزمن الكلي مع الذاكرة المخبأة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        63
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ذاكرة مخبأة",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-34",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 34,
+    "title": "صفحة تفتح بلا أوقات",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-2-04",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "تفتح صفحة حجز في عيادة، ثم ترسل طلبًا منفصلًا للأوقات المتاحة، ولا تظهر أي أوقات. أي العبارات صحيحة؟\n(1) لو عاد طلب الأوقات بالرمز 500 لثبت أن قاعدة البيانات هي السبب.\n(2) لو عاد بالرمز 200 وفيه أوقات، لصار تحديث JavaScript للشاشة موضعًا يُفحص.\n(3) لو عاد بالرمز 404 لكان معناه أن العيادة ليس فيها أوقات متاحة.\n(4) لو عاد بالرمز 200 دون أي وقت، فقد تكون المواعيد كلها محجوزة.",
+    "options": [
+      "1 و2 و4 فقط",
+      "2 و3 و4 فقط",
+      "1 و3 فقط",
+      "2 و4 فقط"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "تحويل رمز الحالة إلى سبب مؤكد أو إلى خبر عن محتوى البيانات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\n500: «ولا يحدد الرمز وحده السبب التفصيلي» (ص 58). و404: «المورد المطلوب غير موجود بهذا العنوان» (ص 58). وإذا وصلت الأوقات ولم تظهر، فالفحص يتجه إلى الصفحة، وتحديث جزء من الشاشة دور JavaScript. أما نجاح الطلب دون أوقات فلا يمنع أن المواعيد ممتلئة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) 500 يخبر بخطأ داخلي في الخادم، ولا يحدد وحده سببه التفصيلي.\n• (ب) 404 يخبر أن المورد غير موجود بالعنوان المطلوب، لا أن المواعيد ممتلئة.\n• (ج) حمّل الرمزين 500 و404 معنى لا يقولانه، وأسقط العبارتين الصحيحتين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ولا يحدد الرمز وحده السبب التفصيلي",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-35",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 35,
+    "title": "إصلاح لم يزل الرمز",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-04",
+      "concept-3-3-04",
+      "concept-3-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "كان طلب الدرجات يعود بالرمز 500 عبر HTTP، فنقل الفريق الموقع إلى HTTPS وبقي الرمز 500. أي العبارات صحيحة؟\n(1) بقاء الرمز 500 دليل على أن اتصال TLS لم يعمل.\n(2) يساعد TLS على حماية المحتوى أثناء النقل، ولا يصلح خطأ المعالجة.\n(3) قد يكون السبب في الواجهة الخلفية أو في وصولها إلى البيانات، والرمز لا يحسم ذلك.\n(4) تحويل صناديق الصفحة إلى عناصر دلالية يوضح للخادم وظيفتها فيختفي الرمز.",
+    "options": [
+      "2 و3 فقط",
+      "1 و3 فقط",
+      "2 و3 و4 فقط",
+      "1 و2 فقط"
+    ],
+    "answer": "2 و3 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و3 فقط",
+    "misconceptionTrap": "توقع أن تصلح أداة الحماية خطأ في المعالجة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nيساعد TLS على حماية «سرية الاتصال وسلامته، وعلى مصادقة الخادم» (ص 58)، و500 «خطأ داخلي في الخادم منعه من إكمال الطلب» (ص 58). أما HTML الدلالية فهي «استخدام عناصر توضح وظيفة أجزاء الصفحة» (ص 64).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) حماية النقل ونتيجة المعالجة أمران منفصلان، فبقاء الخطأ لا يدل على فشل TLS.\n• (ج) العناصر الدلالية تفيد قارئ الشاشة ومحركات البحث، ولا تغير معالجة الخادم للطلب.\n• (د) العبارة 1 تناقض فصل الحماية عن المعالجة، والعبارة 3 صحيحة لأن الرمز لا يحدد السبب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "سرية الاتصال وسلامته، وعلى مصادقة الخادم",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-36",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 36,
+    "title": "أسئلة التشخيص ذهابًا وإيابًا",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-3-1-04",
+      "concept-3-2-01",
+      "concept-3-2-04",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "لا تظهر الأوقات المتاحة بعد اختيار اليوم في صفحة حجز. رتّب أسئلة الفحص وفق مسار الطلب ذهابًا ثم مسار النتيجة إيابًا:\n(1) هل أعادت طبقة البيانات الأوقات؟\n(2) هل تغيّر جزء الأوقات على الشاشة؟\n(3) هل خرج الطلب إلى العنوان الصحيح؟\n(4) ما رمز الحالة الذي وصل إلى المتصفح؟\n(5) هل استقبلت الصفحة اليوم المختار؟\n(6) هل طلبت الواجهة الخلفية أوقات ذلك اليوم؟",
+    "options": [
+      "3 ← 5 ← 6 ← 1 ← 4 ← 2",
+      "5 ← 3 ← 6 ← 4 ← 1 ← 2",
+      "5 ← 3 ← 1 ← 6 ← 4 ← 2",
+      "5 ← 3 ← 6 ← 1 ← 4 ← 2"
+    ],
+    "answer": "5 ← 3 ← 6 ← 1 ← 4 ← 2",
+    "correctAnswer": 3,
+    "correctAnswerText": "5 ← 3 ← 6 ← 1 ← 4 ← 2",
+    "misconceptionTrap": "تقديم رمز الحالة لأنه أول ما يراه المطور، مع أن المطلوب ترتيب المسار.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n5 ← 3 ← 6 ← 1 ← 4 ← 2\n\n**توضيح المعلومة وفهمها ببساطة:**\nالذهاب: تستقبل الصفحة الاختيار، ثم ترسل الطلب، ثم «تطلب الواجهة الخلفية من طبقة البيانات» (ص 52). والإياب: «تعيد طبقة البيانات النتائج المطلوبة إلى الواجهة الخلفية» (ص 52)، ثم تصل الاستجابة برمزها، ثم تتغير الشاشة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) لا يخرج طلب بأوقات اليوم قبل أن تستقبل الصفحة اختيار المستخدم.\n• (ب) وضع رمز الحالة قبل عودة البيانات، والرمز يخبر بنتيجة المعالجة بعد اكتمالها.\n• (ج) طبقة البيانات تعيد النتائج بعد أن تطلبها الواجهة الخلفية، لا قبل ذلك.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        52
+      ],
+      "primaryPage": 52,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تطلب الواجهة الخلفية من طبقة البيانات",
+        "page": 52
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-37",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 37,
+    "title": "طلبان داخل صفحة واحدة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-04",
+      "concept-3-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد تظهر صفحة طُلبت بنجاح، ويعود طلب منفصل لبيانات تُعرض داخلها بالرمز 500.\nالعبارة الثانية: يعود الرمز 500 عندما لا يوجد المورد المطلوب بالعنوان الذي أُرسل إليه الطلب.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "correctAnswer": 2,
+    "correctAnswerText": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "misconceptionTrap": "قبول وصف 404 تحت الرقم 500 لأن كليهما يعني عدم النجاح.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى صحيحة، والثانية خاطئة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى صحيحة، لأن رمز الحالة يصف نتيجة معالجة الطلب الذي جاءت الاستجابة له، فطلب الصفحة غير طلب بياناتها. والثانية خاطئة، لأن «المورد المطلوب غير موجود بهذا العنوان» (ص 58) معنى 404، أما 500 فهو «خطأ داخلي في الخادم منعه من إكمال الطلب» (ص 58).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "المورد المطلوب غير موجود بهذا العنوان",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-38",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 38,
+    "title": "تزامن مريب مع تحديث الألوان",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-04",
+      "concept-3-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "عدّل فريق ألوان الموقع في CSS فقط، وبعد ساعة صار طلب البحث يعود بالرمز 500 مع بقاء الصفحة منسقة. طلب المدير إلغاء الألوان فورًا. ما الخطوة الأولى الأنسب؟",
+    "options": [
+      "إلغاء ألوان CSS الجديدة، لأن الخطأ ظهر بعدها بساعة",
+      "فحص سبب الخطأ في معالجة الخادم لطلب البحث",
+      "تصحيح عنوان طلب البحث، لأن الخادم لم يجد المورد",
+      "تغيير أسلوب البحث إلى POST، لأن المستخدم يكتب الكلمات"
+    ],
+    "answer": "فحص سبب الخطأ في معالجة الخادم لطلب البحث",
+    "correctAnswer": 1,
+    "correctAnswerText": "فحص سبب الخطأ في معالجة الخادم لطلب البحث",
+    "misconceptionTrap": "تحويل «حدث بعده» إلى «حدث بسببه».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nفحص سبب الخطأ في معالجة الخادم لطلب البحث\n\n**توضيح المعلومة وفهمها ببساطة:**\nCSS «يحدد مظهر صفحة الويب» (ص 63)، والتنسيق سليم. أما 500 فخطأ في الجانب الذي يعالج الطلب، «ولا يحدد الرمز وحده السبب التفصيلي» (ص 58)، فالخطوة الأولى فحص المعالجة قبل اتخاذ قرار إصلاح.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التزامن ليس دليلًا على السبب، وCSS يحدد المظهر ولا يعالج طلب البحث.\n• (ج) عدم وجود المورد بالعنوان يخبر عنه 404، والوارد هنا 500.\n• (د) استرجاع نتائج البحث من أمثلة GET، ولا يشير الرمز 500 إلى الأسلوب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        63
+      ],
+      "primaryPage": 63,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يحدد مظهر صفحة الويب",
+        "page": 63
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-39",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 39,
+    "title": "من أين يبدأ الفحص؟",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-3-1-01",
+      "concept-3-1-02",
+      "concept-3-2-04",
+      "concept-3-2-06",
+      "concept-3-3-04",
+      "concept-3-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "جميع الأدلة الآتية تبرر أن يبدأ الفريق الفحص من الواجهة الأمامية ما عدا:",
+    "options": [
+      "تصل البيانات صحيحة بصيغة JSON، ولا يتغير شيء على الشاشة",
+      "تترتب القائمة على الحاسوب، وتتداخل عناصرها على الهاتف",
+      "يقرأ قارئ الشاشة النصوص، ولا يميّز التنقل من المحتوى",
+      "تظهر الصفحة منسقة، ويعود طلب بياناتها بالرمز 500"
+    ],
+    "answer": "تظهر الصفحة منسقة، ويعود طلب بياناتها بالرمز 500",
+    "correctAnswer": 3,
+    "correctAnswerText": "تظهر الصفحة منسقة، ويعود طلب بياناتها بالرمز 500",
+    "misconceptionTrap": "البدء بالواجهة الأمامية لأن الشاشة أول ما يُرى، حتى مع رمز يشير إلى الخادم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتظهر الصفحة منسقة، ويعود طلب بياناتها بالرمز 500\n\n**توضيح المعلومة وفهمها ببساطة:**\n500 يعني «خطأ داخلي في الخادم منعه من إكمال الطلب» (ص 58)، فيبدأ الفحص من جانب الخادم حيث تعمل الواجهة الخلفية. أما الأدلة الثلاثة الأخرى فتخص الجزء الذي «يعرض المحتوى ويستقبل ما يكتبه المستخدم أو يختاره» (ص 51).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) وصول البيانات صحيحة ينقل البحث إلى ما يعرضها في المتصفح، أي JavaScript.\n• (ب) اختلاف المظهر باختلاف الشاشة مشكلة تخطيط في الواجهة الأمامية.\n• (ج) غياب الدلالة يعالج بعناصر HTML مثل <nav> و<main>.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "خطأ داخلي في الخادم منعه من إكمال الطلب",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-40",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 40,
+    "title": "السعر الخاطئ الذي وصل سليمًا",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-2-04",
+      "concept-3-2-06",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "سعر كتاب الصحيح 120، لكن كل الأجهزة تعرض 90. وعند فحص استجابة الخادم وُجدت:\n200\n{ \"title\": \"Physics\", \"price\": 90 }\n(أ) لماذا لا يبرئ الرمز 200 جانب الخادم؟\n(ب) لماذا لا يكون الخلل في عرض الصفحة؟\n(ج) ما المعلومة الواحدة التي تحدد هل الخلل في الواجهة الخلفية أم في البيانات المحفوظة؟ وكيف تفسر نتيجتها؟",
+    "options": [],
+    "answer": "(أ) 200 يخبر أن الطلب عولج بنجاح، ولا يحكم على صحة القيمة نفسها، فيمكن أن تصل قيمة خاطئة مع رمز النجاح.\n(ب) وصلت القيمة 90 في الاستجابة، والصفحة عرضت 90، فهي عرضت ما استقبلته كما هو؛ والخطأ موجود قبل العرض.\n(ج) المعلومة: ما السعر الذي أعادته طبقة البيانات إلى الواجهة الخلفية؟ إذا كان 90 فالخلل في البيانات المحفوظة، وإذا كان 120 فقد وصل صحيحًا وتغيّر أثناء معالجة الواجهة الخلفية أو تجهيزها للنتيجة.",
+    "modelAnswer": "(أ) 200 يخبر أن الطلب عولج بنجاح، ولا يحكم على صحة القيمة نفسها، فيمكن أن تصل قيمة خاطئة مع رمز النجاح.\n(ب) وصلت القيمة 90 في الاستجابة، والصفحة عرضت 90، فهي عرضت ما استقبلته كما هو؛ والخطأ موجود قبل العرض.\n(ج) المعلومة: ما السعر الذي أعادته طبقة البيانات إلى الواجهة الخلفية؟ إذا كان 90 فالخلل في البيانات المحفوظة، وإذا كان 120 فقد وصل صحيحًا وتغيّر أثناء معالجة الواجهة الخلفية أو تجهيزها للنتيجة.",
+    "keyPoints": [
+      "200 يصف نجاح المعالجة لا صحة القيمة",
+      "القيمة المعروضة تطابق القيمة المستلمة",
+      "المعلومة الحاسمة: السعر الذي أعادته طبقة البيانات",
+      "أعادت 90: خلل في البيانات، أعادت 120: خلل في الواجهة الخلفية"
+    ],
+    "misconceptionTrap": "إصلاح الرقم على الشاشة، مع بقاء مصدره خاطئًا.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nرمز 200: «نجاح (تمت معالجة الطلب بنجاح)» (ص 58). ومسار القيمة في الكتاب: «تعيد طبقة البيانات النتائج المطلوبة إلى الواجهة الخلفية» (ص 52)، ثم «تجهز الواجهة الخلفية النتائج لإرسالها إلى الواجهة الأمامية» (ص 52)، ثم تُعرض؛ فنسأل عن أول موضع ظهرت فيه القيمة الخاطئة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        52,
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "نجاح (تمت معالجة الطلب بنجاح)",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-41",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 41,
+    "title": "موقعان وميزتان مختلفتان",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-03",
+      "concept-3-2-03",
+      "concept-3-3-04",
+      "concept-3-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "الموقع (س) يستخدم HTTPS وصناديق عادية، والموقع (ص) يستخدم HTTP وعناصر HTML دلالية. وبيانات الموقعين واحدة. أي العبارات صحيحة؟\n(1) سيظهر (ص) قبل (س) في نتائج البحث.\n(2) يجد قارئ الشاشة في (ص) ما يساعده على فهم بنية الصفحة.\n(3) بيانات (س) أدق، لأن TLS يحمي سلامة الاتصال.\n(4) قراءة رسائل (س) أثناء النقل أصعب على المتجسس من قراءة رسائل (ص).",
+    "options": [
+      "1 و2 و4 فقط",
+      "2 و4 فقط",
+      "2 و3 و4 فقط",
+      "1 و4 فقط"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "تحويل فائدة محتملة إلى نتيجة مضمونة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nHTML الدلالي قد يساعد محركات البحث «لكنه لا يضمن ترتيبًا أعلى» (ص 64)، و«يساعد HTML الدلالي قارئ الشاشة على فهم بنية الصفحة والتنقل فيها» (ص 64). ومع TLS «لا يستطيع المتجسس قراءة المحتوى أو تعديله بسهولة أثناء النقل» (ص 58).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) قد تساعد الدلالة محركات البحث على الفهم، لكنها لا تضمن ترتيبًا أعلى.\n• (ج) سلامة الاتصال تخص المحتوى أثناء النقل، والبيانات في الموقعين واحدة.\n• (د) حوّل «قد يساعد» إلى ترتيب مؤكد، وأسقط فائدة الدلالة لقارئ الشاشة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64
+      ],
+      "primaryPage": 64,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لكنه لا يضمن ترتيبًا أعلى",
+        "page": 64
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-42",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 42,
+    "title": "خرائط على شاشة الهاتف الرئيسة",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-05",
+      "concept-3-2-01",
+      "concept-3-3-05",
+      "concept-3-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "أتاحت خدمة خرائط على الويب تثبيتها، فثبّتها مستخدم على هاتفه وظل يطلب بها الخرائط من خادم الخدمة. أي العبارات صحيحة؟\n(1) تؤدي دور العميل عندما تطلب خريطة.\n(2) لم تعد تطبيق ويب، لأنها لا تُفتح من المتصفح.\n(3) لا يغني تثبيتها عن مراعاة تخطيطها لحجم الشاشة.\n(4) إمكانية تثبيتها تدل على أنها بُنيت بـ Next.js.",
+    "options": [
+      "1 و3 فقط",
+      "1 و2 و3 فقط",
+      "1 و3 و4 فقط",
+      "2 و3 فقط"
+    ],
+    "answer": "1 و3 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و3 فقط",
+    "misconceptionTrap": "قراءة «عادةً من خلال المتصفح» كأنها «لا يكون إلا في المتصفح».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nتطبيق الويب «يُستخدم عادةً من خلال متصفح الويب، وقد يكون بعضه قابلًا للتثبيت على الجهاز» (ص 51). والعميل «برنامج أو جهاز يرسل طلبًا إلى خدمة أخرى» (ص 57). والتكيف مع الشاشة عمل التصميم المتجاوب، ولا علاقة له بالتثبيت.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الكتاب يذكر أن بعض تطبيقات الويب قد يُثبَّت، فالتثبيت لا يخرجها من التعريف.\n• (ج) لا يذكر الكتاب التثبيت ضمن خصائص Next.js، ولا يربطه بأداة بعينها.\n• (د) حوّل «عادةً عبر متصفح» إلى شرط، وأسقط العبارة 1 مع أنها ترسل طلبًا إلى خدمة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        57
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يُستخدم عادةً من خلال متصفح الويب، وقد يكون بعضه قابلًا للتثبيت على الجهاز",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-43",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 43,
+    "title": "ثلاث طبقات وثلاث تقنيات",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-3-1-04",
+      "concept-3-3-01",
+      "concept-3-3-02",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: نموذج الطبقات الثلاث ليس بنية إلزامية لكل تطبيق ويب.\nالعبارة الثانية: ليس من الضروري أن تستخدم الصفحة HTML وCSS وJavaScript كلها معًا.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "تشابه العبارتين في النفي وفي العدد ثلاثة يوحي بأن إحداهما سبب الأخرى.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان عن مستويين مختلفين: الأولى عن توزيع مسؤوليات التطبيق، وسببها أنه «نموذج للتعلم وليس بنية إلزامية لكل تطبيق؛ فقد تختلف البنية» (ص 55). والثانية عن تقنيات صفحة واحدة تُختار «بحسب الوظائف التي تحتاج إليها» (ص 64).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        55,
+        64
+      ],
+      "primaryPage": 55,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "نموذج للتعلم وليس بنية إلزامية لكل تطبيق؛ فقد تختلف البنية",
+        "page": 55
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-44",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 44,
+    "title": "رمز النجاح والهاتف الصغير",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-3-2-04",
+      "concept-3-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: لا يكفي وصول صفحة بالرمز 200 للحكم بأنها سهلة الاستخدام على الهاتف.\nالعبارة الثانية: يشير رمز الحالة إلى نتيجة معالجة الطلب، ولا يصف ملاءمة تخطيط الصفحة لحجم الشاشة.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "التردد في العلاقة السببية، مع أن الثانية تحدد بالضبط ما لا يقوله الرمز.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالرمز 200 «نجاح (تمت معالجة الطلب بنجاح)» (ص 58)، فهو لا يتحدث عن التخطيط، ولهذا لا يكفي للحكم. ويحسّن الاستخدام هنا التصميم المتجاوب: «يساعد التصميم المتجاوب الصفحة على التكيف مع أحجام الشاشات المختلفة وتحسين سهولة استخدامها» (ص 64).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "نجاح (تمت معالجة الطلب بنجاح)",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-45",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 45,
+    "title": "ثلاثة يقولون: لا أصل إلى الصفحة",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-3-2-04",
+      "concept-3-3-07",
+      "concept-3-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "قال ثلاثة زوار: «لا أصل إلى صفحة المعرض»، ثم أوضح كل منهم:\n(أ) «فتحت رابطًا محفوظًا، فأجاب الخادم أن لا شيء بهذا العنوان.»\n(ب) «أكتب اسم المعرض في محرك البحث، فلا تظهر الصفحة بين النتائج.»\n(ج) «الصفحة مفتوحة أمامي، لكن قارئ الشاشة لا يساعدني على استخدامها.»\nبمَ ترتبط كل شكوى بالترتيب؟",
+    "options": [
+      "الرمز 404، ثم إمكانية الوصول، ثم SEO",
+      "الرمز 500، ثم SEO، ثم إمكانية الوصول",
+      "الرمز 404، ثم SEO، ثم إمكانية الوصول",
+      "SEO، ثم الرمز 404، ثم إمكانية الوصول"
+    ],
+    "answer": "الرمز 404، ثم SEO، ثم إمكانية الوصول",
+    "correctAnswer": 2,
+    "correctAnswerText": "الرمز 404، ثم SEO، ثم إمكانية الوصول",
+    "misconceptionTrap": "كلمة «أصل» تجمع عنوانًا خاطئًا، وظهورًا في البحث، وقدرة على الاستخدام.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالرمز 404، ثم SEO، ثم إمكانية الوصول\n\n**توضيح المعلومة وفهمها ببساطة:**\n404: «المورد المطلوب غير موجود بهذا العنوان» (ص 58). وSEO: «ممارسات تجعل الصفحة أيسر في الفهرسة والظهور في نتائج البحث» (ص 67). وإمكانية الوصول: «تصميم المحتوى والواجهة بحيث يمكن لأصحاب القدرات والاحتياجات المختلفة استخدامها» (ص 67).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل (ب) و(ج): الظهور في النتائج من SEO، والقدرة على الاستخدام من إمكانية الوصول.\n• (ب) الخادم أخبر أن العنوان بلا مورد، وهذا 404، ولم يُذكر خطأ داخلي.\n• (د) بدّل (أ) و(ب): الأول تلقى استجابة من الخادم، والثاني لم يجد الصفحة في محرك البحث.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        67
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "المورد المطلوب غير موجود بهذا العنوان",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-46",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 46,
+    "title": "ثلاثة أشياء «جاهزة»",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-3-1-03",
+      "concept-3-2-05",
+      "concept-3-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "قال فريق: «لن نكتب كل شيء، فلدينا ثلاثة أشياء جاهزة»:\n(أ) «أزرار ونوافذ شائعة نركّب منها شاشاتنا.»\n(ب) «خدمة ترجمة في برنامج آخر، نطلب وظيفتها بقواعد محددة.»\n(ج) «صور محفوظة تُستدعى كلما احتاجت إليها الواجهة الخلفية.»\nما الذي يوفر كلًّا منها بالترتيب؟",
+    "options": [
+      "إطار العمل، ثم API، ثم طبقة البيانات",
+      "API، ثم إطار العمل، ثم طبقة البيانات",
+      "إطار العمل، ثم طبقة البيانات، ثم API",
+      "CSS، ثم API، ثم طبقة البيانات"
+    ],
+    "answer": "إطار العمل، ثم API، ثم طبقة البيانات",
+    "correctAnswer": 0,
+    "correctAnswerText": "إطار العمل، ثم API، ثم طبقة البيانات",
+    "misconceptionTrap": "الاكتفاء بكلمة «جاهز» دون السؤال: مكوّن للبناء، أم وظيفة تُطلب، أم بيانات محفوظة؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nإطار العمل، ثم API، ثم طبقة البيانات\n\n**توضيح المعلومة وفهمها ببساطة:**\nإطار العمل «بنية توفر مسبقًا وظائف ومكونات شائعة الاستخدام» (ص 65). وAPI «مجموعة قواعد واضحة تسمح لبرنامج بطلب بيانات أو وظائف من برنامج آخر» (ص 58). وطبقة البيانات «تحفظ البيانات وتوفرها عند الحاجة» (ص 51).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) بدّل (أ) و(ب): المكونات الشائعة من إطار العمل، وطلب وظيفة من برنامج آخر عبر API.\n• (ج) بدّل (ب) و(ج): الترجمة وظيفة تُطلب من برنامج آخر، والصور ملفات محفوظة.\n• (د) CSS يحدد مظهر الأزرار، ولا يوفر مكونات جاهزة تُركّب منها الشاشات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        58,
+        65
+      ],
+      "primaryPage": 65,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بنية توفر مسبقًا وظائف ومكونات شائعة الاستخدام",
+        "page": 65
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-47",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 47,
+    "title": "إعلان لا يَعِد بما لا يضمنه",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-03",
+      "concept-3-3-05",
+      "concept-3-3-06",
+      "concept-3-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "أضافت مدرسة إلى موقعها HTTPS وتصميمًا متجاوبًا وعناصر دلالية ومكتبة React. أي صياغة للإعلان يتفق شقاها كلاهما مع الكتاب؟",
+    "options": [
+      "اتصال يساعد على حماية رسائلك، وعناصر تضعنا في أول نتائج البحث",
+      "اتصال يمنع أي خطأ في معالجة بياناتك، وصفحة تتكيف مع شاشتك",
+      "صفحة تتكيف مع شاشتك، ومكتبة تغنينا عن معالجة الخادم للطلبات",
+      "اتصال يساعد على حماية رسائلك، وصفحة تتكيف مع شاشتك"
+    ],
+    "answer": "اتصال يساعد على حماية رسائلك، وصفحة تتكيف مع شاشتك",
+    "correctAnswer": 3,
+    "correctAnswerText": "اتصال يساعد على حماية رسائلك، وصفحة تتكيف مع شاشتك",
+    "misconceptionTrap": "قبول الإعلان لأن نصفه الأول صحيح.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nاتصال يساعد على حماية رسائلك، وصفحة تتكيف مع شاشتك\n\n**توضيح المعلومة وفهمها ببساطة:**\nالشقان في الكتاب: «يساعد TLS على حماية سرية الاتصال وسلامته» (ص 58)، و«يساعد التصميم المتجاوب الصفحة على التكيف مع أحجام الشاشات المختلفة» (ص 64). أما HTML الدلالي فقد يساعد محركات البحث «لكنه لا يضمن ترتيبًا أعلى» (ص 64).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الشق الأول سليم، لكن HTML الدلالية لا تضمن ترتيبًا أعلى.\n• (ب) الشق الثاني سليم، لكن HTTPS يحمي النقل ولا يمنع أخطاء المعالجة.\n• (ج) الشق الأول سليم، لكن React يبني الواجهة ولا يحل محل الواجهة الخلفية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يساعد TLS على حماية سرية الاتصال وسلامته",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-48",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 48,
+    "title": "أرسلنا بأمان، فهل تحققنا؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "expert",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-03",
+      "concept-3-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا أُرسل نموذج تسجيل الدخول بأسلوب POST عبر HTTPS، فقد جرى التحقق من بيانات المستخدم في أثناء النقل، ويبقى للواجهة الخلفية أن تعرض النتيجة فقط.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "يحمي HTTPS المحتوى أثناء النقل، ثم تتحقق الواجهة الخلفية من تسجيل الدخول بعد وصول البيانات، وتعرض الواجهة الأمامية النتيجة.",
+    "misconceptionTrap": "الخلط بين حماية البيانات والتحقق منها، وبين تجهيز النتيجة وعرضها.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nيساعد TLS على حماية الاتصال «وعلى مصادقة الخادم» (ص 58)، لا على التحقق من بيانات المستخدم. و«التحقق من تسجيل الدخول» (ص 51) من أمثلة عمل الواجهة الخلفية، أما العرض على الشاشة فللواجهة الأمامية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وعلى مصادقة الخادم",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-49",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 49,
+    "title": "كلمة تحفّظ لا لزوم لها",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-05",
+      "concept-3-2-06",
+      "concept-3-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "لو حذفنا كلمة التحفظ («عادةً» أو «قد» أو «أحيانًا») من كل عبارة وعممناها على كل الحالات، لخالفت العبارات الآتية الكتاب ما عدا:",
+    "options": [
+      "يُستخدم تطبيق الويب عادةً من خلال المتصفح",
+      "تعمل الواجهة الخلفية عادةً على الخادم",
+      "قد تعيد API بياناتها بصيغة JSON",
+      "تستخدم الصفحة أحيانًا HTML مع CSS وJavaScript"
+    ],
+    "answer": "تعمل الواجهة الخلفية عادةً على الخادم",
+    "correctAnswer": 1,
+    "correctAnswerText": "تعمل الواجهة الخلفية عادةً على الخادم",
+    "misconceptionTrap": "معاملة كل كلمة تحفظ بالطريقة نفسها، دون الرجوع إلى تعريف الكتاب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتعمل الواجهة الخلفية عادةً على الخادم\n\n**توضيح المعلومة وفهمها ببساطة:**\nيعرّف الكتاب الواجهة الخلفية دون تحفظ: «الجزء الذي يعمل على الخادم، ويعالج الطلبات ويطبق قواعد التطبيق» (ص 51). أما العبارات الأخرى فتحفظها مقصود، مثل: «وليس من الضروري أن تستخدم الصفحة الثلاث كلها معًا» (ص 63).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التحفظ لازم، لأن بعض التطبيقات قد يُثبَّت على الجهاز.\n• (ج) التحفظ لازم، فالكتاب يذكر JSON احتمالًا («ربما تمثلها») لا شرطًا لكل API.\n• (د) التحفظ لازم، لأن الصفحة يمكن أن تستخدم HTML وحده.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        63
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الجزء الذي يعمل على الخادم، ويعالج الطلبات ويطبق قواعد التطبيق",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-50",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 50,
+    "title": "أقل تعديل يصحح العبارة",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-3-1-03",
+      "concept-3-2-03",
+      "concept-3-2-04",
+      "concept-3-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "كل عبارة مما يلي تصير متفقة مع الكتاب بتعديل كلمة أو كلمات قليلة. أعد كتابتها، واذكر سبب التعديل:\n(أ) يستحيل على المتجسس قراءة محتوى يُنقل عبر HTTPS.\n(ب) تشمل طبقة البيانات قاعدة بيانات تقليدية في كل تطبيق ويب.\n(ج) يحدد الرمز 500 السبب التفصيلي للخطأ الداخلي.\n(د) يكفي HTML الدلالي وحده لتحقيق إمكانية الوصول.",
+    "options": [],
+    "answer": "(أ) «لا يستطيع المتجسس بسهولة قراءة محتوى يُنقل عبر HTTPS»: TLS يساعد على الحماية ويصعّب القراءة، والكتاب لم يقل إنها مستحيلة.\n(ب) «قد تشمل طبقة البيانات قاعدة بيانات تقليدية»: فقد تكون ملفات أو ذاكرة مخبأة أو خدمة خارجية.\n(ج) «لا يحدد الرمز 500 وحده السبب التفصيلي»: هو يخبر بوقوع خطأ داخلي في الخادم فقط.\n(د) «يساعد HTML الدلالي على إمكانية الوصول»: فهو يفيد قارئ الشاشة، مع الحاجة إلى ممارسات وصول أخرى.",
+    "modelAnswer": "(أ) «لا يستطيع المتجسس بسهولة قراءة محتوى يُنقل عبر HTTPS»: TLS يساعد على الحماية ويصعّب القراءة، والكتاب لم يقل إنها مستحيلة.\n(ب) «قد تشمل طبقة البيانات قاعدة بيانات تقليدية»: فقد تكون ملفات أو ذاكرة مخبأة أو خدمة خارجية.\n(ج) «لا يحدد الرمز 500 وحده السبب التفصيلي»: هو يخبر بوقوع خطأ داخلي في الخادم فقط.\n(د) «يساعد HTML الدلالي على إمكانية الوصول»: فهو يفيد قارئ الشاشة، مع الحاجة إلى ممارسات وصول أخرى.",
+    "keyPoints": [
+      "«بسهولة» بدل «يستحيل»",
+      "«قد تشمل» بدل الجزم في كل تطبيق",
+      "500 وحده لا يحدد السبب",
+      "«يساعد» مع ممارسات أخرى بدل «يكفي وحده»"
+    ],
+    "misconceptionTrap": "تصحيح العبارة بنفيها كلها، بدل تعديل الكلمة التي أفسدتها.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\n(أ) «لا يستطيع المتجسس قراءة المحتوى أو تعديله بسهولة أثناء النقل» (ص 58). (ب) «وقد لا توجد قاعدة بيانات تقليدية أصلاً» (ص 55). (ج) «ولا يحدد الرمز وحده السبب التفصيلي» (ص 58). (د) «مع الحاجة إلى ممارسات وصول أخرى أيضًا» (ص 64).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        55,
+        58,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا يستطيع المتجسس قراءة المحتوى أو تعديله بسهولة أثناء النقل",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-51",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 51,
+    "title": "ضغطات كثيرة وطلبات أقل",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-01",
+      "concept-3-2-03",
+      "concept-3-2-04",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "سُجّل في موقع عيادة خلال ساعة:\n30 فتحًا لصفحة، بطلب GET لكل فتح.\n12 عملية بحث عن طبيب، بطلب مناسب لكل عملية.\n6 نماذج حجز مُرسلة للمعالجة، بطلب مناسب لكل نموذج.\n50 ضغطة تفتح قائمة داخل الصفحة بـ JavaScript دون إرسال أي طلب.\nعادت 45 استجابة بالرمز 200، و3 بالرمز 500. ما نسبة طلبات POST من كل الطلبات؟ وكم رمز حالة وصل إلى العملاء؟",
+    "options": [
+      "12.5%، و48 رمزًا",
+      "12.5%، و45 رمزًا",
+      "37.5%، و48 رمزًا",
+      "20%، و48 رمزًا"
+    ],
+    "answer": "12.5%، و48 رمزًا",
+    "correctAnswer": 0,
+    "correctAnswerText": "12.5%، و48 رمزًا",
+    "misconceptionTrap": "عدّ الكتابة في خانة البحث إرسالًا للمعالجة، أو عدّ النجاح وحده رمزًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n12.5%، و48 رمزًا\n\n**توضيح المعلومة وفهمها ببساطة:**\nالطلبات 30 + 12 + 6 = 48، والضغطات الخمسون لم ترسل طلبًا. البحث من أمثلة GET: «عرض صفحة ويب، استرجاع نتائج البحث» (ص 58)، فطلبات POST ستة: 6 ÷ 48 = 12.5%. والرموز 45 + 3 = 48، لأن الاستجابات تتضمن «رقمًا يشير إلى نتيجة المعالجة» (ص 58).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) عدّ رموز النجاح فقط، والرمز 500 رمز حالة أيضًا تحمله الاستجابة.\n• (ج) عدّ البحث مع POST (18 ÷ 48)، واسترجاع نتائج البحث من أمثلة GET.\n• (د) قسم على صفحات GET الثلاثين فقط (6 ÷ 30) بدل كل الطلبات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عرض صفحة ويب، استرجاع نتائج البحث",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-52",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 52,
+    "title": "السطر الناقص في رحلة الطلب 71",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-2-04",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "هذا ما سُجّل عند شراء حقيبة:\n1. استجاب JavaScript للضغط على زر الشراء.\n2. أُرسل POST عبر HTTPS.\n3. تحققت الواجهة الخلفية من المخزون.\n4. وصلت استجابة: 200 { \"order\": 71 }\n5. ظهرت رسالة «تم الطلب».\nوبعد ساعة لم يوجد الطلب 71 في سجل الطلبات، ولم يحذفه أحد. ما الخطوة التي يدل غيابها على سبب ذلك؟",
+    "options": [
+      "مصادقة TLS للمستخدم بين الخطوتين 2 و3",
+      "إرسال رمز الحالة إلى المتصفح بين الخطوتين 4 و5",
+      "حفظ الطلب في طبقة البيانات بين الخطوتين 3 و4",
+      "تحديث الشاشة بـ JavaScript بعد الخطوة 5 مباشرة"
+    ],
+    "answer": "حفظ الطلب في طبقة البيانات بين الخطوتين 3 و4",
+    "correctAnswer": 2,
+    "correctAnswerText": "حفظ الطلب في طبقة البيانات بين الخطوتين 3 و4",
+    "misconceptionTrap": "ظن أن رسالة «تم الطلب» مع 200 تعني أن الطلب محفوظ.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nحفظ الطلب في طبقة البيانات بين الخطوتين 3 و4\n\n**توضيح المعلومة وفهمها ببساطة:**\nمن أمثلة ما تحفظه طبقة البيانات «معلومات المنتجات، معلومات المستخدمين، سجل الطلبات» (ص 51)، ولا توجد في القائمة أي خطوة حفظ. وتحديث الرسالة تغيير على الشاشة فقط، والرمز 200 يخبر أنه «تمت معالجة الطلب بنجاح» (ص 58)، ولا يذكر أن الحفظ جرى.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) TLS يساعد على مصادقة الخادم، ولا يحفظ الطلبات في أي سجل.\n• (ب) رمز الحالة وصل فعلًا في الخطوة 4، وهو 200.\n• (د) تحديث الشاشة حدث في الخطوة 5، وهو لا يضيف شيئًا إلى السجل المحفوظ.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        58
+      ],
+      "primaryPage": 51,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "معلومات المنتجات، معلومات المستخدمين، سجل الطلبات",
+        "page": 51
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-53",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 53,
+    "title": "صفحة أولًا ثم أخبارها",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-3-1-04",
+      "concept-3-2-03",
+      "concept-3-2-06",
+      "concept-3-3-01",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "يعرض موقع هيكل صفحة الأخبار أولًا، ثم تطلب الصفحة أحدث الأخبار وتضيفها إلى جزء منها. رتّب:\n(1) إضافة JavaScript للأخبار إلى الجزء المخصص لها.\n(2) وصول الصفحة بعناوينها وألوانها مع الرمز 200.\n(3) وصول الأخبار بصيغة JSON.\n(4) إرسال GET لعرض الصفحة.\n(5) طلب الواجهة الخلفية الأخبار من طبقة البيانات.\n(6) إرسال الصفحة طلب الأخبار عبر API.",
+    "options": [
+      "4 ← 6 ← 2 ← 5 ← 3 ← 1",
+      "4 ← 2 ← 6 ← 5 ← 3 ← 1",
+      "4 ← 2 ← 5 ← 6 ← 3 ← 1",
+      "4 ← 2 ← 6 ← 3 ← 5 ← 1"
+    ],
+    "answer": "4 ← 2 ← 6 ← 5 ← 3 ← 1",
+    "correctAnswer": 1,
+    "correctAnswerText": "4 ← 2 ← 6 ← 5 ← 3 ← 1",
+    "misconceptionTrap": "دمج طلب الصفحة وطلب بياناتها في رحلة واحدة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n4 ← 2 ← 6 ← 5 ← 3 ← 1\n\n**توضيح المعلومة وفهمها ببساطة:**\nهنا رحلتان: طلب الصفحة ثم استجابتها (4 ثم 2)، وطلب الأخبار ثم استجابته (6 ثم 5 ثم 3)، ثم التحديث (1). «قد ترسل الواجهة الأمامية طلبات إلى خدمة خلفية عبر API وتستقبل منها البيانات» (ص 58)، و«تطلب الواجهة الخلفية من طبقة البيانات» (ص 52) ما تحتاجه قبل أن تعيده.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) لا تستطيع الصفحة أن ترسل طلب أخبارها قبل أن تصل إلى المتصفح.\n• (ج) تطلب الواجهة الخلفية الأخبار من البيانات بعد أن يصلها طلب الصفحة، لا قبله.\n• (د) لا تصل الأخبار إلى المتصفح قبل أن تطلبها الواجهة الخلفية من طبقة البيانات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        52,
+        58
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد ترسل الواجهة الأمامية طلبات إلى خدمة خلفية عبر API وتستقبل منها البيانات",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-54",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 54,
+    "title": "تتبّع قيمة إلى الوراء",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-2-03",
+      "concept-3-2-06",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب بائع سعرًا في نموذج، فحُفظ، ثم رآه مشترٍ على شاشته. رتّب المواضع من شاشة المشتري رجوعًا إلى مصدر السعر:\n(1) السجل المحفوظ في طبقة البيانات.\n(2) ما كتبه البائع في النموذج.\n(3) الجزء الذي حدّثه JavaScript على شاشة المشتري.\n(4) النتيجة التي جهزتها الواجهة الخلفية للمشتري.\n(5) طلب POST الذي حمل محتوى النموذج.\n(6) نص JSON الذي استقبله متصفح المشتري.",
+    "options": [
+      "2 ← 5 ← 1 ← 4 ← 6 ← 3",
+      "3 ← 4 ← 6 ← 1 ← 5 ← 2",
+      "3 ← 6 ← 4 ← 5 ← 1 ← 2",
+      "3 ← 6 ← 4 ← 1 ← 5 ← 2"
+    ],
+    "answer": "3 ← 6 ← 4 ← 1 ← 5 ← 2",
+    "correctAnswer": 3,
+    "correctAnswerText": "3 ← 6 ← 4 ← 1 ← 5 ← 2",
+    "misconceptionTrap": "حل السؤال بالاتجاه المألوف دون قراءة «رجوعًا».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 ← 6 ← 4 ← 1 ← 5 ← 2\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمسار إلى الأمام: كتابة ثم POST ثم حفظ ثم تجهيز ثم JSON ثم عرض، ثم نعكسه كله. «تجهز الواجهة الخلفية النتائج لإرسالها إلى الواجهة الأمامية» (ص 52) بعد أن تعيدها طبقة البيانات، وPOST يُستخدم عادةً «لإرسال بيانات» (ص 58) ليعالجها الخادم.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) هذا المسار الأمامي الصحيح من البائع إلى المشتري، والمطلوب الرجوع إلى الوراء.\n• (ب) تجهيز النتيجة يسبق وصول نص JSON، فعند الرجوع نلقى JSON أولًا.\n• (ج) حُفظ السعر بعد وصول POST، فعند الرجوع نلقى السجل المحفوظ قبل الطلب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        52,
+        58
+      ],
+      "primaryPage": 52,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تجهز الواجهة الخلفية النتائج لإرسالها إلى الواجهة الأمامية",
+        "page": 52
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-55",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 55,
+    "title": "زر «سجّل» من ثلاث زوايا",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-2-02",
+      "concept-3-2-04",
+      "concept-3-3-02",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "في صفحة نادٍ زر «سجّل» يرسل بيانات الطالب، والحد الأقصى 100 مسجَّل. أي العبارات صحيحة؟\n(1) لون الزر من CSS، واستجابته للضغط من JavaScript.\n(2) لأن JavaScript يستجيب للضغط، فهو الخادم في هذا الاتصال.\n(3) رفض الطالب رقم 101 قاعدة تطبقها الواجهة الخلفية.\n(4) إذا عاد الرمز 200 تغيّر العدد على الشاشة حتمًا، ولو لم يحدّثه JavaScript.\n(5) تعتمد قراءة العدد في زيارة لاحقة على ما حفظته طبقة البيانات.",
+    "options": [
+      "1 و3 و4 و5 فقط",
+      "1 و3 و5 فقط",
+      "1 و2 و3 و5 فقط",
+      "3 و5 فقط"
+    ],
+    "answer": "1 و3 و5 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "1 و3 و5 فقط",
+    "misconceptionTrap": "كلمة «يستجيب» لا تجعل الزر خادمًا، والرمز لا يحدّث الشاشة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 و5 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nJavaScript «يُفعّل الاستجابات عند الضغط على الأزرار وتحديثات جزء فقط من الشاشة» (ص 63)، والخادم «الجانب الذي يعالج الطلبات ويعيد الاستجابات» (ص 57). والحد الأقصى قاعدة تطبيق، وبقاء العدد لوقت لاحق عمل طبقة البيانات.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الرمز 200 يخبر بنتيجة المعالجة، ولا يغيّر بنفسه جزءًا من الشاشة.\n• (ج) استجابة الزر سلوك في الصفحة، أما الخادم فيستقبل الطلب ويعالجه ويعيد استجابة.\n• (د) أسقط العبارة 1، وهي توزيع صحيح للمظهر والسلوك.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        57,
+        63
+      ],
+      "primaryPage": 63,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يُفعّل الاستجابات عند الضغط على الأزرار وتحديثات جزء فقط من الشاشة",
+        "page": 63
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-56",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 56,
+    "title": "من الذي «استقبل»؟",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-3-1-01",
+      "concept-3-2-01",
+      "concept-3-2-02",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "بدأت ثلاث جمل في تقرير بالفعل «استقبل». ما الاسم الأدق لدور كل طرف؟\n(أ) «استقبل طلبًا من المتصفح وعالجه وأعاد النتيجة.»\n(ب) «استقبل ضغطة الزائر وغيّر جزءًا من الشاشة.»\n(ج) «استقبل الرد على الطلب الذي كان قد أرسله.»",
+    "options": [
+      "العميل، ثم JavaScript، ثم الخادم",
+      "الخادم، ثم CSS، ثم العميل",
+      "الخادم، ثم JavaScript، ثم العميل",
+      "طبقة البيانات، ثم JavaScript، ثم العميل"
+    ],
+    "answer": "الخادم، ثم JavaScript، ثم العميل",
+    "correctAnswer": 2,
+    "correctAnswerText": "الخادم، ثم JavaScript، ثم العميل",
+    "misconceptionTrap": "تسمية الدور من فعل «استقبل» وحده، دون النظر إلى ما استُقبل وما حدث بعده.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالخادم، ثم JavaScript، ثم العميل\n\n**توضيح المعلومة وفهمها ببساطة:**\nالخادم «الجانب الذي يستقبل الطلبات من العملاء، ويعالجها، ويعيد الاستجابات» (ص 57). وJavaScript «يُفعّل الاستجابات عند الضغط على الأزرار» (ص 63). والعميل «برنامج أو جهاز يرسل طلبًا إلى خدمة أخرى» (ص 57)، ثم تصله الاستجابة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل (أ) و(ج): من يعالج الطلب ويعيد النتيجة خادم، ومن أرسل الطلب عميل.\n• (ب) CSS يحدد المظهر، أما الاستجابة للضغط وتحديث جزء من الشاشة فمن JavaScript.\n• (د) طبقة البيانات تتلقى طلب الواجهة الخلفية في النموذج، لا طلب المتصفح مباشرة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        57,
+        63
+      ],
+      "primaryPage": 57,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الجانب الذي يستقبل الطلبات من العملاء، ويعالجها، ويعيد الاستجابات",
+        "page": 57
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-57",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 57,
+    "title": "موقع معرض على مرحلتين",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-1-03",
+      "concept-3-2-03",
+      "concept-3-3-01",
+      "concept-3-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "موقع لمعرض مدرسي: في المرحلة الأولى صفحة فيها نص المواعيد وألوان المدرسة، بلا تفاعل ولا بيانات متغيرة. وفي المرحلة الثانية نموذج تسجيل تُحفظ بياناته، ويُرفض ما زاد على 100 زائر. أي خطة تعطي كل مرحلة ما تحتاج إليه دون زيادة أو نقص؟",
+    "options": [
+      "الأولى: HTML وCSS. الثانية: POST وواجهة خلفية وطبقة بيانات",
+      "الأولى: HTML وCSS وقاعدة بيانات. الثانية: POST وواجهة خلفية",
+      "الأولى: HTML وJavaScript. الثانية: POST وواجهة خلفية وطبقة بيانات",
+      "الأولى: HTML وCSS. الثانية: GET وواجهة خلفية وطبقة بيانات"
+    ],
+    "answer": "الأولى: HTML وCSS. الثانية: POST وواجهة خلفية وطبقة بيانات",
+    "correctAnswer": 0,
+    "correctAnswerText": "الأولى: HTML وCSS. الثانية: POST وواجهة خلفية وطبقة بيانات",
+    "misconceptionTrap": "إضافة كل التقنيات من البداية على أساس أن أي موقع يحتاج إليها كلها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالأولى: HTML وCSS. الثانية: POST وواجهة خلفية وطبقة بيانات\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمرحلة الأولى بنية ومظهر، والتقنيات تُختار «بحسب الوظائف التي تحتاج إليها» (ص 64). والثانية فيها «إرسال محتويات نموذج» (ص 58) بأسلوب POST، وقاعدة رفض تطبقها الواجهة الخلفية، وبيانات تحفظها طبقة البيانات.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) وضع الحفظ في مرحلة لا بيانات متغيرة فيها، ونقصه من المرحلة التي تحتاج إليه.\n• (ج) المرحلة الأولى تحتاج إلى ألوان (CSS) لا إلى تفاعل (JavaScript).\n• (د) نموذج التسجيل يرسل بيانات ليعالجها الخادم، والأنسب له POST.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        58,
+        64
+      ],
+      "primaryPage": 64,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بحسب الوظائف التي تحتاج إليها",
+        "page": 64
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-58",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 58,
+    "title": "شاشتان وخدمة واحدة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-01",
+      "concept-3-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يمكن لمتصفح حاسوب ومتصفح هاتف أن يطلبا البيانات نفسها من واجهة خلفية واحدة.\nالعبارة الثانية: يحتاج كل حجم شاشة إلى واجهة خلفية خاصة به، لأن التخطيط يختلف من شاشة إلى أخرى.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "correctAnswer": 2,
+    "correctAnswerText": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "misconceptionTrap": "نقل مسؤولية التخطيط من الواجهة الأمامية إلى الواجهة الخلفية.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى صحيحة، والثانية خاطئة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى صحيحة: كل متصفح عميل يرسل طلبه، والخادم «يستقبل الطلبات من العملاء، ويعالجها، ويعيد الاستجابات» (ص 57). والثانية خاطئة: اختلاف الشاشات يعالجه مفهوم «يُضبط فيه التخطيط تلقائيًا وفقًا لأحجام الشاشات المختلفة» (ص 64)، لا واجهة خلفية لكل شاشة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        57,
+        64
+      ],
+      "primaryPage": 57,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يستقبل الطلبات من العملاء، ويعالجها، ويعيد الاستجابات",
+        "page": 57
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-59",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 59,
+    "title": "أخبار ظهرت دون فتح الصفحة",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "expert",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-3-1-04",
+      "concept-3-2-02",
+      "concept-3-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا ضغط زائر «تحديث» فظهر في جزء من الصفحة خبر حُفظ على الخادم بعد أن فتحها، فقد تم ذلك بـ JavaScript وحده دون طلب إلى الخادم، لأن بقية الصفحة لم تتغير.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "غيّر JavaScript جزءًا من الشاشة، لكن الخبر الجديد جاء من الخادم في استجابة لطلب أرسله العميل.",
+    "misconceptionTrap": "ظن أن ثبات بقية الصفحة يعني عدم حدوث اتصال بالخادم.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nالخبر لم يكن في الصفحة عند فتحها، فلا بد أنه وصل من الخادم الذي «يستقبل الطلبات من العملاء، ويعالجها، ويعيد الاستجابات» (ص 57). ودور JavaScript هو عرضه ضمن «تحديثات جزء فقط من الشاشة» (ص 63).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        57,
+        63
+      ],
+      "primaryPage": 57,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يستقبل الطلبات من العملاء، ويعالجها، ويعيد الاستجابات",
+        "page": 57
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-3-link-60",
+    "lessonId": "chapter-3-connections",
+    "lessonNumber": "3-connections",
+    "index": 60,
+    "title": "تصميمان لحجز المقاعد",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-3-1-02",
+      "concept-3-2-03",
+      "concept-3-2-04",
+      "concept-3-3-03",
+      "concept-3-3-04",
+      "concept-3-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "تصميمان لحجز مقاعد حفل المدرسة:\n(س) تقرر الصفحة وحدها إتاحة المقعد، ثم ترسل البيانات بـ GET عبر HTTP، وتعرض «تم الحجز» فور الضغط.\n(ص) ترسل البيانات بـ POST عبر HTTPS، وتقرر الواجهة الخلفية الإتاحة، وتظهر الرسالة بعد وصول 200، لكن الصفحة كلها صناديق عادية.\nاختر الأفضل، وبرر اختيارك بأربعة معايير، ثم اقترح تحسينًا واحدًا له.",
+    "options": [],
+    "answer": "الأفضل (ص):\n(1) الأسلوب: الحجز بيانات تُرسل ليعالجها الخادم، فالأنسب POST لا GET.\n(2) البروتوكول: HTTPS يساعد على حماية سرية البيانات وسلامتها أثناء النقل، وHTTP العادي لا يقدم هذه الحماية.\n(3) مكان القرار: إتاحة المقعد قاعدة تطبيق، والواجهة الخلفية هي التي تعالج الطلب وتطبق القواعد، أما الواجهة الأمامية فتعرض وتجمع.\n(4) توقيت الرسالة: الضغط لا يعني نجاح الحجز، أما 200 فيخبر بنجاح معالجة الطلب.\nالتحسين: استبدال الصناديق العادية بعناصر مثل <nav> و<main> لتساعد قارئ الشاشة على فهم بنية الصفحة، مع ممارسات وصول أخرى.",
+    "modelAnswer": "الأفضل (ص):\n(1) الأسلوب: الحجز بيانات تُرسل ليعالجها الخادم، فالأنسب POST لا GET.\n(2) البروتوكول: HTTPS يساعد على حماية سرية البيانات وسلامتها أثناء النقل، وHTTP العادي لا يقدم هذه الحماية.\n(3) مكان القرار: إتاحة المقعد قاعدة تطبيق، والواجهة الخلفية هي التي تعالج الطلب وتطبق القواعد، أما الواجهة الأمامية فتعرض وتجمع.\n(4) توقيت الرسالة: الضغط لا يعني نجاح الحجز، أما 200 فيخبر بنجاح معالجة الطلب.\nالتحسين: استبدال الصناديق العادية بعناصر مثل <nav> و<main> لتساعد قارئ الشاشة على فهم بنية الصفحة، مع ممارسات وصول أخرى.",
+    "keyPoints": [
+      "POST لإرسال بيانات الحجز",
+      "HTTPS لحماية البيانات أثناء النقل",
+      "قرار الإتاحة في الواجهة الخلفية",
+      "الرسالة بعد نتيجة المعالجة لا بعد الضغط",
+      "تحسين (ص) بعناصر HTML دلالية"
+    ],
+    "misconceptionTrap": "تفضيل (س) لأن رسالته أسرع، مع أن السرعة سبقت المعرفة بالنتيجة.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالمعايير من الوحدة: يُستخدم عادةً «لإرسال بيانات» (ص 58) ليعالجها الخادم، و«يساعد TLS على حماية سرية الاتصال وسلامته» (ص 58)، و«يعالج الطلبات ويطبق قواعد التطبيق» (ص 51)، و«تمت معالجة الطلب بنجاح» (ص 58). والتحسين: «يساعد HTML الدلالي قارئ الشاشة على فهم بنية الصفحة والتنقل فيها» (ص 64).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-3-connections",
+      "pages": [
+        51,
+        58,
+        64
+      ],
+      "primaryPage": 58,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لإرسال بيانات",
+        "page": 58
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  }
+]

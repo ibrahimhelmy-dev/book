@@ -5,6 +5,7 @@ import { CheckCheck, Copy, Star, Volume2, VolumeX } from "lucide-react";
 import type { GlossaryTerm } from "@/types";
 import type { ChapterMeta } from "./glossary-meta";
 import type { TermActions } from "./GlossaryTermCard";
+import { lessonNo } from "@/lib/bidi";
 
 interface GlossaryTermRowProps extends TermActions {
   term: GlossaryTerm;
@@ -36,7 +37,7 @@ const GlossaryTermRow = memo(function GlossaryTermRow({
       <td className="py-2.5 px-3 leading-relaxed text-slate-300 text-xs">{term.definitionAr}</td>
       <td className="py-2.5 px-3 text-[11px] text-slate-400">
         <div>
-          و{chapterLabel} • درس {term.lessonNumber}
+          و{chapterLabel} • درس {lessonNo(term.lessonNumber)}
         </div>
         {term.source?.primaryPage && (
           <span className="text-[10px] text-slate-500 font-mono">ص {term.source.primaryPage}</span>

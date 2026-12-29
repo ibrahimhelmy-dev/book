@@ -27,6 +27,7 @@ export function LinkQuestionsLink({
   chapterId,
   chapterNumber,
   target,
+  label,
   className,
   children,
 }: {
@@ -34,6 +35,8 @@ export function LinkQuestionsLink({
   chapterId: string;
   chapterNumber: number;
   target: UnitBankTarget;
+  /** Accessible name, for a button that shows only a number. */
+  label?: string;
   className?: string;
   children: React.ReactNode;
 }) {
@@ -43,6 +46,8 @@ export function LinkQuestionsLink({
       onClick={() => {
         pending = { chapterNumber, target };
       }}
+      aria-label={label}
+      title={label}
       className={className}
     >
       {children}

@@ -24,3 +24,12 @@ test("catalog home loads no part data", async ({ page }) => {
   await page.waitForLoadState("networkidle");
   expect(requests.filter(isBankRequest)).toEqual([]);
 });
+
+test("pages arrive with their content in place, not behind the loading skeleton", async ({ request }) => {
+  for (const url of [part(), part("chapters/chapter-1/how-ai-works/"), part("exams/")]) {
+    const html = await (await request.get(url)).text();
+    expect(html, url).toContain("<h1");
+    expect(html, url).not.toContain('<template id="B:0">');
+    expect(html, url).not.toContain('<div hidden id="S:0">');
+  }
+});

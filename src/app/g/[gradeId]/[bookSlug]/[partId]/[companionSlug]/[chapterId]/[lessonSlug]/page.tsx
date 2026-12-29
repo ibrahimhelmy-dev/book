@@ -16,6 +16,7 @@ import { breadcrumbJsonLd, pageMetadata, partTrail } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/catalog/Breadcrumbs";
 import { LessonOfficialAssessments } from "@/components/quiz/LessonOfficialAssessments";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { lessonNo } from "@/lib/bidi";
 
 interface Props {
   params: Promise<PartRouteParams & { companionSlug: string; chapterId: string; lessonSlug: string }>;
@@ -65,7 +66,7 @@ export default async function CompanionLessonPage({ params }: Props) {
         items={[
           { label: `${part.bookTitle} — ${part.partShortTitle}`, href: partHref(part.key) },
           { label: companion.title, href: companionHref(part.key, companion.slug) },
-          { label: `الدرس ${ref.lessonNumber}` },
+          { label: `الدرس ${lessonNo(ref.lessonNumber)}` },
         ]}
       />
 
@@ -75,7 +76,7 @@ export default async function CompanionLessonPage({ params }: Props) {
             <ClipboardCheck className="w-3.5 h-3.5" /> {companion.title}
           </span>
           <span className="text-slate-500">•</span>
-          <span className="text-slate-400">الدرس {ref.lessonNumber}</span>
+          <span className="text-slate-400">الدرس {lessonNo(ref.lessonNumber)}</span>
           <span className="text-slate-500">•</span>
           <span className="text-slate-400 font-mono text-[11px]">ص الكتيب {ref.bookletPages}</span>
           <span className="text-slate-500">•</span>
@@ -106,7 +107,7 @@ export default async function CompanionLessonPage({ params }: Props) {
           >
             <ArrowRight className="w-4 h-4 text-amber-400 shrink-0" />
             <span className="min-w-0">
-              <span className="text-[11px] text-slate-500 block">الدرس السابق ({prev.lessonNumber})</span>
+              <span className="text-[11px] text-slate-500 block">الدرس السابق ({lessonNo(prev.lessonNumber)})</span>
               <span className="text-xs sm:text-sm font-bold text-white truncate block">{prev.title}</span>
             </span>
           </Link>
@@ -119,7 +120,7 @@ export default async function CompanionLessonPage({ params }: Props) {
             className="p-4 bg-slate-900 hover:bg-slate-800 border border-slate-800 rounded-2xl flex items-center justify-end gap-3 text-left sm:max-w-[48%]"
           >
             <span className="min-w-0 text-right">
-              <span className="text-[11px] text-slate-500 block">الدرس التالي ({next.lessonNumber})</span>
+              <span className="text-[11px] text-slate-500 block">الدرس التالي ({lessonNo(next.lessonNumber)})</span>
               <span className="text-xs sm:text-sm font-bold text-white truncate block">{next.title}</span>
             </span>
             <ArrowLeft className="w-4 h-4 text-amber-400 shrink-0" />

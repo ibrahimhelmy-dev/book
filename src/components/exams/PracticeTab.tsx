@@ -9,6 +9,7 @@ import { PAGE_SIZE, paginate } from "./exams-logic";
 import { BankLoadState, EmptyResults, Pagination, ScoreStrip } from "./ExamsCommon";
 import type { BankState } from "./use-question-banks";
 import type { PracticeDisplayMode, PracticeSession } from "./use-exam-session";
+import { lessonNo } from "@/lib/bidi";
 
 /** Banner shown while "unit review only" is active. */
 export interface ReviewBanner {
@@ -158,7 +159,7 @@ export function PracticeTab({
               key={`${paged.page}-${q.id}-${idx}`}
               question={q}
               questionNumber={(paged.page - 1) * PAGE_SIZE + idx + 1}
-              lessonBadge={q.isUnitReview ? "مراجعة شاملة" : `درس ${q.lessonKey}: ${q.lessonTitle}`}
+              lessonBadge={q.isUnitReview ? "مراجعة شاملة" : `درس ${lessonNo(q.lessonKey)}: ${q.lessonTitle}`}
               chapterBadge={`الوحدة ${q.chapterNumber}`}
               isUnitReview={q.isUnitReview}
               onAnswerSelected={session.recordListAnswer}

@@ -14,6 +14,7 @@ import {
   FileText,
   Sparkles,
 } from "lucide-react";
+import { lessonNo } from "@/lib/bidi";
 
 interface Props {
   question: OfficialAssessmentQuestion;
@@ -245,7 +246,7 @@ export function OfficialAssessmentCard({
       {/* 2. Question Text */}
       <div className="space-y-1">
         <div className="text-xs text-indigo-400 font-medium">
-          الدرس {question.lessonNumber}: {question.lessonTitle}
+          الدرس {lessonNo(question.lessonNumber)}: {question.lessonTitle}
         </div>
         <h3 className="q-text text-base sm:text-lg md:text-xl font-bold text-slate-100 leading-relaxed sm:leading-8">
           {question.question}

@@ -30,7 +30,8 @@ import crypto from "crypto";
 import { listParts, getSources, readCatalog } from "../sources-config.mjs";
 import { enrichDeepQuestions } from "../../src/lib/practice";
 import { convertTrapQuestions, type RawTrapQuestion, type TrapQuestion } from "../../src/lib/traps";
-import { auditUnitReview, isolateLessonNumbers } from "../../src/lib/unit-review";
+import { auditUnitReview } from "../../src/lib/unit-review";
+import { isolateLessonNumbers } from "../../src/lib/bidi";
 import type { Chapter, Lesson, GlossaryTerm, AcronymTerm, SimulatorMeta, BookStats, QuestionItem } from "../../src/types";
 import type {
   Catalog,
@@ -51,7 +52,7 @@ import { auditPresentationPlan, buildPresentationDeck, draftPresentationPlan } f
 import { buildBookHint, type HintConcept } from "../../src/lib/hints";
 
 /** Bump when the output format changes so content hashes (and offline packs) invalidate. */
-const DATA_FORMAT_VERSION = 2;
+const DATA_FORMAT_VERSION = 3;
 const OUT_ROOT = path.resolve("public", "data");
 
 const written = new Set<string>();
@@ -66,7 +67,7 @@ function sleep(ms: number) {
 
 function writeJson(rel: string, data: unknown) {
   const file = path.join(OUT_ROOT, ...rel.split("/"));
-  const content = JSON.stringify(data);
+  const content = JSON.stringify(isolateLessonNumbers(data));
   written.add(path.normalize(file));
   if (fs.existsSync(file) && fs.readFileSync(file, "utf8") === content) return;
   fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -394,8 +395,8 @@ function buildPart(entry: { key: string; grade: any; book: any; part: any }): Pa
   const unitReviewCounts: Record<string, number> = {};
   for (const { review, questions } of unitReviews) {
     unitReviewCounts[review.chapterId] = questions.length;
-    writeJson(`${key}/unit-reviews/${review.chapterId}.json`, isolateLessonNumbers(review));
-    writeJson(`${key}/unit-reviews/${review.chapterId}-questions.json`, isolateLessonNumbers(withBookHints(questions, conceptsById)));
+    writeJson(`${key}/unit-reviews/${review.chapterId}.json`, review);
+    writeJson(`${key}/unit-reviews/${review.chapterId}-questions.json`, withBookHints(questions, conceptsById));
   }
 
   // Companions (official assessments booklet)

@@ -19,6 +19,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ChapterQuestionBank } from "@/components/quiz/ChapterQuestionBank";
 import { unitBankCount } from "@/lib/unit-bank";
 import { breadcrumbJsonLd, pageMetadata, partTrail } from "@/lib/seo";
+import { lessonNo } from "@/lib/bidi";
 
 interface Props {
   params: Promise<PartRouteParams & { chapterId: string }>;
@@ -92,7 +93,7 @@ export default async function ChapterOverviewPage({ params }: Props) {
             <div>
               <div className="flex justify-between items-start mb-3">
                 <span className="px-2.5 py-1 bg-indigo-500/20 text-indigo-300 text-xs font-mono font-bold rounded-lg border border-indigo-500/30">
-                  الدرس {lesson.number}
+                  الدرس {lessonNo(lesson.number)}
                 </span>
                 <span className="text-[11px] font-mono text-slate-400">ص {lesson.pageRange}</span>
               </div>
@@ -118,7 +119,7 @@ export default async function ChapterOverviewPage({ params }: Props) {
           <span className="flex-1 min-w-0">
             <span className="block text-lg font-black">مراجعة الوحدة وربط الدروس</span>
             <span className="block text-sm text-indigo-100 mt-1 leading-relaxed">
-              الوحدة كلها في صفحة واحدة: شرح متسلسل يصل كل درس بالذي بعده.
+              الخلاصة في صفحة قصيرة: ترتيب الأفكار، والمتشابهات، والتركات.
             </span>
           </span>
           <ArrowLeft className="w-5 h-5 shrink-0 group-hover:-translate-x-1 transition-transform" />
@@ -133,6 +134,7 @@ export default async function ChapterOverviewPage({ params }: Props) {
             chapterId={chapter.id}
             links={(review?.links ?? []).map(({ id, title }) => ({ id, title }))}
             lessons={lessons.map((l) => ({ id: l.id, number: l.number, title: l.title }))}
+            hasReviewBank={(part.deepQuestionCounts[`${chapter.number}-review`] ?? 0) > 0}
             count={bankCount}
           />
         </div>

@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import process from 'process';
 import { pathToFileURL } from 'url';
+import { revealAll } from './reveal-streamed-content.mjs';
 
 const IMAGE_RE = /\.(png|jpe?g|gif|webp|svg|avif)$/i;
 /** Shell files that every part needs offline (also precached by sw.js, listed here as a safety net). */
@@ -191,6 +192,11 @@ function runBuild() {
   }
 
   console.log('\n✓ Next.js build finished successfully.');
+  const { changed, skipped } = revealAll(path.resolve('out')); // before the offline lists: they hash the pages
+  console.log(`✓ Put the content in place in ${changed} pages`);
+  if (skipped.length > 0) {
+    console.warn(`⚠️  ${skipped.length} pages still show the skeleton first (React's streaming markup changed? see scripts/reveal-streamed-content.mjs)`);
+  }
   writeOfflineArtifacts(path.resolve('out'));
 }
 

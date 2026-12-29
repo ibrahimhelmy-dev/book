@@ -43,6 +43,12 @@ export interface CurriculumEvidenceItem {
   conceptId?: string;
 }
 
+/**
+ * Exam question forms: numbered statements, two statements (assertion/reason), data to read or compute,
+ * ordering steps, telling look-alikes apart, «ما عدا», deciding in a situation, true/false, essay.
+ */
+export type ExamForm = "statements" | "assertion" | "data" | "sequence" | "lookalike" | "except" | "decision" | "true_false" | "essay";
+
 /** One gap of a fill_blank question (marked `____` in the question text, in order). */
 export interface FillBlank {
   answer: string;
@@ -95,6 +101,8 @@ export interface DeepChallengingQuestion {
   };
   validation?: DeepQuestionValidation;
   sourceBlockIds?: string[];
+  /** How a unit review's question is asked (src/lib/unit-review.ts requires a mix of forms). */
+  examForm?: ExamForm;
   /** Set at runtime on a unit review's questions: the link between lessons they practise. */
   linkId?: string;
 }

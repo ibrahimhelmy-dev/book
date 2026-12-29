@@ -1,0 +1,3190 @@
+[
+  {
+    "id": "unit-2-link-01",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 1,
+    "title": "ثلاثة أسئلة عن الهوية",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-2-1-08",
+      "concept-2-1-05",
+      "concept-2-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "في بوابة شركة: (أ) يتأكد متصفح الموظف أن الخادم يخص الشركة، (ب) يُدخل الموظف كلمة مرور ثم رمزًا من جهازه، (ج) تُراجَع صلاحيته عند فتح كل ملف مع أنه أثبت هويته من داخل المبنى. ما المقابل لكل منها بالترتيب؟",
+    "options": [
+      "الشهادة الرقمية، ثم المصادقة الثنائية، ثم نهج انعدام الثقة",
+      "المصادقة الثنائية، ثم الشهادة الرقمية، ثم نهج انعدام الثقة",
+      "الشهادة الرقمية، ثم نهج انعدام الثقة، ثم المصادقة الثنائية",
+      "التوقيع الرقمي، ثم المصادقة الثنائية، ثم نهج انعدام الثقة"
+    ],
+    "answer": "الشهادة الرقمية، ثم المصادقة الثنائية، ثم نهج انعدام الثقة",
+    "correctAnswer": 0,
+    "correctAnswerText": "الشهادة الرقمية، ثم المصادقة الثنائية، ثم نهج انعدام الثقة",
+    "misconceptionTrap": "جمع كل ما فيه كلمة «هوية» في تقنية واحدة دون سؤال: هوية مَن، وأمام مَن؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالشهادة الرقمية، ثم المصادقة الثنائية، ثم نهج انعدام الثقة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالشهادة «تساعد المتصفح على التحقق من هوية الخادم واسم النطاق الذي يتصل به» (ص 34)، والمصادقة الثنائية تثبت هوية المستخدم بعاملين، وفي انعدام الثقة «تُفحص الهوية والصلاحيات والسياق عند طلب الوصول إلى الموارد وفق سياسة المؤسسة» (ص 40).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) عكس الطرفين: الشهادة تخص هوية الخادم أمام المتصفح، والمصادقة الثنائية تخص هوية المستخدم أمام الخدمة.\n• (ج) كلمة المرور مع الرمز عاملان لإثبات الهوية، أما مراجعة الصلاحية بعد ثبوت الهوية فليست عاملًا من عوامل المصادقة.\n• (د) التوقيع يخص رسالة أو بيانات موقّعة، ولا يتأكد به المتصفح من الخادم واسم نطاقه.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        34,
+        40
+      ],
+      "primaryPage": 34,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تساعد المتصفح على التحقق من هوية الخادم واسم النطاق الذي يتصل به",
+        "page": 34
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-02",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 2,
+    "title": "تعدد في الدخول وتعدد في الشبكة",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-2-1-06",
+      "concept-2-1-05",
+      "concept-2-2-04",
+      "concept-2-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب مسؤول أمن: (أ) «نطلب ما يعرفه الموظف وما يملكه وبصمته»، (ب) «من يتجاوز مدخل الشبكة يجد الخوادم العامة مفصولة والحواسيب محمية»، (ج) «حاسوب الشركة داخل المكتب لا يُستثنى من الفحص». ما المفاهيم المقابلة بالترتيب؟",
+    "options": [
+      "المصادقة الثنائية، ثم الدفاع في العمق، ثم نهج انعدام الثقة",
+      "المصادقة متعددة العوامل، ثم الدفاع في العمق، ثم نهج انعدام الثقة",
+      "المصادقة متعددة العوامل، ثم نهج انعدام الثقة، ثم الدفاع في العمق",
+      "الدفاع في العمق، ثم المصادقة متعددة العوامل، ثم نهج انعدام الثقة"
+    ],
+    "answer": "المصادقة متعددة العوامل، ثم الدفاع في العمق، ثم نهج انعدام الثقة",
+    "correctAnswer": 1,
+    "correctAnswerText": "المصادقة متعددة العوامل، ثم الدفاع في العمق، ثم نهج انعدام الثقة",
+    "misconceptionTrap": "اعتبار كل «أكثر من حاجز» دفاعًا في العمق، ونسيان عدّ العوامل.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالمصادقة متعددة العوامل، ثم الدفاع في العمق، ثم نهج انعدام الثقة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمصادقة متعددة العوامل «استخدام عاملين أو أكثر من فئات مختلفة، مثل المعرفة والحيازة والسمات الحيوية» (ص 33). والدفاع في العمق طبقات تساعد إذا فشلت إحداها، وانعدام الثقة لا يمنح الجهاز ثقة لمجرد «وجوده داخل الشبكة أو ملكيته للمؤسسة» (ص 40).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) المصادقة الثنائية عاملان فقط، والعبارة تذكر ثلاثة عوامل: معرفة وحيازة وسمات حيوية.\n• (ج) تعاقب الحواجز بعد فشل أحدها هو الدفاع في العمق، وعدم استثناء جهاز المؤسسة هو انعدام الثقة، لا العكس.\n• (د) العوامل الثلاثة تُطلب لإثبات هوية واحدة، فهي ليست طبقات شبكة؛ والخوادم المفصولة ليست عامل مصادقة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33,
+        40
+      ],
+      "primaryPage": 33,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "استخدام عاملين أو أكثر من فئات مختلفة، مثل المعرفة والحيازة والسمات الحيوية",
+        "page": 33
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-03",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 3,
+    "title": "ملف الرواتب بعد دخول ناجح",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-1-06",
+      "concept-2-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "موظف داخل مبنى شركة تطبق انعدام الثقة، أدخل كلمة مرور ورمزًا من جهازه، ثم طلب فتح ملف الرواتب. أي العبارات صحيحة؟\n(1) دخوله مصادقة ثنائية، ويصح وصفه أيضًا بأنه متعدد العوامل.\n(2) وجوده داخل المبنى يعفيه من فحص السياق.\n(3) نجاح الدخول لا يكفي وحده لفتح الملف.\n(4) فحص صلاحيته على الملف عامل مصادقة ثالث.",
+    "options": [
+      "3 فقط",
+      "1 و3 فقط",
+      "1 و3 و4 فقط",
+      "1 و2 و3 فقط"
+    ],
+    "answer": "1 و3 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "1 و3 فقط",
+    "misconceptionTrap": "الظن أن المصادقة الثنائية والمتعددة ضدان، وأن الصلاحية نوع من عوامل الهوية.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمصادقة متعددة العوامل تقبل «عاملين أو أكثر من فئات مثل المعرفة والحيازة والسمات الحيوية» (ص 33)، فالعبارة 1 صحيحة. وبعد ثبوت الهوية تبقى الصلاحيات والسياق: «تُفحص الهوية والصلاحيات والسياق عند طلب الوصول إلى الموارد» (ص 40).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 1 صحيحة أيضًا: المصادقة متعددة العوامل تقبل عاملين أو أكثر، فالعاملان يحققان الحد الأدنى منها.\n• (ج) العبارة 4 تخلط بين إثبات الهوية والصلاحية؛ فعوامل المصادقة من فئات مثل المعرفة والحيازة والسمات الحيوية.\n• (د) العبارة 2 تمنح ثقة تلقائية بسبب المكان، وهذا ما يرفضه نهج انعدام الثقة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33,
+        40
+      ],
+      "primaryPage": 33,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عاملين أو أكثر من فئات مثل المعرفة والحيازة والسمات الحيوية",
+        "page": 33
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-04",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 4,
+    "title": "أربعة طلبات وسياسة واحدة",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-2-05",
+      "concept-2-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "تشترط سياسة شركة لكل طلب: مصادقة ثنائية وصلاحية على الملف، من أي مكان. وصلت الطلبات التالية:\nسلمى (المكتب): كلمة مرور + رمز من جهازها، لها صلاحية.\nكريم (المكتب): كلمة مرور + كلمة مرور ثانية، له صلاحية.\nهدى (المكتب): بطاقة دخول + بصمة إصبع، بلا صلاحية.\nعمر (المنزل): كلمة مرور + رمز من جهازه، له صلاحية.\nأي الطلبات تُقبل؟",
+    "options": [
+      "سلمى وعمر فقط",
+      "سلمى وكريم فقط",
+      "سلمى وكريم وعمر",
+      "سلمى وهدى وعمر"
+    ],
+    "answer": "سلمى وعمر فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "سلمى وعمر فقط",
+    "misconceptionTrap": "التحقق من شرط واحد فقط، أو تفضيل من هم داخل المكتب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nسلمى وعمر فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nكلمتا المرور «كلتيهما من عامل المعرفة، وبالتالي لا يشكل ذلك مصادقة ثنائية» (ص 35)، والهوية الثابتة لا تغني عن الصلاحية، والمكان لا يمنح ثقة ولا يسحبها.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) اعتمد على وجودهما في المكتب؛ وكريم قدّم عاملين من فئة المعرفة نفسها، وعمر استوفى الشرطين من منزله.\n• (ج) كلمتا مرور ليستا مصادقة ثنائية، فطلب كريم يخالف الشرط الأول.\n• (د) مصادقة هدى صحيحة (حيازة وسمات حيوية)، لكنها بلا صلاحية على الملف.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        35
+      ],
+      "primaryPage": 35,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "كلتيهما من عامل المعرفة، وبالتالي لا يشكل ذلك مصادقة ثنائية",
+        "page": 35
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-05",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 5,
+    "title": "لماذا يُفحص كل طلب؟",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-2-05",
+      "concept-2-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: زاد العمل عن بُعد والخدمات السحابية الحاجة إلى التحقق من الهوية والصلاحيات عند طلب الوصول.\nالعبارة الثانية: تقلل المصادقة الثنائية احتمال الدخول غير المصرح به إذا كُشفت كلمة المرور.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "اعتبار الثانية سببًا لأن العبارتين عن التحقق من الهوية.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن أثر العامل الثاني لا يفسر زيادة الحاجة إلى الفحص. السبب أن الحدود بين الداخل والخارج لم تعد واضحة، فأصبح «الاعتماد على موقع المستخدم داخل الشبكة أقل فاعلية دليلًا على الثقة» (ص 43).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        43
+      ],
+      "primaryPage": 43,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الاعتماد على موقع المستخدم داخل الشبكة أقل فاعلية دليلًا على الثقة",
+        "page": 43
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-06",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 6,
+    "title": "عامل ثانٍ لا يستبعد أحدًا",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-1-06",
+      "concept-2-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "تريد مدرسة مصادقة ثنائية لبوابة الدرجات، بشرطين: ألا يُستبعد طالب لا يملك هاتفًا ذكيًا، وألا يُمنح أحد ثقة بسبب مكان اتصاله. أي قرار يحقق المطلوب كله؟",
+    "options": [
+      "كلمة مرور مع مفتاح أمان يُسلَّم للطالب، في المدرسة وخارجها",
+      "كلمة مرور مع رمز من تطبيق على هاتف ذكي، في المدرسة وخارجها",
+      "كلمة مرور مع إجابة سؤال يحفظها الطالب، في المدرسة وخارجها",
+      "كلمة مرور مع مفتاح أمان، ويُعفى منه من يتصل من شبكة المدرسة"
+    ],
+    "answer": "كلمة مرور مع مفتاح أمان يُسلَّم للطالب، في المدرسة وخارجها",
+    "correctAnswer": 0,
+    "correctAnswerText": "كلمة مرور مع مفتاح أمان يُسلَّم للطالب، في المدرسة وخارجها",
+    "misconceptionTrap": "التوقف عند أول شرط يتحقق وإهمال الشرطين الآخرين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nكلمة مرور مع مفتاح أمان يُسلَّم للطالب، في المدرسة وخارجها\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعامل المستقل قد يكون «مثل تطبيق مصادقة أو مفتاح أمان» (ص 36)، والمفتاح شيء يملكه الطالب (حيازة) ولا يحتاج إلى هاتف ذكي. وتطبيقه في كل مكان يوافق انعدام الثقة الذي لا يثق بأحد لمجرد «وجوده داخل الشبكة» (ص 40).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) عاملان من فئتين، لكنه يستبعد من لا يملك هاتفًا ذكيًا.\n• (ج) لا يستبعد أحدًا، لكن العاملين كليهما من فئة المعرفة.\n• (د) العاملان مناسبان، لكن الإعفاء ثقة تلقائية بسبب المكان.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        36,
+        40
+      ],
+      "primaryPage": 36,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "مثل تطبيق مصادقة أو مفتاح أمان",
+        "page": 36
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-07",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 7,
+    "title": "كلمات مرور مكشوفة وخدمة لا تتوقف",
+    "cognitiveLevel": "تطبيق على موقف",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-1-08",
+      "concept-2-2-01",
+      "concept-2-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كُشفت كلمات مرور بعض عملاء متجر إلكتروني. يريد المتجر أن تصبح كلمة المرور المكشوفة وحدها غير كافية للدخول، مع استمرار الخدمة لكل العملاء من الإنترنت. ماذا يفعل؟",
+    "options": [
+      "يمنع الوصول الخارجي إلى خادم الويب في جدار الحماية",
+      "ينقل خادم الويب إلى المنطقة المعزولة بعيدًا عن الداخل",
+      "يطلب رمزًا من جهاز العميل بعد كلمة المرور",
+      "يجدد الشهادة الرقمية حتى يتأكد المتصفح من هوية الخادم"
+    ],
+    "answer": "يطلب رمزًا من جهاز العميل بعد كلمة المرور",
+    "correctAnswer": 2,
+    "correctAnswerText": "يطلب رمزًا من جهاز العميل بعد كلمة المرور",
+    "misconceptionTrap": "اختيار ضابط صحيح في الوحدة لكنه يحمي شيئًا آخر غير الحساب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nيطلب رمزًا من جهاز العميل بعد كلمة المرور\n\n**توضيح المعلومة وفهمها ببساطة:**\n«يقلل استخدام عامل مستقل ثانٍ احتمال الدخول غير المصرح به إذا كُشفت كلمة المرور» (ص 33)، وهو لا يقطع الخدمة عن أحد. أما الضوابط الأخرى فتخص المدخل أو وضع الخوادم أو هوية الخادم.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يوقف الدخول غير المصرح به، لكنه يوقف الخدمة عن العملاء أيضًا.\n• (ب) يقلل احتمال وصول الهجوم إلى الشبكة الداخلية، ولا يغيّر أن كلمة المرور وحدها تفتح الحساب.\n• (د) الشهادة تثبت هوية الخادم للعميل، ولا تكشف أن من كتب كلمة المرور ليس صاحبها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33
+      ],
+      "primaryPage": 33,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يقلل استخدام عامل مستقل ثانٍ احتمال الدخول غير المصرح به إذا كُشفت كلمة المرور",
+        "page": 33
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-08",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 8,
+    "title": "فئة العامل أم اسمه؟",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-1-06",
+      "concept-2-1-08",
+      "concept-2-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "جميع ما يلي يتفق مع ما ورد في الوحدة عن إثبات الهوية ومنح الوصول، ما عدا:",
+    "options": [
+      "قد يثبت الموظف هويته بعاملين ثم يُرفض طلبه بسبب صلاحياته",
+      "بطاقة الدخول مع بصمة الإصبع مصادقة ثنائية لدخول مبنى مؤمَّن",
+      "يتحقق المتصفح من هوية الخادم، وتتحقق الخدمة من هوية المستخدم",
+      "بطاقة الدخول مع رمز SMS على الهاتف عاملان من فئتين مختلفتين"
+    ],
+    "answer": "بطاقة الدخول مع رمز SMS على الهاتف عاملان من فئتين مختلفتين",
+    "correctAnswer": 3,
+    "correctAnswerText": "بطاقة الدخول مع رمز SMS على الهاتف عاملان من فئتين مختلفتين",
+    "misconceptionTrap": "الحكم على اختلاف العاملين من شكلهما لا من فئتهما.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nبطاقة الدخول مع رمز SMS على الهاتف عاملان من فئتين مختلفتين\n\n**توضيح المعلومة وفهمها ببساطة:**\nفي جدول الكتاب «بطاقة دخول (الحيازة) + بصمة إصبع (السمات الحيوية)» (ص 33)، ورسائل SMS مصنفة حيازة أيضًا. فالبطاقة والرمز كلاهما حيازة، ولا بد من «عاملين مستقلين من فئتين مختلفتين» (ص 33).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يتفق مع الكتاب: الهوية والصلاحيات والسياق تُفحص كلها عند طلب الوصول، فالهوية ليست الشرط الوحيد.\n• (ب) يتفق مع جدول الكتاب: البطاقة حيازة والبصمة سمات حيوية.\n• (ج) يتفق مع مقدمة الدرس 2-1: لكل طرف جهة تتحقق منه.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33
+      ],
+      "primaryPage": 33,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بطاقة دخول (الحيازة) + بصمة إصبع (السمات الحيوية)",
+        "page": 33
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-09",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 9,
+    "title": "هل توقف VPN كلمة المرور المسروقة؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا كُشفت كلمة مرور موظف، فإن اتصاله بالشركة عبر VPN مشفّرة هو ما يجعل كلمة المرور وحدها غير كافية لدخول حسابه.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "ما يجعل كلمة المرور وحدها غير كافية هو العامل المستقل الثاني، مثل رمز من جهاز يملكه المستخدم؛ أما VPN فتحمي البيانات بين الطرفين.",
+    "misconceptionTrap": "نقل أثر العامل الثاني إلى VPN لأن كلتيهما من وسائل حماية العمل عن بُعد.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nالكتاب يربط هذا الأثر برمز أو جهاز يملكه المستخدم: «وعندئذٍ لا تكفي معرفة كلمة المرور وحدها للدخول» (ص 33). أما VPN فتستخدم «التشفير وتقنيات النفق لحماية البيانات بين الطرفين» (ص 39).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33,
+        39
+      ],
+      "primaryPage": 33,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وعندئذٍ لا تكفي معرفة كلمة المرور وحدها للدخول",
+        "page": 33
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-10",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 10,
+    "title": "ثلاث جمل خاطئة في تقرير الدخول",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-05",
+      "concept-2-1-08",
+      "concept-2-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب متدرب: «(1) موقعنا يعمل بـHTTPS، فشهادته تثبت هوية كل موظف يدخله. (2) نطلب كلمة مرور ثم إجابة سؤال يحفظها الموظف، فهذه مصادقة ثنائية. (3) بعد الدخول من شبكة الشركة نفتح له كل الموارد». صحّح الجمل الثلاث، وعلّل كل تصحيح.",
+    "options": [],
+    "answer": "(1) الشهادة الرقمية تساعد المتصفح على التحقق من هوية الخادم واسم النطاق، لا من هوية الموظف؛ والذي يثبت هوية الموظف هو المصادقة. (2) كلمة المرور والإجابة المحفوظة كلتاهما من فئة المعرفة، فلا تتحقق المصادقة الثنائية؛ والصواب إضافة عامل من فئة أخرى، مثل رمز من جهاز يملكه أو بصمة إصبع. (3) وجود الموظف داخل الشبكة لا يمنحه ثقة تلقائية في نهج انعدام الثقة؛ والصواب فحص الهوية والصلاحيات والسياق عند طلب الوصول إلى الموارد.",
+    "modelAnswer": "(1) الشهادة الرقمية تساعد المتصفح على التحقق من هوية الخادم واسم النطاق، لا من هوية الموظف؛ والذي يثبت هوية الموظف هو المصادقة. (2) كلمة المرور والإجابة المحفوظة كلتاهما من فئة المعرفة، فلا تتحقق المصادقة الثنائية؛ والصواب إضافة عامل من فئة أخرى، مثل رمز من جهاز يملكه أو بصمة إصبع. (3) وجود الموظف داخل الشبكة لا يمنحه ثقة تلقائية في نهج انعدام الثقة؛ والصواب فحص الهوية والصلاحيات والسياق عند طلب الوصول إلى الموارد.",
+    "keyPoints": [
+      "الشهادة لهوية الخادم واسم النطاق، والمصادقة لهوية المستخدم.",
+      "العاملان المذكوران من فئة واحدة هي المعرفة.",
+      "بديل صحيح من فئة أخرى: الحيازة أو السمات الحيوية.",
+      "المكان داخل الشبكة لا يمنح ثقة؛ تُفحص الصلاحيات والسياق."
+    ],
+    "misconceptionTrap": "تصحيح الجملة الثالثة بإضافة عامل مصادقة جديد، مع أن النقص في الصلاحيات والسياق.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\n«حتى لو تم تعيين كلمتي مرور، فإن كلتيهما من عامل المعرفة» (ص 35)، والمبدأ نفسه ينطبق على إجابة محفوظة. وانعدام الثقة «نهج أمني لا يمنح الثقة تلقائيًا لمستخدم أو جهاز لمجرد وجوده داخل الشبكة أو ملكيته للمؤسسة» (ص 40).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        35,
+        40
+      ],
+      "primaryPage": 35,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "حتى لو تم تعيين كلمتي مرور، فإن كلتيهما من عامل المعرفة",
+        "page": 35
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-11",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 11,
+    "title": "موقع البنك من شبكة المقهى",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-02",
+      "concept-2-1-08",
+      "concept-2-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "فتحت عميلة موقع بنكها عبر HTTPS من شبكة Wi-Fi عامة، ولم تستخدم VPN. أي العبارات صحيحة؟\n(1) يتحقق الخادم من شهادة متصفحها أثناء المصافحة.\n(2) بيانات اتصالها بالموقع مشفّرة أثناء النقل رغم غياب VPN.\n(3) تُحمى بيانات الجلسة بالتشفير المتماثل.\n(4) ظهور HTTPS دليل على أن محتوى الموقع موثوق.",
+    "options": [
+      "1 و2 و3 فقط",
+      "2 و3 و4 فقط",
+      "2 و3 فقط",
+      "3 فقط"
+    ],
+    "answer": "2 و3 فقط",
+    "correctAnswer": 2,
+    "correctAnswerText": "2 و3 فقط",
+    "misconceptionTrap": "الظن أن الشبكة العامة تلغي حماية HTTPS ما لم تُستخدم VPN.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمقدمة تقول «يشفّر TLS البيانات أثناء انتقالها، ويتحقق المتصفح من شهادة الموقع واسم النطاق الذي يتصل به» (ص 32)، ثم تنبه إلى أن هذه الوسائل «لا تعني أن محتوى الموقع موثوق أو أن الحماية مطلقة» (ص 32).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 1 عكست الطرفين: الخادم يرسل شهادته والمتصفح يتحقق منها.\n• (ب) العبارة 4 تجاوزت معنى الحماية: تأمين الاتصال لا يعني الثقة بالمحتوى.\n• (د) العبارة 2 صحيحة أيضًا: TLS يشفّر البيانات أثناء انتقالها، ولا يشترط الكتاب لذلك وجود VPN.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        32
+      ],
+      "primaryPage": 32,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يشفّر TLS البيانات أثناء انتقالها، ويتحقق المتصفح من شهادة الموقع واسم النطاق الذي يتصل به",
+        "page": 32
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-12",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 12,
+    "title": "فرعان فوق شبكة عامة",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-1-08",
+      "concept-2-1-10",
+      "concept-2-2-02",
+      "concept-2-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "ربطت شركة فرعين عبر الإنترنت بـVPN. أي العبارات صحيحة؟\n(1) تعبر البيانات شبكة عامة، ومع ذلك فالشبكة بين الفرعين خاصة منطقيًا.\n(2) تشفير المسار لا يغني عن مكافحة الفيروسات على حواسيب الفرعين.\n(3) تزول مخاطر التنصت لأن محتوى الاتصال مشفّر.\n(4) إذا فتح موظف موقعًا خارجيًا، بقي التحقق من شهادة الموقع مفيدًا.",
+    "options": [
+      "1 و3 و4 فقط",
+      "1 و2 و3 فقط",
+      "2 و4 فقط",
+      "1 و2 و4 فقط"
+    ],
+    "answer": "1 و2 و4 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "1 و2 و4 فقط",
+    "misconceptionTrap": "قراءة «تقل مخاطر التنصت» على أنها «تنتهي».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nمع تشفير VPN «تقل مخاطر التنصت حتى عند استخدام شبكة Wi-Fi عامة» (ص 39)، ولم يقل الكتاب إنها تزول. وVPN طبقة «مسار الاتصال» فقط، ومكافحة الفيروسات من طبقة الأجهزة الطرفية، والشهادة تخص هوية الخادم.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 3 حوّلت «تقل» إلى «تزول»، والعبارة 2 صحيحة لأن الأجهزة الطرفية طبقة أخرى غير المسار.\n• (ب) العبارة 3 مبالغة، والعبارة 4 صحيحة لأن الشهادة تتحقق من هوية الخادم.\n• (ج) العبارة 1 صحيحة: VPN شبكة منطقية خاصة عبر شبكة عامة مثل الإنترنت.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        39
+      ],
+      "primaryPage": 39,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقل مخاطر التنصت حتى عند استخدام شبكة Wi-Fi عامة",
+        "page": 39
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-13",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 13,
+    "title": "في الطريق أم على الخادم؟",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-10",
+      "concept-2-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يبقى طلب الشراء المرسل عبر HTTPS محميًا أثناء النقل حتى إن لم يستخدم العميل VPN.\nالعبارة الثانية: يوفر TLS سرية بيانات الطلب وسلامتها بعد تخزينها على خادم المتجر.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "correctAnswer": 2,
+    "correctAnswerText": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "misconceptionTrap": "تمديد حماية TLS من الطريق إلى مكان التخزين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى صحيحة، والثانية خاطئة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى صحيحة لأن TLS يعمل في اتصال HTTPS نفسه. والثانية خاطئة؛ فالكتاب يقيّد حمايته: «يوفر TLS سرية البيانات وسلامتها أثناء النقل» (ص 32)، لا بعد التخزين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        32
+      ],
+      "primaryPage": 32,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يوفر TLS سرية البيانات وسلامتها أثناء النقل",
+        "page": 32
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-14",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 14,
+    "title": "زمن إرسال ملف من المنزل",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-1-02",
+      "concept-2-1-03",
+      "concept-2-1-04",
+      "concept-2-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "قاس فريق ما يلي: مصافحة TLS كلها 0.3 ثانية؛ حماية كل 1 ميجابايت بالتشفير المتماثل 0.01 ثانية، وبالمفتاح العام 2 ثانية؛ وتضيف VPN إلى إرسال الملف كله 0.4 ثانية. يرسل موظف متصل بـVPN ملفًا حجمه 50 ميجابايت عبر اتصال HTTPS جديد. ما مجموع هذه الأزمنة؟",
+    "options": [
+      "0.9 ثانية",
+      "0.8 ثانية",
+      "1.2 ثانية",
+      "100.7 ثانية"
+    ],
+    "answer": "1.2 ثانية",
+    "correctAnswer": 2,
+    "correctAnswerText": "1.2 ثانية",
+    "misconceptionTrap": "استخدام المفتاح العام لبيانات الجلسة، أو إسقاط المصافحة من الحساب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1.2 ثانية\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمصافحة 0.3 + حماية الملف بالمتماثل 50 × 0.01 = 0.5 + زمن VPN وهو 0.4 = 1.2 ثانية. فبعد المصافحة «تُحمى بيانات الجلسة بالتشفير المتماثل وآليات سلامة البيانات» (ص 33).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) جمع 0.5 و0.4 ونسي المصافحة، مع أن الاتصال جديد ومفاتيح الجلسة تُشتق فيها.\n• (ب) جمع 0.3 و0.5 وترك زمن VPN، مع أن تشفير HTTPS وVPN يعملان معًا في هذا الموقف.\n• (د) حسب بيانات الملف بالمفتاح العام (50 × 2)، والمفتاح العام دوره في المصافحة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33
+      ],
+      "primaryPage": 33,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تُحمى بيانات الجلسة بالتشفير المتماثل وآليات سلامة البيانات",
+        "page": 33
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-15",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 15,
+    "title": "من المنزل إلى ملف العملاء",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-2-1-04",
+      "concept-2-1-05",
+      "concept-2-1-08",
+      "concept-2-2-02",
+      "concept-2-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "لا تُفتح بوابة شركة إلا لمن هو متصل بشبكتها، وتعمل بـHTTPS وانعدام الثقة. رتّب ما يحدث لموظف في منزله حتى يفتح ملف العملاء، وفق مراحل الكتاب:\n(1) تُشتق مفاتيح الجلسة.\n(2) يُدخل كلمة المرور ورمزًا من جهازه.\n(3) يتصل بشبكة الشركة عبر VPN.\n(4) يتحقق المتصفح من شهادة خادم البوابة.\n(5) تُفحص صلاحيته على الملف المطلوب.",
+    "options": [
+      "3 ← 1 ← 4 ← 2 ← 5",
+      "3 ← 4 ← 1 ← 2 ← 5",
+      "3 ← 2 ← 4 ← 1 ← 5",
+      "4 ← 1 ← 3 ← 2 ← 5"
+    ],
+    "answer": "3 ← 4 ← 1 ← 2 ← 5",
+    "correctAnswer": 1,
+    "correctAnswerText": "3 ← 4 ← 1 ← 2 ← 5",
+    "misconceptionTrap": "تقديم تسجيل الدخول على إنشاء الاتصال الآمن لأن المستخدم يرى صفحة الدخول أولًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 ← 4 ← 1 ← 2 ← 5\n\n**توضيح المعلومة وفهمها ببساطة:**\nVPN شرط الوصول إلى البوابة، ثم تجري «المصادقة بالشهادة الرقمية واشتقاق مفاتيح الجلسة داخل مصافحة TLS نفسها» (ص 32) بترتيب الجدول، ثم تسجيل الدخول، ثم فحص الصلاحية «عند طلب الوصول إلى الموارد» (ص 40).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل خطوتي المصافحة: المرحلة ① التحقق من الشهادة، ثم المرحلة ② اشتقاق المفاتيح.\n• (ج) أرسل كلمة المرور قبل إنشاء الاتصال الآمن بالبوابة، بينما يأتي تسجيل الدخول بعد بدء HTTPS والتحقق من الشهادة.\n• (د) بدأ مصافحة البوابة قبل الاتصال بشبكة الشركة، والبوابة لا تُفتح إلا لمن اتصل بها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        32,
+        40
+      ],
+      "primaryPage": 32,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "المصادقة بالشهادة الرقمية واشتقاق مفاتيح الجلسة داخل مصافحة TLS نفسها",
+        "page": 32
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-16",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 16,
+    "title": "اتفاق وتشفير ونفق",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-2-1-04",
+      "concept-2-1-02",
+      "concept-2-1-03",
+      "concept-2-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "في وصف شبكة: (أ) «خطوات يُتفق فيها على المفاتيح قبل إرسال البيانات»، (ب) «ما يحمي بيانات الجلسة بعد هذا الاتفاق»، (ج) «ما يجعل المكتبين كأنهما على شبكة خاصة فوق الإنترنت». ما المصطلحات بالترتيب؟",
+    "options": [
+      "مصافحة TLS، ثم التشفير المتماثل، ثم VPN",
+      "مصافحة TLS، ثم التشفير بالمفتاح العام، ثم VPN",
+      "التشفير المتماثل، ثم مصافحة TLS، ثم VPN",
+      "مصافحة TLS، ثم التشفير المتماثل، ثم HTTPS"
+    ],
+    "answer": "مصافحة TLS، ثم التشفير المتماثل، ثم VPN",
+    "correctAnswer": 0,
+    "correctAnswerText": "مصافحة TLS، ثم التشفير المتماثل، ثم VPN",
+    "misconceptionTrap": "الظن أن المفتاح العام يحمي كل شيء لأنه يظهر في مرحلتين من ثلاث.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمصافحة TLS، ثم التشفير المتماثل، ثم VPN\n\n**توضيح المعلومة وفهمها ببساطة:**\n«وبعد إنشاء المفاتيح، يُستخدم التشفير المتماثل لحماية البيانات بسرعة وكفاءة» (ص 33). وVPN «اتصال أو شبكة منطقية خاصة عبر شبكة عامة مثل الإنترنت» (ص 39).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) المفتاح العام آلية المصافحة نفسها، أما بيانات الجلسة فتُحمى بالمتماثل لسرعته.\n• (ج) عكس المرحلتين: المصافحة أولًا، ثم التشفير المتماثل للبيانات.\n• (د) HTTPS يؤمّن الاتصال بموقع ويب، أما ربط الفروع في شبكة منطقية خاصة فاستخدام رئيسي لـVPN.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33,
+        39
+      ],
+      "primaryPage": 33,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وبعد إنشاء المفاتيح، يُستخدم التشفير المتماثل لحماية البيانات بسرعة وكفاءة",
+        "page": 33
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-17",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 17,
+    "title": "المشترك بين HTTPS وVPN",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-08",
+      "concept-2-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "جميع ما يلي يصف به الكتاب كلًا من اتصال HTTPS والشبكة الافتراضية الخاصة (VPN)، ما عدا:",
+    "options": [
+      "يحمي البيانات وهي تنتقل بين الطرفين",
+      "يمكن أن يعمل فوق شبكة عامة مثل الإنترنت",
+      "يقلل المخاطر من دون أن يجعل الحماية مطلقة",
+      "يتحقق فيه المتصفح من شهادة الخادم واسم النطاق"
+    ],
+    "answer": "يتحقق فيه المتصفح من شهادة الخادم واسم النطاق",
+    "correctAnswer": 3,
+    "correctAnswerText": "يتحقق فيه المتصفح من شهادة الخادم واسم النطاق",
+    "misconceptionTrap": "تعميم خطوات مصافحة TLS على كل اتصال مشفّر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nيتحقق فيه المتصفح من شهادة الخادم واسم النطاق\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتحقق من الشهادة خطوة في اتصال HTTPS: «أثناء المصافحة يرسل الخادم شهادته الرقمية» (ص 32). أما وصف الكتاب لـVPN فيذكر التشفير وتقنيات النفق، ولا يذكر متصفحًا ولا اسم نطاق.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) مشترك: TLS يحمي البيانات أثناء النقل، وVPN تحميها بين الطرفين.\n• (ب) مشترك: مواقع HTTPS تُفتح عبر الإنترنت، وVPN شبكة منطقية خاصة عبر شبكة عامة.\n• (ج) مشترك: الكتاب ينفي الحماية المطلقة عن وسائل الدرس 2-1، ويقول عن VPN إن مخاطر التنصت «تقل».",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        32
+      ],
+      "primaryPage": 32,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "أثناء المصافحة يرسل الخادم شهادته الرقمية",
+        "page": 32
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-18",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 18,
+    "title": "خادم ملفات لا يراه الإنترنت",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-07",
+      "concept-2-2-01",
+      "concept-2-2-02",
+      "concept-2-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "يحتاج موظفون مسافرون إلى خادم ملفات داخلي من شبكات Wi-Fi عامة. المطلوب معًا: ألا يُقرأ المحتوى في الطريق، وألا يصبح الخادم معرّضًا للشبكة الخارجية. أي حل يحقق الشرطين؟",
+    "options": [
+      "نقل الخادم إلى المنطقة المعزولة، وفتحه عبر HTTPS",
+      "إبقاء الخادم داخليًا، والسماح بالوصول الخارجي المباشر إليه",
+      "إبقاء الخادم داخليًا، والوصول إليه عبر VPN",
+      "إبقاء الخادم داخليًا، وتوقيع كل ملف رقميًا قبل إرساله"
+    ],
+    "answer": "إبقاء الخادم داخليًا، والوصول إليه عبر VPN",
+    "correctAnswer": 2,
+    "correctAnswerText": "إبقاء الخادم داخليًا، والوصول إليه عبر VPN",
+    "misconceptionTrap": "الاكتفاء بشرط التشفير ونسيان مكان الخادم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nإبقاء الخادم داخليًا، والوصول إليه عبر VPN\n\n**توضيح المعلومة وفهمها ببساطة:**\nمن استخدامات VPN «الاتصال بأمان بشبكة المؤسسة من المنزل أو أثناء التنقل» (ص 39) مع تشفير المحتوى. أما المنطقة المعزولة فـ«منطقة للخوادم المواجهة للجمهور، منفصلة عن الشبكة الداخلية» (ص 39)، وخادم الملفات ليس منها.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) HTTPS يحمي الطريق، لكن المنطقة المعزولة للخوادم المعرّضة للخارج، فيختل الشرط الثاني.\n• (ب) قاعدة جدار الحماية هذه تعرّض الخادم للخارج، ولا تشفّر شيئًا في الطريق.\n• (د) التوقيع يدعم السلامة وهوية الموقّع، ولا يمنع قراءة المحتوى في الطريق.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        39
+      ],
+      "primaryPage": 39,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الاتصال بأمان بشبكة المؤسسة من المنزل أو أثناء التنقل",
+        "page": 39
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-19",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 19,
+    "title": "مشفّر ولكن هل هو موثوق؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-2-1-10",
+      "concept-2-1-01",
+      "concept-2-2-02",
+      "concept-2-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "قد يكون اتصال موظف بالمؤسسة مشفّرًا بـVPN أو TLS، ويبقى طلبه لأحد الموارد مرفوضًا في نهج انعدام الثقة.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "اعتبار تشفير الاتصال موافقة على الطلب الذي ينتقل عبره.",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nالتشفير يحمي المحتوى في الطريق ولا يثبت حق صاحبه. وفي انعدام الثقة «تُفحص الهوية والصلاحيات والسياق عند طلب الوصول إلى الموارد وفق سياسة المؤسسة» (ص 40)، فقد يُرفض طلب وصل عبر اتصال آمن.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        40
+      ],
+      "primaryPage": 40,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تُفحص الهوية والصلاحيات والسياق عند طلب الوصول إلى الموارد وفق سياسة المؤسسة",
+        "page": 40
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-20",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 20,
+    "title": "هل تغني إحداهما عن الأخرى؟",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-08",
+      "concept-2-2-02",
+      "concept-2-2-07"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "قال مسؤول: «موظفونا يستخدمون VPN، فلا حاجة إلى HTTPS في البوابة. ولو استخدمنا HTTPS، فلا حاجة إلى VPN». فنّد الجملتين بدور واحد تنفرد به كل تقنية، ثم اذكر خطرًا يبقى مع استخدامهما معًا، وعلّل بقاءه.",
+    "options": [],
+    "answer": "الجملة الأولى خاطئة: HTTPS يتيح للمتصفح التحقق من شهادة الخادم واسم النطاق، وهذا الدور لا يذكره الكتاب لـVPN. والجملة الثانية خاطئة: VPN تنشئ شبكة منطقية خاصة عبر الإنترنت، فتصل الموظف البعيد بشبكة المؤسسة أو تربط الفروع، بينما يؤمّن HTTPS الاتصال بموقع ويب. ومع استخدامهما معًا يبقى خطر إصابة جهاز الموظف ببرمجية خبيثة؛ لأن كلتيهما تحمي البيانات في الطريق ولا تحمي الجهاز نفسه، فنحتاج إلى حماية الأجهزة الطرفية.",
+    "modelAnswer": "الجملة الأولى خاطئة: HTTPS يتيح للمتصفح التحقق من شهادة الخادم واسم النطاق، وهذا الدور لا يذكره الكتاب لـVPN. والجملة الثانية خاطئة: VPN تنشئ شبكة منطقية خاصة عبر الإنترنت، فتصل الموظف البعيد بشبكة المؤسسة أو تربط الفروع، بينما يؤمّن HTTPS الاتصال بموقع ويب. ومع استخدامهما معًا يبقى خطر إصابة جهاز الموظف ببرمجية خبيثة؛ لأن كلتيهما تحمي البيانات في الطريق ولا تحمي الجهاز نفسه، فنحتاج إلى حماية الأجهزة الطرفية.",
+    "keyPoints": [
+      "ينفرد HTTPS بالتحقق من شهادة الخادم واسم النطاق.",
+      "تنفرد VPN بوصل الموظف البعيد أو الفروع بشبكة منطقية خاصة.",
+      "يبقى خطر مثل إصابة جهاز الموظف أو سرقة بيانات اعتماده.",
+      "التعليل: كلتاهما تحمي مسار البيانات، لا الجهاز."
+    ],
+    "misconceptionTrap": "الاكتفاء بأن «كلتيهما تشفّران»، وهذا وجه الشبه لا الفرق.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\n«ويتحقق المتصفح من شهادة الموقع واسم النطاق الذي يتصل به» (ص 32)، بينما VPN «اتصال أو شبكة منطقية خاصة عبر شبكة عامة مثل الإنترنت» (ص 39). وحماية الجهاز طبقة أخرى: «تثبيت برنامج مكافحة الفيروسات والحفاظ على تحديث نظام التشغيل» (ص 40).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        32,
+        39,
+        40
+      ],
+      "primaryPage": 32,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ويتحقق المتصفح من شهادة الموقع واسم النطاق الذي يتصل به",
+        "page": 32
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-21",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 21,
+    "title": "ثلاث حاجات بعد حادث تلاعب",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-2-1-07",
+      "concept-2-1-08",
+      "concept-2-1-09",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "بعد انتشار نسخة معدّلة من كشف درجات موقّع، طلبت المدرسة: (أ) معرفة هل تغيّرت نسختها منذ توقيعها، (ب) دليلًا إذا أنكر المرسل أنه أرسلها، (ج) التأكد أن الموقع الذي سترفعها إليه يخص الوزارة. ما الخاصية المطلوبة في كل حاجة بالترتيب؟",
+    "options": [
+      "سرية البيانات، ثم عدم التنصل، ثم هوية الخادم",
+      "سلامة البيانات، ثم هوية الخادم، ثم عدم التنصل",
+      "سلامة البيانات، ثم عدم التنصل، ثم هوية الخادم",
+      "عدم التنصل، ثم سلامة البيانات، ثم هوية الخادم"
+    ],
+    "answer": "سلامة البيانات، ثم عدم التنصل، ثم هوية الخادم",
+    "correctAnswer": 2,
+    "correctAnswerText": "سلامة البيانات، ثم عدم التنصل، ثم هوية الخادم",
+    "misconceptionTrap": "الخلط بين «هل تغيّرت الرسالة؟» و«هل ينكر صاحبها إرسالها؟» لأن التوقيع يخدم الاثنين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nسلامة البيانات، ثم عدم التنصل، ثم هوية الخادم\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتوقيع «يدعم التحقق من سلامة البيانات وهوية الموقّع» (ص 34)، «ويوفر دليلًا يدعم عدم التنصل عندما يتطلب النظام ذلك» (ص 34)، أي دليلًا يصعب معه إنكار الإرسال. أما هوية الموقع فتساعد عليها الشهادة الرقمية.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الحاجة الأولى عن تغيّر المحتوى لا عن قراءته، فهي سلامة وليست سرية.\n• (ب) إنكار المرسل يقابله عدم التنصل، والتأكد من صاحب الموقع يقابله التحقق من هوية الخادم.\n• (د) عكس الحاجتين الأوليين: كشف التغيير سلامة، ومواجهة الإنكار عدم تنصل.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        34
+      ],
+      "primaryPage": 34,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يدعم التحقق من سلامة البيانات وهوية الموقّع",
+        "page": 34
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-22",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 22,
+    "title": "حادث وتقنية كانت ستفيد",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-1-07",
+      "concept-2-1-08",
+      "concept-2-1-10",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "راجعت شركة ثلاثة حوادث: (أ) قُرئت رسائل العملاء في الطريق ولم يتغير فيها حرف، (ب) اختلف نص عقد مستلم عن النص الذي اعتمده صاحبه ولم ينتبه أحد، (ج) دخل غريب إلى حساب حقيقي بكلمة مرور صحيحة. ما التقنية الأنسب لكل حادث بالترتيب؟",
+    "options": [
+      "التشفير، ثم التوقيع الرقمي، ثم المصادقة الثنائية",
+      "التوقيع الرقمي، ثم التشفير، ثم المصادقة الثنائية",
+      "التشفير، ثم الشهادة الرقمية، ثم المصادقة الثنائية",
+      "التشفير، ثم التوقيع الرقمي، ثم الشهادة الرقمية"
+    ],
+    "answer": "التشفير، ثم التوقيع الرقمي، ثم المصادقة الثنائية",
+    "correctAnswer": 0,
+    "correctAnswerText": "التشفير، ثم التوقيع الرقمي، ثم المصادقة الثنائية",
+    "misconceptionTrap": "الظن أن كلمة المرور الصحيحة تثبت أن صاحبها هو من كتبها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالتشفير، ثم التوقيع الرقمي، ثم المصادقة الثنائية\n\n**توضيح المعلومة وفهمها ببساطة:**\nفي المثال المحلول: «أ ← التشفير (منع قراءة محتوى الاتصال)» (ص 34) والتوقيع للتحقق من رسالة موقّعة لم تُعدَّل. والعامل المستقل الثاني يقلل «احتمال الدخول غير المصرح به إذا كُشفت كلمة المرور» (ص 33).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) التوقيع لا يمنع القراءة، والتشفير وحده لا يبيّن أن النص هو ما اعتمده صاحبه.\n• (ج) الشهادة تتحقق من هوية الخادم، ولا تكشف تعديل نص عقد.\n• (د) الخادم في الحادث الثالث حقيقي؛ والمشكلة في هوية من دخل، لا في هوية الخادم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33,
+        34
+      ],
+      "primaryPage": 34,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "أ ← التشفير (منع قراءة محتوى الاتصال)",
+        "page": 34
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-23",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 23,
+    "title": "تشفير يحمي وتشفير يعطّل",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-10",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "هاجمت برمجية فدية مدرسة موقعها يعمل بـHTTPS: شُفّرت الملفات ولم يعد الموظفون قادرين على تسجيل الدخول. أي العبارات صحيحة؟\n(1) تشفير الملفات هنا يحقق للمدرسة الغرض نفسه من تشفير HTTPS.\n(2) مسّ الحادث توافر المعلومات للموظفين.\n(3) لا يُعد ما وقع حادثًا أمنيًا حتى يثبت تسرب بيانات.\n(4) عمل الموقع بـHTTPS لا يتعارض مع وقوع هذا الهجوم.",
+    "options": [
+      "1 و4 فقط",
+      "2 و3 فقط",
+      "1 و2 و4 فقط",
+      "2 و4 فقط"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "رؤية كلمة «تشفير» والحكم بأنها حماية دائمًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالحادث «يؤثر في سرية المعلومات أو سلامتها أو توافرها، أو يهددها بجدية، أو يخالف سياسة أمنية» (ص 45)، فالمساس بالتوافر يكفي. وTLS يحمي البيانات أثناء النقل، لا الملفات على أجهزة المدرسة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) تشفير HTTPS يمنع طرفًا ثالثًا من القراءة، وتشفير الفدية منع أصحاب الملفات أنفسهم؛ والعبارة 2 صحيحة.\n• (ب) يكفي التأثير في التوافر ليُعد حادثًا، ولا يُشترط التسرب؛ والعبارة 4 صحيحة.\n• (ج) العبارتان 2 و4 صحيحتان، لكن العبارة 1 سوّت بين تشفير يحمي الاتصال وتشفير يعطّل العمل.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يؤثر في سرية المعلومات أو سلامتها أو توافرها، أو يهددها بجدية، أو يخالف سياسة أمنية",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-24",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 24,
+    "title": "فاتورة موقّعة غير مشفّرة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-1-07",
+      "concept-2-1-09",
+      "concept-2-1-10",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "أرسلت شركة فاتورة موقّعة رقميًا دون تشفير، فقرأها طرف ثالث في الطريق ولم يغيّرها. أي العبارات صحيحة؟\n(1) مسّ ما حدث السرية دون السلامة.\n(2) سيُظهر التحقق من التوقيع أن طرفًا ثالثًا قرأ الفاتورة.\n(3) ما زال التوقيع يوفر دليلًا يدعم عدم التنصل.\n(4) لو تغيّر المبلغ في الطريق، لساعد التوقيع على كشف ذلك.",
+    "options": [
+      "1 و2 و3 فقط",
+      "3 و4 فقط",
+      "1 و3 و4 فقط",
+      "1 و2 و4 فقط"
+    ],
+    "answer": "1 و3 و4 فقط",
+    "correctAnswer": 2,
+    "correctAnswerText": "1 و3 و4 فقط",
+    "misconceptionTrap": "الظن أن التوقيع يكشف كل ما حدث للرسالة، حتى مجرد قراءتها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتوقيع «يكتشف التلاعب وانتحال الشخصية، ويوفر دليلًا يدعم عدم التنصل» (ص 34). أما منع القراءة فأثر التشفير الذي «يمنع قراءة محتوى الاتصال من قِبل أطراف ثالثة» (ص 34)، وهو غائب هنا.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التوقيع يكشف التعديل لا القراءة، فالعبارة 2 خاطئة والعبارة 4 صحيحة.\n• (ب) العبارة 1 صحيحة أيضًا: القراءة دون تغيير تمس السرية وحدها.\n• (د) العبارة 2 خاطئة لأن المحتوى لم يتغير، والعبارة 3 صحيحة لأن التوقيع ما زال قائمًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        34
+      ],
+      "primaryPage": 34,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يكتشف التلاعب وانتحال الشخصية، ويوفر دليلًا يدعم عدم التنصل",
+        "page": 34
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-25",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 25,
+    "title": "سلامة الطريق وسلامة السجل",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: تعديل سجل داخل نظام متجر دون تصريح لا يُعد حادثًا أمنيًا ما دامت اتصالات المتجر كلها عبر HTTPS.\nالعبارة الثانية: يوفر TLS سلامة البيانات أثناء النقل.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "correctAnswer": 3,
+    "correctAnswerText": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "misconceptionTrap": "استخدام معلومة صحيحة عن الطريق لنفي حادث وقع داخل النظام.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى خاطئة، والثانية صحيحة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى خاطئة: «تعديل البيانات داخل نظام ما دون تصريح» (ص 45) هو مثال الكتاب على التلاعب بالبيانات. والثانية صحيحة، لكن حمايتها محدودة بالنقل ولا تنفي وقوع التعديل داخل النظام.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تعديل البيانات داخل نظام ما دون تصريح",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-26",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 26,
+    "title": "دخول بلا نسخ ملفات",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد يُعد دخول غريب إلى حساب بكلمة مرور مسروقة حادثًا أمنيًا قبل أن ينسخ أو يغيّر أي ملف.\nالعبارة الثانية: يشمل تعريف الحادث الأمني ما يهدد سرية المعلومات بجدية وما يخالف سياسة أمنية، لا الضرر الواقع وحده.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "انتظار ضرر ظاهر قبل تسمية الحدث حادثًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتعريف نفسه هو سبب الحكم: الحادث «حدث يؤثر في سرية المعلومات أو سلامتها أو توافرها، أو يهددها بجدية، أو يخالف سياسة أمنية» (ص 45). فالتهديد الجدي أو المخالفة يكفي دون نسخ أو تعديل.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "حدث يؤثر في سرية المعلومات أو سلامتها أو توافرها، أو يهددها بجدية، أو يخالف سياسة أمنية",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-27",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 27,
+    "title": "سجل أسبوع في متجر",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-1-10",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "سجّل متجر في أسبوع: 3 رسائل قرأها طرف ثالث أثناء انتقالها دون تشفير، وسعرين غيّرهما موظف مصرّح له، و4 سجلات عُدّلت داخل النظام دون تصريح، وتوقفًا واحدًا للخدمة بسبب هجوم، وموظفين شاركا كلمتي مرورهما خلافًا للسياسة دون ضرر. كل بند منفصل. كم حادثًا أمنيًا في السجل، وكم منها يعالجه تشفير الاتصال؟",
+    "options": [
+      "8 حوادث، منها 3",
+      "12 حادثًا، منها 3",
+      "10 حوادث، منها 3",
+      "10 حوادث، منها 7"
+    ],
+    "answer": "10 حوادث، منها 3",
+    "correctAnswer": 2,
+    "correctAnswerText": "10 حوادث، منها 3",
+    "misconceptionTrap": "ربط الحادث بالضرر الظاهر فقط، أو ربط التشفير بكل أنواع الحوادث.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n10 حوادث، منها 3\n\n**توضيح المعلومة وفهمها ببساطة:**\n3 + 4 + 1 + 2 = 10. فالحادث يشمل ما «يخالف سياسة أمنية» (ص 45)، ولا يشمل التعديل المصرّح به. والتشفير «يمنع قراءة محتوى الاتصال من قِبل أطراف ثالثة» (ص 34)، فيخص الرسائل الثلاث.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أسقط مخالفتي السياسة لعدم وقوع ضرر، والمخالفة وحدها تكفي في التعريف.\n• (ب) عدّ تغيير السعرين حادثين، مع أن الموظف مصرّح له.\n• (د) أضاف السجلات الأربعة إلى أثر التشفير، مع أنها عُدّلت داخل النظام لا في الطريق.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        34,
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يخالف سياسة أمنية",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-28",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 28,
+    "title": "الجانب الذي لا تغطيه تقنيات 2-1",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-05",
+      "concept-2-1-07",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "يستخدم موقع وزارة HTTPS والتوقيع الرقمي على قراراته والمصادقة الثنائية لموظفيه. وفق الآثار التي يذكرها الكتاب لهذه التقنيات، تقلل إحداها خطر كل حادث مما يلي، ما عدا:",
+    "options": [
+      "توقف الموقع بسبب هجوم على الخادم",
+      "قراءة بيانات مواطن وهي تنتقل",
+      "دخول غريب بكلمة مرور موظف مكشوفة",
+      "تداول قرار موقّع بعد تغيير بند فيه"
+    ],
+    "answer": "توقف الموقع بسبب هجوم على الخادم",
+    "correctAnswer": 0,
+    "correctAnswerText": "توقف الموقع بسبب هجوم على الخادم",
+    "misconceptionTrap": "افتراض أن الجمع بين التقنيات يغطي كل جوانب الحادث، ومنها التوافر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتوقف الموقع بسبب هجوم على الخادم\n\n**توضيح المعلومة وفهمها ببساطة:**\nانقطاع الخدمة يمس التوافر: «تصبح الخدمة غير متاحة بسبب هجمات على الخادم، إلخ» (ص 45). والآثار المذكورة للتقنيات الثلاث تخص السرية والسلامة والهوية والدخول، ولا تذكر بقاء الخدمة متاحة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) يقلله HTTPS؛ لأن TLS يوفر سرية البيانات أثناء النقل.\n• (ج) تقلله المصادقة الثنائية؛ لأن كلمة المرور وحدها لا تكفي.\n• (د) يقلله التوقيع الرقمي؛ لأنه يكتشف التلاعب بالبيانات الموقّعة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تصبح الخدمة غير متاحة بسبب هجمات على الخادم، إلخ",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-29",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 29,
+    "title": "بيان معلن لا يُنكر ولا يُعدَّل",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-2-1-07",
+      "concept-2-1-08",
+      "concept-2-1-09",
+      "concept-2-1-10",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "انتشرت نسخة معدّلة من جدول امتحانات معلن للجميع، ثم أنكر مُصدر الجدول أنه أرسله. تريد الإدارة في المرة القادمة كشف أي تعديل في الملف نفسه، ودليلًا على من أصدره. أي إجراء يحقق المطلوبين؟",
+    "options": [
+      "تشفير الاتصال الذي يُرسل عبره الجدول",
+      "تثبيت شهادة رقمية على موقع المدرسة",
+      "فرض مصادقة ثنائية على من يقرأ الجدول",
+      "توقيع ملف الجدول رقميًا قبل نشره"
+    ],
+    "answer": "توقيع ملف الجدول رقميًا قبل نشره",
+    "correctAnswer": 3,
+    "correctAnswerText": "توقيع ملف الجدول رقميًا قبل نشره",
+    "misconceptionTrap": "اختيار التشفير لكل مشكلة أمنية حتى لو لم يكن المحتوى سريًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتوقيع ملف الجدول رقميًا قبل نشره\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمطلوبان هما السلامة وعدم التنصل، والتوقيع الرقمي «يدعم التحقق من سلامة البيانات وهوية الموقّع، ويوفر دليلًا يدعم عدم التنصل عندما يتطلب النظام ذلك» (ص 34). ولا حاجة إلى سرية ملف معلن.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التشفير يمنع القراءة، والجدول معلن أصلًا؛ ولا يعطي دليلًا على من أصدر الملف.\n• (ب) الشهادة تخص هوية الخادم، ولا تتبع الملف بعد أن ينتشر خارج الموقع.\n• (ج) تثبت هوية القارئ وتقيّد ملفًا معلنًا، ولا تكشف تعديلًا ولا تحدد المُصدر.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        34
+      ],
+      "primaryPage": 34,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يدعم التحقق من سلامة البيانات وهوية الموقّع، ويوفر دليلًا يدعم عدم التنصل عندما يتطلب النظام ذلك",
+        "page": 34
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-30",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 30,
+    "title": "HTTPS أمام الجوانب الثلاثة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-1-10",
+      "concept-2-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "قالت مديرة متجر: «موقعنا يعمل بـHTTPS، فلن تتسرب بياناتنا ولن تُعدَّل ولن تتوقف خدمتنا». حلّل العبارة جانبًا جانبًا (السرية، السلامة، التوافر): ما الذي يقدمه TLS لكل جانب إن وُجد؟ وما الحادث الذي يبقى ممكنًا فيه؟",
+    "options": [],
+    "answer": "السرية: يمنع التشفير قراءة البيانات أثناء النقل، لكن قد تتسرب البيانات من داخل النظام، مثل نسخها بعد دخول غير مصرح به. السلامة: يحمي TLS البيانات من التلاعب أثناء النقل، لكن قد يُعدَّل سجل داخل النظام دون تصريح. التوافر: لا يذكر الكتاب لـTLS أثرًا فيه، وقد تصبح الخدمة غير متاحة بسبب هجمات على الخادم. فالخطأ أن المديرة مدّت حماية النقل إلى النظام كله، وحوّلت تقليل المخاطر إلى منع مطلق.",
+    "modelAnswer": "السرية: يمنع التشفير قراءة البيانات أثناء النقل، لكن قد تتسرب البيانات من داخل النظام، مثل نسخها بعد دخول غير مصرح به. السلامة: يحمي TLS البيانات من التلاعب أثناء النقل، لكن قد يُعدَّل سجل داخل النظام دون تصريح. التوافر: لا يذكر الكتاب لـTLS أثرًا فيه، وقد تصبح الخدمة غير متاحة بسبب هجمات على الخادم. فالخطأ أن المديرة مدّت حماية النقل إلى النظام كله، وحوّلت تقليل المخاطر إلى منع مطلق.",
+    "keyPoints": [
+      "السرية: TLS أثناء النقل، ويبقى التسرب من داخل النظام.",
+      "السلامة: TLS أثناء النقل، ويبقى التعديل دون تصريح داخل النظام.",
+      "التوافر: لا أثر مذكور لـTLS، ويبقى انقطاع الخدمة بسبب هجوم.",
+      "الحماية تقلل المخاطر ولا تمنعها منعًا مطلقًا."
+    ],
+    "misconceptionTrap": "الاكتفاء بالقول إن الحماية ليست مطلقة دون تحديد الحادث الباقي في كل جانب.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\n«يوفر TLS سرية البيانات وسلامتها أثناء النقل» (ص 32)، فالتوافر غير مذكور. والهدف من التقنيات تقليل المخاطر «من دون افتراض أن أي تقنية تمنع الخطر منعًا مطلقًا» (ص 34).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        32,
+        34
+      ],
+      "primaryPage": 32,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يوفر TLS سرية البيانات وسلامتها أثناء النقل",
+        "page": 32
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-31",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 31,
+    "title": "فصل مخطط وفصل طارئ",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-2-2-03",
+      "concept-2-2-07",
+      "concept-2-3-03",
+      "concept-2-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في دفتر فريق التقنية: (أ) «قطعنا اتصال حاسوب المحاسبة بعد ثبوت إصابته»، (ب) «منذ إنشاء الشبكة وخادم الويب في منطقة وحده»، (ج) «ثبّتنا مكافحة الفيروسات على حواسيب سليمة». ما المفاهيم المقابلة بالترتيب؟",
+    "options": [
+      "المنطقة المعزولة، ثم الاحتواء، ثم حماية الأجهزة الطرفية",
+      "الاحتواء، ثم المنطقة المعزولة، ثم حماية الأجهزة الطرفية",
+      "الاستئصال، ثم المنطقة المعزولة، ثم حماية الأجهزة الطرفية",
+      "الاحتواء، ثم المنطقة المعزولة، ثم الاستئصال"
+    ],
+    "answer": "الاحتواء، ثم المنطقة المعزولة، ثم حماية الأجهزة الطرفية",
+    "correctAnswer": 1,
+    "correctAnswerText": "الاحتواء، ثم المنطقة المعزولة، ثم حماية الأجهزة الطرفية",
+    "misconceptionTrap": "الحكم من كلمة «فصل» أو «فيروسات» دون سؤال: قبل الإصابة أم بعدها؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالاحتواء، ثم المنطقة المعزولة، ثم حماية الأجهزة الطرفية\n\n**توضيح المعلومة وفهمها ببساطة:**\nمثال الكتاب على الاحتواء «فصل حاسوب مصاب بالبرمجيات الخبيثة عن الشبكة» (ص 47). أما المنطقة المعزولة ومكافحة الفيروسات فمن طبقات الدفاع التي توضع قبل الحادث، والطبقة الرابعة هي «تثبيت برنامج مكافحة الفيروسات والحفاظ على تحديث نظام التشغيل» (ص 40).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) عكس التوقيتين: المنطقة المعزولة جزء من تصميم الشبكة، والاحتواء رد فعل على إصابة مؤكدة.\n• (ج) قطع الاتصال يحد من الانتشار ولا يزيل البرمجية، فهو احتواء لا استئصال.\n• (د) تثبيت الحماية على حواسيب سليمة وقاية؛ والاستئصال يزيل تهديدًا موجودًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        40,
+        47
+      ],
+      "primaryPage": 47,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "فصل حاسوب مصاب بالبرمجيات الخبيثة عن الشبكة",
+        "page": 47
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-32",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 32,
+    "title": "اختُرق الخادم المفصول",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-2-03",
+      "concept-2-3-03",
+      "concept-2-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "اختُرق خادم ويب موضوع في المنطقة المعزولة، وتأكد الفريق من ذلك. أي العبارات صحيحة؟\n(1) وضعه في هذه المنطقة يعني أن مرحلة الاحتواء نُفذت مسبقًا.\n(2) احتمال وصول الهجوم منه إلى الشبكة الداخلية أقل مما لو كان داخلها.\n(3) ما زال على الفريق أن يعزل الخادم أو يقيّد أثره.\n(4) معالجة الثغرة التي استُغلت فيه من الاستئصال.",
+    "options": [
+      "1 و2 و4 فقط",
+      "2 و4 فقط",
+      "2 و3 فقط",
+      "2 و3 و4 فقط"
+    ],
+    "answer": "2 و3 و4 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "2 و3 و4 فقط",
+    "misconceptionTrap": "اعتبار الفصل السابق للحادث بديلًا عن العزل الذي يليه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و3 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالفصل المسبق يساعد «على تقليل احتمال وصول الهجوم منها إلى الشبكة الداخلية إذا تعرض أحدها للاختراق» (ص 39)، ولا يوقف الاختراق نفسه. والاحتواء مرحلة لاحقة للاكتشاف: «اعزل الجزء المتأثر أو قيّد أثره بالطريقة المناسبة لمنع انتشار المشكلة» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 1 خلطت بين فصل في التصميم وإجراء استجابة بعد الاكتشاف؛ ولذلك فالعبارة 3 صحيحة.\n• (ب) العبارة 3 صحيحة أيضًا: قد يستمر الضرر من الخادم المخترق نفسه وفي المنطقة التي هو فيها.\n• (ج) العبارة 4 صحيحة: الاستئصال يشمل معالجة الثغرة المستغلة، لا حذف البرمجيات الخبيثة وحده.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        39,
+        45
+      ],
+      "primaryPage": 39,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "على تقليل احتمال وصول الهجوم منها إلى الشبكة الداخلية إذا تعرض أحدها للاختراق",
+        "page": 39
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-33",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 33,
+    "title": "هدف واحد وتوقيتان",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-2-2-04",
+      "concept-2-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يلتقي الدفاع في العمق والاحتواء في السعي إلى الحد من أثر الاختراق أو انتشاره.\nالعبارة الثانية: تُبنى طبقات الدفاع في العمق قبل الحادث، ويُنفذ الاحتواء بعد اكتشافه.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "اعتبار الفرق في التوقيت سببًا للتشابه في الهدف.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان: الطبقات تساعد على «تقليل الخطر والحد من أثر الاختراق إذا فشلت إحدى الطبقات» (ص 40)، والاحتواء هو «الحد من انتشار الضرر» (ص 49). لكن اختلاف التوقيت وجه اختلاف بينهما، فلا يفسر اتفاق الهدف.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        40,
+        49
+      ],
+      "primaryPage": 40,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقليل الخطر والحد من أثر الاختراق إذا فشلت إحدى الطبقات",
+        "page": 40
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-34",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 34,
+    "title": "كلفة تأخير العزل",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-2-07",
+      "concept-2-3-03",
+      "concept-2-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في الساعة 10:00 تأكدت إصابة 4 حواسيب. ما دام المصدر متصلًا تُصاب 3 حواسيب أخرى كل 10 دقائق، ولا يتوقف ذلك إلا بعزله.\nالخطة 1: عزل المصدر 10:10، ثم الإزالة حتى 10:50.\nالخطة 2: الإزالة أولًا حتى 10:40، ثم العزل 10:40.\nكم حاسوبًا إضافيًا يُصاب في الخطة 2 مقارنةً بالخطة 1؟",
+    "options": [
+      "12 حاسوبًا",
+      "16 حاسوبًا",
+      "3 حواسيب",
+      "9 حواسيب"
+    ],
+    "answer": "9 حواسيب",
+    "correctAnswer": 3,
+    "correctAnswerText": "9 حواسيب",
+    "misconceptionTrap": "حساب إجمالي الخطة 2 بدل الفرق، أو نسيان أن الخطة 1 فيها إصابات قبل العزل.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n9 حواسيب\n\n**توضيح المعلومة وفهمها ببساطة:**\nالخطة 1: 10 دقائق = 3 حواسيب. الخطة 2: 40 دقيقة = 4 × 3 = 12 حاسوبًا. الفرق 12 − 3 = 9. لذلك «يُجرى الاحتواء لمنع انتشار الضرر قبل الاستئصال لإزالة السبب» (ص 47).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) هذا ما يُصاب في الخطة 2 بعد 10:00، ولم يُطرح منه 3 حواسيب تُصاب في الخطة 1 قبل العزل.\n• (ب) هذا إجمالي المصاب في الخطة 2 (4 + 12)، والمطلوب الفرق بين الخطتين.\n• (ج) هذا ما يُصاب في الخطة 1 قبل العزل، وليس الزيادة في الخطة 2.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        47
+      ],
+      "primaryPage": 47,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يُجرى الاحتواء لمنع انتشار الضرر قبل الاستئصال لإزالة السبب",
+        "page": 47
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-35",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 35,
+    "title": "من تصميم الشبكة إلى تحسينها",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-2-2-01",
+      "concept-2-2-03",
+      "concept-2-3-02",
+      "concept-2-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "رتّب ما حدث في شركة وفق التسلسل العام في الكتاب:\n(1) أُعيد خادم الويب إلى العمل من نسخة احتياطية سليمة.\n(2) وُضع خادم الويب عند إنشاء الشبكة في منطقة معزولة.\n(3) شُدّدت قواعد جدار الحماية بعد توثيق ما حدث.\n(4) حُذفت البرمجية الخبيثة وعولجت الثغرة.\n(5) قُيّد اتصال الخادم المصاب.\n(6) تأكد الفريق أن الخادم اختُرق.",
+    "options": [
+      "2 ← 6 ← 5 ← 4 ← 1 ← 3",
+      "2 ← 6 ← 4 ← 5 ← 1 ← 3",
+      "2 ← 6 ← 5 ← 1 ← 4 ← 3",
+      "2 ← 5 ← 6 ← 4 ← 1 ← 3"
+    ],
+    "answer": "2 ← 6 ← 5 ← 4 ← 1 ← 3",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 ← 6 ← 5 ← 4 ← 1 ← 3",
+    "misconceptionTrap": "اعتبار المنطقة المعزولة خطوة استجابة، أو تقديم الاستعادة لأنها أسرع أثرًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 6 ← 5 ← 4 ← 1 ← 3\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمنطقة المعزولة جزء من التصميم المسبق، ثم تأتي المراحل: «احتوِ، ثم أزل السبب، ثم استعد، ثم استخلص الدروس المستفادة وحسّن الضوابط» (ص 47). وتشديد القواعد بعد التوثيق تحسين للضوابط.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) أزال السبب قبل تقييد الخادم، فيظل الضرر قابلًا للانتشار أثناء الإزالة.\n• (ج) استعاد الخدمة قبل إزالة التهديد ومعالجة الثغرة، فقد تعود المشكلة.\n• (د) قيّد خادمًا على أنه مصاب قبل الاكتشاف والتأكيد.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        47
+      ],
+      "primaryPage": 47,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "احتوِ، ثم أزل السبب، ثم استعد، ثم استخلص الدروس المستفادة وحسّن الضوابط",
+        "page": 47
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-36",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 36,
+    "title": "بقايا ظهرت بعد العودة",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-2-2-07",
+      "concept-2-3-02",
+      "concept-2-3-03",
+      "concept-2-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "أُعيد حاسوب موظف إلى الشبكة في مرحلة الاستعادة، فظهرت عليه بقايا برمجية خبيثة بدأت تنتقل إلى أجهزة أخرى. رتّب ما ينبغي بعد ذلك وفق التسلسل العام:\n(1) إعادة الحاسوب إلى العمل في حالة آمنة.\n(2) فصل الحاسوب عن الشبكة من جديد.\n(3) تحسين متابعة تحديث نظام التشغيل على كل الأجهزة بعد التحليل.\n(4) إزالة البقايا ومعالجة سبب بقائها.",
+    "options": [
+      "2 ← 4 ← 1 ← 3",
+      "4 ← 2 ← 1 ← 3",
+      "2 ← 1 ← 4 ← 3",
+      "2 ← 4 ← 3 ← 1"
+    ],
+    "answer": "2 ← 4 ← 1 ← 3",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 ← 4 ← 1 ← 3",
+    "misconceptionTrap": "الاستمرار من حيث توقف الفريق، بدل الرجوع إلى مرحلة سابقة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 4 ← 1 ← 3\n\n**توضيح المعلومة وفهمها ببساطة:**\n«قد يكشف الاسترداد عن بقايا للتهديد تستلزم العودة إلى الاحتواء أو إزالة التهديد» (ص 46). وبما أن البقايا تنتقل، يبدأ الرجوع بالاحتواء، ثم الإزالة، ثم الاستعادة، ثم التحسين.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) بدأ بالإزالة والبقايا تنتقل الآن، والانتشار القائم يستدعي الاحتواء أولًا.\n• (ج) أعاد الحاسوب قبل إزالة البقايا، فكرر الخطأ الذي سبّب المشكلة.\n• (د) أخّر الاستعادة إلى ما بعد الدروس والتحسين، وهي المرحلة الأخيرة في النموذج.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        46
+      ],
+      "primaryPage": 46,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد يكشف الاسترداد عن بقايا للتهديد تستلزم العودة إلى الاحتواء أو إزالة التهديد",
+        "page": 46
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-37",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 37,
+    "title": "خادمان في منطقة واحدة",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-2-2-03",
+      "concept-2-3-03",
+      "concept-2-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في المنطقة المعزولة لشركة خادم بريد تأكدت إصابته، وخادم ويب سليم. المطلوب الآن: منع انتشار الإصابة، وعدم إيقاف الخادم السليم. ما القرار؟",
+    "options": [
+      "فصل الخادمين معًا، حتى تنتهي إزالة التهديد من البريد",
+      "إبقاء الخادمين يعملان، ما دامت المنطقة منفصلة عن الداخل",
+      "إعادة خادم البريد من نسخة سليمة، مع إبقائه متصلًا",
+      "فصل خادم البريد وحده، مع إبقاء خادم الويب يعمل"
+    ],
+    "answer": "فصل خادم البريد وحده، مع إبقاء خادم الويب يعمل",
+    "correctAnswer": 3,
+    "correctAnswerText": "فصل خادم البريد وحده، مع إبقاء خادم الويب يعمل",
+    "misconceptionTrap": "الاعتماد على المنطقة المعزولة وحدها لحماية ما بداخلها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nفصل خادم البريد وحده، مع إبقاء خادم الويب يعمل\n\n**توضيح المعلومة وفهمها ببساطة:**\nالاحتواء يخص الجزء المتأثر: «اعزل الجزء المتأثر أو قيّد أثره بالطريقة المناسبة لمنع انتشار المشكلة» (ص 45). والمنطقة المعزولة تقلل احتمال الوصول إلى الشبكة الداخلية، و«لا تعتمد على العزل وحده» (ص 43).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يمنع الانتشار، لكنه يوقف خادمًا سليمًا فيخالف الشرط الثاني.\n• (ب) الفصل عن الشبكة الداخلية لا يمنع انتقال الإصابة إلى الخادم المجاور.\n• (ج) الاستعادة قبل الاحتواء وإزالة السبب قد تُبقي الثغرة التي استُغلت.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        43,
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "اعزل الجزء المتأثر أو قيّد أثره بالطريقة المناسبة لمنع انتشار المشكلة",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-38",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 38,
+    "title": "قبل الحادث أم بعده؟",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-2-2-01",
+      "concept-2-2-07",
+      "concept-2-3-02",
+      "concept-2-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "وفق الوحدة، جميع الإجراءات التالية يمكن أن تنفذها المؤسسة قبل وقوع أي حادث، ما عدا:",
+    "options": [
+      "تحديث نظام التشغيل على حواسيب الموظفين",
+      "إنشاء هيكل يحدد أدوار فريق الاستجابة",
+      "معالجة الثغرة المستغلة في خادم الويب",
+      "منع الوصول الخارجي المباشر إلى قاعدة البيانات"
+    ],
+    "answer": "معالجة الثغرة المستغلة في خادم الويب",
+    "correctAnswer": 2,
+    "correctAnswerText": "معالجة الثغرة المستغلة في خادم الويب",
+    "misconceptionTrap": "رؤية كلمة «ثغرة» على أنها صيانة عادية، دون الانتباه إلى أنها استُغلت بالفعل.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمعالجة الثغرة المستغلة في خادم الويب\n\n**توضيح المعلومة وفهمها ببساطة:**\nكلمة «المستغلة» تعني أن الهجوم وقع، فالإجراء من الاستئصال: «إزالة التهديد ومسبباته، مثل حذف البرمجيات الخبيثة ومعالجة الثغرة المستغلة» (ص 46). أما التحضير فهو «إنشاء إجراءات وهياكل استجابة مسبقًا، استعدادًا للحوادث» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) من طبقة الأجهزة الطرفية في الدفاع في العمق، فهو وقاية تسبق الحادث.\n• (ب) من مرحلة التحضير التي تُنفذ مسبقًا استعدادًا للحوادث.\n• (د) قاعدة في جدار الحماية من طبقة مدخل الشبكة، فهي تسبق الحادث.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        45,
+        46
+      ],
+      "primaryPage": 46,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إزالة التهديد ومسبباته، مثل حذف البرمجيات الخبيثة ومعالجة الثغرة المستغلة",
+        "page": 46
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-39",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 39,
+    "title": "تحضير أم دفاع في العمق؟",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-2-2-04",
+      "concept-2-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "تسبق مرحلة التحضير وطبقات الدفاع في العمق وقوع الحادث، لكن الأولى تجهّز إجراءات الاستجابة، والثانية تضع ضوابط تقلل الخطر.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "اعتبار كل ما يسبق الحادث شيئًا واحدًا، فتُحسب إجراءات الاستجابة طبقة دفاع.",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nالتحضير «إنشاء إجراءات وهياكل استجابة مسبقًا، استعدادًا للحوادث» (ص 45)، والدفاع في العمق «استخدام طبقات متعددة من الضوابط الأمنية» (ص 40). التوقيت متشابه والغرض مختلف.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        40,
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إنشاء إجراءات وهياكل استجابة مسبقًا، استعدادًا للحوادث",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-40",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 40,
+    "title": "المنطقة المعزولة أمام الاحتواء",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-2-2-03",
+      "concept-2-3-03",
+      "concept-2-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "قارن بين المنطقة المعزولة (DMZ) والاحتواء من حيث: وقت التنفيذ، وما الذي يُفصل، وهل يزيل أي منهما سبب الهجوم. ثم بيّن لماذا لا يغني أحدهما عن الآخر إذا اختُرق خادم ويب عام.",
+    "options": [],
+    "answer": "وقت التنفيذ: المنطقة المعزولة جزء من تصميم الشبكة قبل أي حادث، والاحتواء مرحلة تأتي بعد اكتشاف الحادث. ما يُفصل: الأولى تفصل كل الخوادم المواجهة للجمهور عن الشبكة الداخلية وإن كانت سليمة، والثاني يعزل الجزء المتأثر أو يقيّد أثره أيًّا كان مكانه. سبب الهجوم: لا يزيله أي منهما؛ فذلك عمل الاستئصال. وعند اختراق خادم الويب تقلل المنطقة المعزولة احتمال وصول الهجوم إلى الشبكة الداخلية، لكن الخادم يبقى مخترقًا فيلزم احتواؤه؛ والاحتواء وحده يبدأ بعد الاكتشاف، فلا يحمي الشبكة الداخلية في الوقت الذي يسبقه.",
+    "modelAnswer": "وقت التنفيذ: المنطقة المعزولة جزء من تصميم الشبكة قبل أي حادث، والاحتواء مرحلة تأتي بعد اكتشاف الحادث. ما يُفصل: الأولى تفصل كل الخوادم المواجهة للجمهور عن الشبكة الداخلية وإن كانت سليمة، والثاني يعزل الجزء المتأثر أو يقيّد أثره أيًّا كان مكانه. سبب الهجوم: لا يزيله أي منهما؛ فذلك عمل الاستئصال. وعند اختراق خادم الويب تقلل المنطقة المعزولة احتمال وصول الهجوم إلى الشبكة الداخلية، لكن الخادم يبقى مخترقًا فيلزم احتواؤه؛ والاحتواء وحده يبدأ بعد الاكتشاف، فلا يحمي الشبكة الداخلية في الوقت الذي يسبقه.",
+    "keyPoints": [
+      "التوقيت: تصميم مسبق مقابل مرحلة بعد الاكتشاف.",
+      "ما يُفصل: كل الخوادم العامة مقابل الجزء المتأثر.",
+      "لا يزيل أي منهما السبب؛ الإزالة في الاستئصال.",
+      "المنطقة المعزولة تقلل احتمال الوصول إلى الداخل، والاحتواء يوقف الانتشار من الخادم المخترق."
+    ],
+    "misconceptionTrap": "القول إن الاثنين «عزل» فأحدهما يكفي.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالمنطقة المعزولة «منطقة للخوادم المواجهة للجمهور، منفصلة عن الشبكة الداخلية» (ص 39)، والاحتواء «الحد من انتشار الضرر» (ص 49)، والاستئصال «إزالة السبب» (ص 49).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        39,
+        49
+      ],
+      "primaryPage": 39,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "منطقة للخوادم المواجهة للجمهور، منفصلة عن الشبكة الداخلية",
+        "page": 39
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-41",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 41,
+    "title": "المصفوفة قبل العامل الثاني وبعده",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-3-06",
+      "concept-2-3-07",
+      "concept-2-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "قدّرت شركة خطر الدخول بكلمات مرور مكشوفة: تأثيره مرتفع واحتماليته مرتفعة. بعد تفعيل المصادقة الثنائية أصبحت الاحتمالية منخفضة وبقي التأثير كما هو. كيف تغيّرت درجته في مصفوفة الكتاب؟",
+    "options": [
+      "من «مرتفع جدًا» إلى «منخفض»",
+      "من «مرتفع جدًا» إلى «متوسط»",
+      "من «مرتفع» إلى «متوسط»",
+      "من «مرتفع جدًا» إلى «منخفض جدًا»"
+    ],
+    "answer": "من «مرتفع جدًا» إلى «متوسط»",
+    "correctAnswer": 1,
+    "correctAnswerText": "من «مرتفع جدًا» إلى «متوسط»",
+    "misconceptionTrap": "نقل درجة الاحتمالية الجديدة إلى الخطر كله وإهمال التأثير.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمن «مرتفع جدًا» إلى «متوسط»\n\n**توضيح المعلومة وفهمها ببساطة:**\nصف التأثير المرتفع في المصفوفة: متوسط ثم مرتفع ثم مرتفع جدًا، فالانتقال من آخره إلى أوله. فالمصادقة الثنائية «تقلل احتمال تسجيل الدخول غير المصرح به» (ص 34)، أما التأثير فهو «مقدار الضرر إذا وقعت المخاطرة» (ص 47) ولم يتغير.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) «منخفض» درجة تأثير متوسط مع احتمالية منخفضة، والتأثير هنا ما زال مرتفعًا.\n• (ج) الدرجة الأخيرة صحيحة، لكن مرتفع مع مرتفع يعطي «مرتفع جدًا» في البداية.\n• (د) «منخفض جدًا» تحتاج إلى انخفاض التأثير والاحتمالية معًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        34,
+        47
+      ],
+      "primaryPage": 34,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقلل احتمال تسجيل الدخول غير المصرح به",
+        "page": 34
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-42",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 42,
+    "title": "أولوية تنقلب بعد الضابط",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-1-06",
+      "concept-2-2-02",
+      "concept-2-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "يقدّر فريق كل عامل من 1 إلى 5، ثم يحسب درجة الخطر بمعادلة الكتاب.\nتسرب السجلات: تأثير 5، احتمالية 4.\nتوقف الموقع: تأثير 3، احتمالية 4.\nأضاف الفريق VPN ومصادقة متعددة العوامل، فأصبحت احتمالية تسرب السجلات 2 فقط. أي الخطرين أعلى درجة قبل الإضافة وبعدها؟",
+    "options": [
+      "تسرب السجلات قبلها وبعدها",
+      "تسرب السجلات قبلها، ويتساويان بعدها",
+      "توقف الموقع قبلها، وتسرب السجلات بعدها",
+      "تسرب السجلات قبلها، وتوقف الموقع بعدها"
+    ],
+    "answer": "تسرب السجلات قبلها، وتوقف الموقع بعدها",
+    "correctAnswer": 3,
+    "correctAnswerText": "تسرب السجلات قبلها، وتوقف الموقع بعدها",
+    "misconceptionTrap": "جمع العاملين، أو الظن أن الأعلى تأثيرًا يبقى أولًا مهما انخفضت احتماليته.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتسرب السجلات قبلها، وتوقف الموقع بعدها\n\n**توضيح المعلومة وفهمها ببساطة:**\nقبل الإضافة: 5 × 4 = 20 مقابل 3 × 4 = 12. بعدها: 5 × 2 = 10 مقابل 12. والقاعدة: «درجة الخطر = درجة التأثير × درجة الاحتمالية» (ص 46).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) رتّب بالتأثير وحده؛ وبعد الإضافة 5 × 2 = 10 وهي أقل من 12.\n• (ب) جمع العاملين بدل ضربهما (5 + 2 = 3 + 4)، والمعادلة ضرب.\n• (ج) عكس الترتيبين: قبل الإضافة 20 مقابل 12، وبعدها 10 مقابل 12.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        46
+      ],
+      "primaryPage": 46,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "درجة الخطر = درجة التأثير × درجة الاحتمالية",
+        "page": 46
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-43",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 43,
+    "title": "ضابط واحد من أربعة",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-2-02",
+      "concept-2-2-03",
+      "concept-2-2-07",
+      "concept-2-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "يستطيع فريق تنفيذ ضابط واحد هذا الشهر. قدّر لكل خطر التأثير من 5، وتغيّر الاحتمالية بعد الضابط:\nالمصادقة الثنائية: تأثير 4، احتمالية 5 ثم 2.\nالمنطقة المعزولة: تأثير 5، احتمالية 3 ثم 1.\nمكافحة الفيروسات: تأثير 2، احتمالية 5 ثم 1.\nVPN: تأثير 5، احتمالية 5 ثم 4.\nأي ضابط يخفض درجة الخطر المقابل له بأكبر مقدار؟",
+    "options": [
+      "المنطقة المعزولة",
+      "المصادقة الثنائية",
+      "مكافحة الفيروسات",
+      "VPN"
+    ],
+    "answer": "المصادقة الثنائية",
+    "correctAnswer": 1,
+    "correctAnswerText": "المصادقة الثنائية",
+    "misconceptionTrap": "الاختيار بأكبر خطر أصلي أو بأكبر انخفاض في الاحتمالية، دون ضرب العاملين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالمصادقة الثنائية\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمصادقة الثنائية: 4 × 5 = 20 ثم 4 × 2 = 8، فالانخفاض 12، ثم 10 ثم 8 ثم 5 لبقية الضوابط. والحساب بمعادلة الكتاب: «درجة الخطر = درجة التأثير × درجة الاحتمالية» (ص 46).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) تخفض الدرجة من 15 إلى 5، أي 10، وهو أقل من 12 رغم أن التأثير أعلى.\n• (ج) أكبر انخفاض في الاحتمالية (4 درجات)، لكن التأثير 2، فتنخفض الدرجة 8 فقط.\n• (د) تعالج أعلى درجة أصلية (25)، لكنها تخفضها إلى 20، أي 5 فقط.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        46
+      ],
+      "primaryPage": 46,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "درجة الخطر = درجة التأثير × درجة الاحتمالية",
+        "page": 46
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-44",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 44,
+    "title": "نسبة الحسابات التي بلا عامل ثانٍ",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "لدى منصة 800 حساب، منها 480 عليها مصادقة ثنائية. كُشفت كلمات مرور 200 حساب، منها 150 عليها مصادقة ثنائية. لتقدير الاحتمالية، يسأل الفريق: ما نسبة الحسابات المكشوفة التي تكفي كلمة المرور وحدها لدخولها؟",
+    "options": [
+      "40%",
+      "25%",
+      "6.25%",
+      "75%"
+    ],
+    "answer": "25%",
+    "correctAnswer": 1,
+    "correctAnswerText": "25%",
+    "misconceptionTrap": "القسمة على كل الحسابات بدل الحسابات المكشوفة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n25%\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمكشوفة بلا عامل ثانٍ: 200 − 150 = 50، و50 ÷ 200 = 25%. أما الحسابات الـ150 فالعامل الثاني يجعلها بحيث «لا تكفي معرفة كلمة المرور وحدها للدخول» (ص 33).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) نسبة الحسابات بلا مصادقة ثنائية بين كل الحسابات (320 ÷ 800)، والسؤال عن المكشوفة فقط.\n• (ج) البسط صحيح (50)، لكنه قُسم على كل الحسابات (800) بدل المكشوفة.\n• (د) نسبة المكشوفة التي عليها مصادقة ثنائية (150 ÷ 200)، أي عكس المطلوب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        33
+      ],
+      "primaryPage": 33,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا تكفي معرفة كلمة المرور وحدها للدخول",
+        "page": 33
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-45",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 45,
+    "title": "أي العاملين يتغير؟",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-2-03",
+      "concept-2-2-04",
+      "concept-2-3-06",
+      "concept-2-3-07",
+      "concept-2-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "أي العبارات عن الضوابط ودرجة الخطر صحيحة وفق الكتاب ومصفوفته؟\n(1) فصل خادم عام في منطقة معزولة يخفض احتمالية وصول الهجوم منه إلى الداخل.\n(2) يعمل الدفاع في العمق على احتمال الاختراق وعلى أثره معًا.\n(3) إذا خُفض أحد العاملين إلى «منخفض»، صارت درجة الخطر «منخفض» أو أقل.\n(4) قد يسبق خطر متوسط التأثير خطرًا مرتفع التأثير في الأولوية.",
+    "options": [
+      "1 و2 و4 فقط",
+      "1 و3 و4 فقط",
+      "1 و2 و3 فقط",
+      "2 و4 فقط"
+    ],
+    "answer": "1 و2 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و2 و4 فقط",
+    "misconceptionTrap": "إعطاء الخطر كله درجة أضعف عامليه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالطبقات المتعددة تعمل «على تقليل احتمال الاختراق والحد من أثره» (ص 39)، وفصل الخوادم يساعد «على تقليل احتمال وصول الهجوم منها إلى الشبكة الداخلية» (ص 39). وفي المصفوفة: تأثير مرتفع مع احتمالية منخفضة = متوسط، وتأثير متوسط مع احتمالية مرتفعة = مرتفع.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) العبارة 3 تخالف المصفوفة: مرتفع مع منخفض درجته «متوسط»؛ والعبارة 2 صحيحة.\n• (ج) العبارة 3 خاطئة، والعبارة 4 صحيحة: متوسط مع مرتفع «مرتفع»، ومرتفع مع منخفض «متوسط».\n• (د) العبارة 1 صحيحة: الكتاب يذكر تقليل احتمال وصول الهجوم إلى الشبكة الداخلية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        39
+      ],
+      "primaryPage": 39,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "على تقليل احتمال الاختراق والحد من أثره",
+        "page": 39
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-46",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 46,
+    "title": "تسرب بعد درجة واحدة من التحسن",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-1-10",
+      "concept-2-2-02",
+      "concept-2-3-06",
+      "concept-2-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "خطر التنصت على اتصال موظفين عن بُعد: تأثيره مرتفع واحتماليته مرتفعة. شفّرت الشركة الاتصال بـVPN، فصارت الاحتمالية متوسطة وبقي التأثير كما هو. أي العبارات صحيحة؟\n(1) صارت درجته «مرتفع».\n(2) ما زال من أعلى الأولويات التي نص عليها الكتاب صراحة.\n(3) إذا وقع التنصت الآن، فمقدار ضرره المقدّر لم ينخفض.\n(4) لو خفّضت التأثير إلى متوسط بدلًا من الاحتمالية، لحصلت على الدرجة نفسها.",
+    "options": [
+      "1 و3 و4 فقط",
+      "1 و3 فقط",
+      "3 و4 فقط",
+      "1 و2 و3 فقط"
+    ],
+    "answer": "1 و3 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و3 و4 فقط",
+    "misconceptionTrap": "الظن أن خفض الاحتمالية يخفض الضرر نفسه، أو أن الدرجة تنزل درجتين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\n«تُعد المخاطر ذات التأثير العالي والاحتمالية العالية من أعلى الأولويات في هذا النموذج المبسط» (ص 47)، وقد خرج الخطر من هذه الحالة. وفي المصفوفة: مرتفع مع متوسط = مرتفع في الاتجاهين.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) العبارة 4 صحيحة أيضًا: تأثير متوسط مع احتمالية مرتفعة درجته «مرتفع» كذلك.\n• (ج) ظن أن الدرجة صارت «متوسط»؛ ومرتفع مع متوسط درجته «مرتفع»، فالعبارة 1 صحيحة.\n• (د) النص الصريح عن التأثير العالي مع الاحتمالية العالية، وهذه لم تعد عالية؛ والعبارة 4 صحيحة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        47
+      ],
+      "primaryPage": 47,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تُعد المخاطر ذات التأثير العالي والاحتمالية العالية من أعلى الأولويات في هذا النموذج المبسط",
+        "page": 47
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-47",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 47,
+    "title": "الاحتمال لا الضرر",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-3-07",
+      "concept-2-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: تفعيل المصادقة الثنائية يخفض عامل الاحتمالية في خطر الدخول غير المصرح به.\nالعبارة الثانية: يصف الكتاب أثر المصادقة الثنائية بأنها تقلل مقدار الضرر إذا نجح الدخول غير المصرح به.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "correctAnswer": 2,
+    "correctAnswerText": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "misconceptionTrap": "اعتبار كل تحسن في الأمان خفضًا للتأثير والاحتمالية معًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى صحيحة، والثانية خاطئة\n\n**توضيح المعلومة وفهمها ببساطة:**\nأثرها في الكتاب «تقلل احتمال تسجيل الدخول غير المصرح به» (ص 34)، وهذا هو الاحتمالية. أما «مقدار الضرر إذا وقعت المخاطرة» (ص 47) فهو التأثير، ولم يربطه الكتاب بالمصادقة الثنائية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        34,
+        47
+      ],
+      "primaryPage": 34,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقلل احتمال تسجيل الدخول غير المصرح به",
+        "page": 34
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-48",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 48,
+    "title": "درجتان متساويتان وخطر بلا ضابط",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-2-1-06",
+      "concept-2-2-02",
+      "concept-2-3-06",
+      "concept-2-3-07",
+      "concept-2-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "قدّر مستشفى خطرين قبل احتساب أي ضوابط:\nتسرب السجلات: تأثير مرتفع، احتمالية متوسطة، ومطبق عليه الآن VPN ومصادقة متعددة العوامل.\nتوقف نظام المواعيد: تأثير متوسط، احتمالية مرتفعة، ولا ضابط عليه.\nالوقت يكفي لخطر واحد. ما القرار الذي يتفق مع الكتاب في الدرجة وفي سبب الترتيب؟",
+    "options": [
+      "تسرب السجلات؛ درجته أعلى، لأن تأثيره هو المرتفع",
+      "توقف المواعيد؛ الدرجتان متساويتان، ولا ضابط مطبق عليه",
+      "توقف المواعيد؛ درجته أعلى، لأن احتماليته هي المرتفعة",
+      "تسرب السجلات؛ الدرجتان متساويتان، وعليه ضوابط أكثر"
+    ],
+    "answer": "توقف المواعيد؛ الدرجتان متساويتان، ولا ضابط مطبق عليه",
+    "correctAnswer": 1,
+    "correctAnswerText": "توقف المواعيد؛ الدرجتان متساويتان، ولا ضابط مطبق عليه",
+    "misconceptionTrap": "تقديم أحد العاملين على الآخر عند تساوي الدرجتين، بدل النظر إلى الضوابط والسياق.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتوقف المواعيد؛ الدرجتان متساويتان، ولا ضابط مطبق عليه\n\n**توضيح المعلومة وفهمها ببساطة:**\nمرتفع مع متوسط يعطي «مرتفع» في الاتجاهين. وعندئذٍ ترتيب الحالات الأخرى «يعتمد على درجات المصفوفة والسياق والضوابط المتاحة» (ص 47)، والخطر الذي لا ضابط عليه أولى بالوقت.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التأثير وحده لا يحدد الدرجة، وكلتا الخليتين «مرتفع».\n• (ج) الاختيار نفسه بسبب خاطئ: الاحتمالية وحدها لا تجعل درجته أعلى، فالدرجتان متساويتان.\n• (د) وجود ضوابط مطبقة يخفف الحاجة إلى تقديمه، ولا يزيدها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        47
+      ],
+      "primaryPage": 47,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يعتمد على درجات المصفوفة والسياق والضوابط المتاحة",
+        "page": 47
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-49",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 49,
+    "title": "درجة واحدة وتأثيران",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-2-1-10",
+      "concept-2-2-03",
+      "concept-2-3-06",
+      "concept-2-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا كانت درجة خطر التنصت ودرجة خطر اختراق خادم الويب «متوسط» في مصفوفة الكتاب، فلا بد أن يكون تأثيرهما متساويًا.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "قد يختلف تأثيرهما؛ فدرجة «متوسط» تنتج من تأثير مرتفع مع احتمالية منخفضة، أو متوسط مع متوسط، أو منخفض مع مرتفعة.",
+    "misconceptionTrap": "قراءة درجة الخطر كأنها درجة التأثير.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nتظهر «متوسط» في ثلاث خلايا من المصفوفة، لأن الدرجة ناتج عاملين: «درجة الخطر = درجة التأثير × درجة الاحتمالية» (ص 46). فتساوي الدرجة لا يعني تساوي التأثير.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        46
+      ],
+      "primaryPage": 46,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "درجة الخطر = درجة التأثير × درجة الاحتمالية",
+        "page": 46
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-50",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 50,
+    "title": "فدية وتنصت على مصفوفة واحدة",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-2-1-10",
+      "concept-2-2-02",
+      "concept-2-2-07",
+      "concept-2-3-06",
+      "concept-2-3-07",
+      "concept-2-3-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "خطر الفدية: تأثير مرتفع واحتمالية مرتفعة. خطر التنصت على اتصال الموظفين: تأثير منخفض واحتمالية مرتفعة. قال مسؤول: «الاحتماليتان متساويتان، فنبدأ بأيهما. وخفض احتمالية الفدية بلا فائدة لأن تأثيرها سيبقى مرتفعًا». صحّح الجملتين بدرجات المصفوفة، ثم اذكر لكل خطر ضابطًا من الدرس 2-1 أو 2-2 والعامل الذي يخفضه.",
+    "options": [],
+    "answer": "الجملة الأولى خاطئة: درجة الفدية «مرتفع جدًا» (مرتفع × مرتفع)، ودرجة التنصت «متوسط» (تأثير منخفض × احتمالية مرتفعة)، فنبدأ بالفدية. والجملة الثانية خاطئة: إذا انخفضت احتمالية الفدية إلى متوسطة صارت درجتها «مرتفع»، وإلى منخفضة صارت «متوسط»، مع بقاء التأثير مرتفعًا. الضوابط: للفدية حماية الأجهزة الطرفية، مثل مكافحة الفيروسات وتحديث نظام التشغيل، لتخفيض احتمالية الإصابة. وللتنصت تشفير الاتصال بـVPN أو HTTPS لتخفيض احتمالية قراءة المحتوى.",
+    "modelAnswer": "الجملة الأولى خاطئة: درجة الفدية «مرتفع جدًا» (مرتفع × مرتفع)، ودرجة التنصت «متوسط» (تأثير منخفض × احتمالية مرتفعة)، فنبدأ بالفدية. والجملة الثانية خاطئة: إذا انخفضت احتمالية الفدية إلى متوسطة صارت درجتها «مرتفع»، وإلى منخفضة صارت «متوسط»، مع بقاء التأثير مرتفعًا. الضوابط: للفدية حماية الأجهزة الطرفية، مثل مكافحة الفيروسات وتحديث نظام التشغيل، لتخفيض احتمالية الإصابة. وللتنصت تشفير الاتصال بـVPN أو HTTPS لتخفيض احتمالية قراءة المحتوى.",
+    "keyPoints": [
+      "الفدية «مرتفع جدًا» والتنصت «متوسط»، فتُقدَّم الفدية.",
+      "خفض الاحتمالية يخفض الدرجة إلى «مرتفع» أو «متوسط» مع ثبات التأثير.",
+      "ضابط للفدية: حماية الأجهزة الطرفية، ويخفض الاحتمالية.",
+      "ضابط للتنصت: VPN أو تشفير HTTPS، ويخفض الاحتمالية."
+    ],
+    "misconceptionTrap": "الحكم بعامل واحد: الاحتمالية في الجملة الأولى، والتأثير في الثانية.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\n«درجة الخطر = درجة التأثير × درجة الاحتمالية» (ص 46)، فلا يكفي أحد العاملين. ومن الضوابط «تثبيت برنامج مكافحة الفيروسات والحفاظ على تحديث نظام التشغيل» (ص 40) و«تشفير الاتصال باستخدام الشبكة الافتراضية الخاصة (VPN)» (ص 40).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        40,
+        46
+      ],
+      "primaryPage": 46,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "درجة الخطر = درجة التأثير × درجة الاحتمالية",
+        "page": 46
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-51",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 51,
+    "title": "من تقدير الخطر إلى تحسين الضابط",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-2-04",
+      "concept-2-3-02",
+      "concept-2-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "لا يستطيع متجر جديد تنفيذ كل الضوابط معًا، فبدأ بتقييم المخاطر. رتّب ما فعله:\n(1) نفّذ ضابط الخطر الأعلى درجة، وهو المصادقة الثنائية.\n(2) ضرب التأثير في الاحتمالية لكل خطر.\n(3) قدّر تأثير كل خطر واحتماليته.\n(4) أكد وقوع دخول غير مصرح به إلى حساب.\n(5) قيّد الحساب المتأثر.\n(6) أضاف طبقة حماية بعد تحليل ما حدث وتوثيقه.",
+    "options": [
+      "3 ← 1 ← 2 ← 4 ← 5 ← 6",
+      "3 ← 2 ← 1 ← 5 ← 4 ← 6",
+      "3 ← 2 ← 1 ← 4 ← 5 ← 6",
+      "2 ← 3 ← 1 ← 4 ← 5 ← 6"
+    ],
+    "answer": "3 ← 2 ← 1 ← 4 ← 5 ← 6",
+    "correctAnswer": 2,
+    "correctAnswerText": "3 ← 2 ← 1 ← 4 ← 5 ← 6",
+    "misconceptionTrap": "البدء بالضابط المشهور قبل معرفة الخطر الأعلى درجة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 ← 2 ← 1 ← 4 ← 5 ← 6\n\n**توضيح المعلومة وفهمها ببساطة:**\n«ثم نبدأ بالمخاطر الأعلى أولوية بهدف تقليل الضرر واحتمال تكرار المشكلة» (ص 49)، أي بعد تقدير العاملين وحساب الدرجة. ثم تتبع الاستجابة تسلسلها: اكتشاف وتأكيد، فاحتواء، ثم دروس وتحسين.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) اختار الضابط الأعلى أولوية قبل أن يحسب الدرجات التي تحدد الأعلى.\n• (ب) قيّد حسابًا على أنه متأثر قبل اكتشاف الحادث وتأكيده.\n• (د) ضرب العاملين قبل تقديرهما.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        49
+      ],
+      "primaryPage": 49,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ثم نبدأ بالمخاطر الأعلى أولوية بهدف تقليل الضرر واحتمال تكرار المشكلة",
+        "page": 49
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-52",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 52,
+    "title": "حساب طبيب في يد غريب",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-2-1-06",
+      "concept-2-2-05",
+      "concept-2-3-02",
+      "concept-2-3-04",
+      "concept-2-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "دخل غريب إلى السجلات بكلمة مرور طبيب. رتّب خطوات المستشفى وفق المراحل الست:\n(1) تقييد وصول الحساب المتأثر فورًا.\n(2) إعادة الحساب إلى العمل في حالة آمنة.\n(3) إلغاء كلمة المرور المكشوفة وإزالة ما أدى إلى كشفها.\n(4) توثيق ما حدث، ثم تعميم المصادقة متعددة العوامل وفحص كل طلب وصول.\n(5) تأكيد أن الدخول لم يكن من الطبيب.",
+    "options": [
+      "5 ← 3 ← 1 ← 2 ← 4",
+      "5 ← 1 ← 2 ← 3 ← 4",
+      "1 ← 5 ← 3 ← 2 ← 4",
+      "5 ← 1 ← 3 ← 2 ← 4"
+    ],
+    "answer": "5 ← 1 ← 3 ← 2 ← 4",
+    "correctAnswer": 3,
+    "correctAnswerText": "5 ← 1 ← 3 ← 2 ← 4",
+    "misconceptionTrap": "وضع تحسين المصادقة في أول الاستجابة لأنه الحل المألوف لكلمة المرور المسروقة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n5 ← 1 ← 3 ← 2 ← 4\n\n**توضيح المعلومة وفهمها ببساطة:**\nالاكتشاف ثم الاحتواء ثم «إزالة التهديد ومسبباته» (ص 46) ثم الاستعادة. أما تعميم الضابط على الجميع فمن المرحلة السادسة: «تحليل ما حدث، وتوثيق الدروس، وتحسين الضوابط لتقليل احتمال التكرار وأثره» (ص 46).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أزال السبب قبل تقييد الحساب، فيبقى وصول الغريب قائمًا أثناء الإزالة.\n• (ب) أعاد الحساب وكلمة المرور المكشوفة ما زالت صالحة.\n• (ج) قدّم الاحتواء على اكتشاف الحادث وتأكيده.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        46
+      ],
+      "primaryPage": 46,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إزالة التهديد ومسبباته",
+        "page": 46
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-53",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 53,
+    "title": "تسرب رغم الضوابط",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-2-04",
+      "concept-2-3-02",
+      "concept-2-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "لدى شركة HTTPS ومصادقة ثنائية وجدار حماية وخطة استجابة مكتوبة، ثم وقع فيها تسرب بيانات. أي العبارات صحيحة؟\n(1) وقوع التسرب لا يثبت أن هذه الضوابط بلا فائدة.\n(2) يبدأ التعامل مع التسرب من المرحلة الثانية، لأن الأولى أُنجزت قبله.\n(3) تكفي المصادقة الثنائية لاستبعاد أن يكون السبب دخولًا غير مصرح به.\n(4) يمكن أن تعود نتائج تحليل الحادث إلى تعديل قواعد جدار الحماية.",
+    "options": [
+      "1 و4 فقط",
+      "1 و3 و4 فقط",
+      "1 و2 و4 فقط",
+      "2 و3 و4 فقط"
+    ],
+    "answer": "1 و2 و4 فقط",
+    "correctAnswer": 2,
+    "correctAnswerText": "1 و2 و4 فقط",
+    "misconceptionTrap": "الحكم على الضوابط بأنها إما تمنع كل شيء أو لا تفيد.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\n«حتى مع استخدام تقنيات الحماية والدفاع في العمق، قد يقع حادث أمني» (ص 45)، والتحضير يُنجز «مسبقًا، استعدادًا للحوادث» (ص 49)، والمرحلة الأخيرة تحسّن الضوابط، ومنها قواعد جدار الحماية.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 2 صحيحة أيضًا: الخطة المكتوبة هي التحضير، وبعد وقوع الحادث يأتي الاكتشاف.\n• (ب) العبارة 3 حوّلت «تقلل احتمال» الدخول إلى منع مطلق؛ والعبارة 2 صحيحة.\n• (د) العبارة 1 صحيحة لأن الضوابط تقلل الخطر ولا تلغيه، والعبارة 3 خاطئة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        45,
+        49
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "حتى مع استخدام تقنيات الحماية والدفاع في العمق، قد يقع حادث أمني",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-54",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 54,
+    "title": "السحابة وجدار المحيط",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-2-2-01",
+      "concept-2-2-06",
+      "concept-2-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: لا تكفي تقوية جدار الحماية عند محيط الشبكة لمعالجة خطر تسرب بيانات نُقلت إلى خدمة سحابية.\nالعبارة الثانية: قد يوجد جدار الحماية عند حدود الشبكة أو بين أجزائها أو على جهاز مضيف.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "اعتبار أي معلومة صحيحة عن جدار الحماية سببًا لعدم كفايته.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن تعدد أماكن الجدار لا يفسر عدم كفاية المحيط. السبب أن السحابة والعمل عن بُعد جعلا الحدود غير واضحة، «وأصبحت التصاميم التي تحمي المحيط الأمني فقط غير كافية» (ص 41).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        41
+      ],
+      "primaryPage": 41,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وأصبحت التصاميم التي تحمي المحيط الأمني فقط غير كافية",
+        "page": 41
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-55",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 55,
+    "title": "الخطر الباقي على جهاز الطبيب",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-2-1-06",
+      "concept-2-2-02",
+      "concept-2-2-07",
+      "concept-2-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: يبقى خطر تسرب السجلات قائمًا إذا أصيب جهاز الطبيب ببرمجية تجسس، حتى مع VPN ومصادقة متعددة العوامل.\nالعبارة الثانية: VPN تحمي البيانات بين الطرفين، والمصادقة تثبت هوية المستخدم، وحماية الجهاز نفسه طبقة أخرى.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "الظن أن اجتماع ضابطين قويين يغطي كل الطبقات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالثانية هي السبب: VPN من طبقة مسار الاتصال، والمصادقة تثبت الهوية، أما الجهاز فطبقته «تثبيت برنامج مكافحة الفيروسات والحفاظ على تحديث نظام التشغيل» (ص 40). وغياب طبقة يترك خطرها قائمًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        40
+      ],
+      "primaryPage": 40,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تثبيت برنامج مكافحة الفيروسات والحفاظ على تحديث نظام التشغيل",
+        "page": 40
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-56",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 56,
+    "title": "قراءة سجل زمني لحادث",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-2-1-05",
+      "concept-2-2-07",
+      "concept-2-3-02",
+      "concept-2-3-03",
+      "concept-2-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "سجل حادث:\n08:00 دخول بكلمة مرور مسروقة إلى حاسوب موظف.\n08:50 الفريق يؤكد أن الدخول غير مصرح به.\n09:10 فصل الحاسوب عن الشبكة.\n10:00 حذف البرمجية ومعالجة الثغرة.\n11:30 عودة الحاسوب إلى العمل بأمان.\n14:00 توثيق الدروس وإضافة عامل ثانٍ.\nكم دقيقة مرت من تأكيد الحادث إلى احتوائه، ثم من احتوائه إلى الاستعادة؟",
+    "options": [
+      "70 دقيقة، ثم 140 دقيقة",
+      "20 دقيقة، ثم 140 دقيقة",
+      "20 دقيقة، ثم 50 دقيقة",
+      "20 دقيقة، ثم 290 دقيقة"
+    ],
+    "answer": "20 دقيقة، ثم 140 دقيقة",
+    "correctAnswer": 1,
+    "correctAnswerText": "20 دقيقة، ثم 140 دقيقة",
+    "misconceptionTrap": "اعتبار حذف البرمجية استعادة، أو حساب بداية الهجوم بدل لحظة تأكيده.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n20 دقيقة، ثم 140 دقيقة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتأكيد 08:50 والاحتواء 09:10: 20 دقيقة. والاستعادة 11:30: 140 دقيقة بعد الاحتواء. فالاكتشاف هو «اكتشاف وتأكيد وقوع حادث» (ص 45)، والاستعادة «إعادة الأنظمة والخدمات إلى حالة تشغيل آمنة وطبيعية» (ص 46).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدأ العد من لحظة الدخول 08:00، والتأكيد كان في 08:50.\n• (ج) توقف عند الاستئصال 10:00، والاستعادة هي عودة الحاسوب إلى العمل بأمان 11:30.\n• (د) أكمل العد إلى الدروس المستفادة 14:00، وهي المرحلة التالية للاستعادة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        45,
+        46
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "اكتشاف وتأكيد وقوع حادث",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-57",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 57,
+    "title": "كلمة «تحققنا» ثلاث مرات",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-2-1-08",
+      "concept-2-1-05",
+      "concept-2-2-05",
+      "concept-2-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "في تقرير شركة: (أ) «تحققنا أن الموقع الذي نرسل إليه يخص شريكنا»، (ب) «تحققنا من حق المحاسب في الملف وهو في مكتبه»، (ج) «تحققنا أن ما رأيناه هجوم فعلًا قبل عزل الجهاز». ما الذي يصف كل «تحقق» بالترتيب؟",
+    "options": [
+      "الشهادة الرقمية، ثم المصادقة الثنائية، ثم مرحلة الاكتشاف",
+      "الشهادة الرقمية، ثم انعدام الثقة، ثم مرحلة الاكتشاف",
+      "التوقيع الرقمي، ثم انعدام الثقة، ثم مرحلة الاحتواء",
+      "الشهادة الرقمية، ثم انعدام الثقة، ثم مرحلة الاحتواء"
+    ],
+    "answer": "الشهادة الرقمية، ثم انعدام الثقة، ثم مرحلة الاكتشاف",
+    "correctAnswer": 1,
+    "correctAnswerText": "الشهادة الرقمية، ثم انعدام الثقة، ثم مرحلة الاكتشاف",
+    "misconceptionTrap": "معاملة كل «تحقق» كأنه إثبات هوية مستخدم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالشهادة الرقمية، ثم انعدام الثقة، ثم مرحلة الاكتشاف\n\n**توضيح المعلومة وفهمها ببساطة:**\nالشهادة تتحقق من «هوية الخادم واسم النطاق» (ص 32)، وانعدام الثقة يفحص «الهوية والصلاحيات والسياق» (ص 40)، والاكتشاف هو «اكتشاف وتأكيد وقوع حادث» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) «حق المحاسب في الملف» صلاحية، والمصادقة الثنائية تثبت الهوية فقط.\n• (ج) هوية الموقع تخص الشهادة، وتأكيد الهجوم يسبق العزل فهو اكتشاف لا احتواء.\n• (د) الاحتواء هو عزل الجهاز نفسه، وتأكيد الهجوم جرى قبله.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        32,
+        40,
+        45
+      ],
+      "primaryPage": 32,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "هوية الخادم واسم النطاق",
+        "page": 32
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-58",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 58,
+    "title": "كلمة ناقصة في خطة المستشفى",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-2-1-06",
+      "concept-2-2-02",
+      "concept-2-3-03",
+      "concept-2-3-05",
+      "concept-2-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "نقل مستشفى سجلاته إلى خدمة سحابية. جميع بنود خطته التالية تتفق مع الكتاب، ما عدا:",
+    "options": [
+      "تصلح أي نسخة احتياطية للاستعادة ما دام التهديد قد أُزيل",
+      "تجتمع VPN والمصادقة متعددة العوامل لدخول الأطباء من المنزل",
+      "يُقيَّد الجزء المتأثر أولًا، ثم يُعالج السبب إذا اكتُشف تسرب",
+      "يُقدَّم الخطر ذو التأثير العالي والاحتمالية العالية على غيره"
+    ],
+    "answer": "تصلح أي نسخة احتياطية للاستعادة ما دام التهديد قد أُزيل",
+    "correctAnswer": 0,
+    "correctAnswerText": "تصلح أي نسخة احتياطية للاستعادة ما دام التهديد قد أُزيل",
+    "misconceptionTrap": "التركيز على ترتيب المراحل، ونسيان شرط سلامة النسخة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتصلح أي نسخة احتياطية للاستعادة ما دام التهديد قد أُزيل\n\n**توضيح المعلومة وفهمها ببساطة:**\nاشترط الكتاب سلامة النسخة: «قد تشمل الاستعادة من نسخة احتياطية سليمة» (ص 46)، وهدف المرحلة حالة تشغيل آمنة. فإزالة التهديد من النظام لا تجعل كل نسخة قديمة سليمة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) يتفق مع الدرسين 2-1 و2-2: الأولى تحمي المسار، والثانية تثبت هوية الطبيب.\n• (ج) يتفق مع التسلسل العام: الاحتواء قبل الاستئصال.\n• (د) يتفق مع النموذج المبسط: هذه المخاطر من أعلى الأولويات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        46
+      ],
+      "primaryPage": 46,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد تشمل الاستعادة من نسخة احتياطية سليمة",
+        "page": 46
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-59",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 59,
+    "title": "خطوة الآن وخطوة بعد الحادث",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-2-1-08",
+      "concept-2-2-03",
+      "concept-2-3-02",
+      "concept-2-3-03",
+      "concept-2-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "اختُرق خادم ويب عام موضوع داخل شبكة متجر، ومنه وصل المهاجم إلى قاعدة العملاء، وما زال النسخ مستمرًا. اختر خطوة الآن، وتحسينًا بعد الحادث يقلل احتمال تكرار هذا الانتقال نفسه.",
+    "options": [
+      "الآن: إزالة سبب الاختراق. وبعده: نقل الخوادم العامة إلى DMZ",
+      "الآن: تقييد الخادم المتأثر. وبعده: نقل الخوادم العامة إلى DMZ",
+      "الآن: تقييد الخادم المتأثر. وبعده: تجديد الشهادة الرقمية للموقع",
+      "الآن: استعادة نسخة سليمة. وبعده: فرض كلمات مرور أقوى للعملاء"
+    ],
+    "answer": "الآن: تقييد الخادم المتأثر. وبعده: نقل الخوادم العامة إلى DMZ",
+    "correctAnswer": 1,
+    "correctAnswerText": "الآن: تقييد الخادم المتأثر. وبعده: نقل الخوادم العامة إلى DMZ",
+    "misconceptionTrap": "اختيار الخطوة الأولى الصحيحة مع تحسين لا يخص طريق الهجوم، أو العكس.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالآن: تقييد الخادم المتأثر. وبعده: نقل الخوادم العامة إلى DMZ\n\n**توضيح المعلومة وفهمها ببساطة:**\nأثناء استمرار الضرر يأتي الاحتواء: «من المهم أولًا منع انتشار الضرر قبل إزالة السبب» (ص 47). وطريق الهجوم كان من خادم عام إلى الداخل، وفصل الخوادم العامة «في منطقة معزولة» (ص 39) يقلل احتماله.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التحسين صحيح، لكن النسخ مستمر، فيلزم وقف الانتشار قبل إزالة السبب.\n• (ج) الخطوة الأولى صحيحة، لكن الشهادة تخص هوية الخادم ولا تفصله عن قاعدة العملاء.\n• (د) الاستعادة قبل الاحتواء وإزالة التهديد، والتحسين لا يعالج انتقال الهجوم من خادم إلى آخر.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        39,
+        47
+      ],
+      "primaryPage": 47,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "من المهم أولًا منع انتشار الضرر قبل إزالة السبب",
+        "page": 47
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-2-link-60",
+    "lessonId": "chapter-2-connections",
+    "lessonNumber": "2-connections",
+    "index": 60,
+    "title": "خطة مدرسة فيها ثلاثة أخطاء",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-2-1-01",
+      "concept-2-2-03",
+      "concept-2-3-03",
+      "concept-2-3-05",
+      "concept-2-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "جاء في خطة مدرسة: «(1) البوابة العامة وقاعدة الدرجات على خادم واحد في الشبكة الداخلية، ويكفينا HTTPS. (2) إذا عُدّلت الدرجات دون تصريح، نسترجع النسخة الاحتياطية فورًا. (3) نعالج المخاطر بترتيب تأثيرها فقط». أصلح كل بند، واذكر السبب من الدرس المناسب.",
+    "options": [],
+    "answer": "(1) يوضع خادم البوابة العام في منطقة معزولة منفصلة عن الشبكة الداخلية، وتبقى قاعدة الدرجات داخلها مع منع الوصول الخارجي المباشر إليها؛ لأن HTTPS يحمي البيانات أثناء النقل فقط، ولا يقلل احتمال انتقال الهجوم من الخادم العام (2-1 و2-2). (2) بعد تأكيد الحادث يبدأ الفريق بالاحتواء، ثم الاستئصال، ثم الاستعادة من نسخة سليمة، ثم الدروس المستفادة؛ لأن الاستعادة المبكرة قد تُبقي الثغرة المستغلة (2-3). (3) يُرتَّب الخطر بدرجة التأثير × درجة الاحتمالية؛ فتأثير مرتفع مع احتمالية منخفضة درجته «متوسط»، أقل من تأثير متوسط مع احتمالية مرتفعة ودرجته «مرتفع» (2-3).",
+    "modelAnswer": "(1) يوضع خادم البوابة العام في منطقة معزولة منفصلة عن الشبكة الداخلية، وتبقى قاعدة الدرجات داخلها مع منع الوصول الخارجي المباشر إليها؛ لأن HTTPS يحمي البيانات أثناء النقل فقط، ولا يقلل احتمال انتقال الهجوم من الخادم العام (2-1 و2-2). (2) بعد تأكيد الحادث يبدأ الفريق بالاحتواء، ثم الاستئصال، ثم الاستعادة من نسخة سليمة، ثم الدروس المستفادة؛ لأن الاستعادة المبكرة قد تُبقي الثغرة المستغلة (2-3). (3) يُرتَّب الخطر بدرجة التأثير × درجة الاحتمالية؛ فتأثير مرتفع مع احتمالية منخفضة درجته «متوسط»، أقل من تأثير متوسط مع احتمالية مرتفعة ودرجته «مرتفع» (2-3).",
+    "keyPoints": [
+      "فصل الخادم العام في منطقة معزولة، وقاعدة البيانات في الداخل.",
+      "HTTPS يحمي النقل فقط، ولا يعوض عن فصل الخوادم.",
+      "الاحتواء ثم الاستئصال قبل الاستعادة من نسخة سليمة.",
+      "الأولوية بالتأثير × الاحتمالية، مع مثال من المصفوفة."
+    ],
+    "misconceptionTrap": "إصلاح البند الأول بزيادة التشفير، مع أن المشكلة في مكان الخادم.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nمثال الكتاب: «السماح بالوصول إلى خادم الويب مع منع الوصول الخارجي المباشر إلى قاعدة البيانات» (ص 39). و«إذا بدأت الاستعادة قبل إزالة التهديد، فقد تبقى البرمجية الخبيثة أو الثغرة المستغلة» (ص 48). و«درجة الخطر = درجة التأثير × درجة الاحتمالية» (ص 46).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 1,
+      "lessonId": "chapter-2-connections",
+      "pages": [
+        39,
+        46,
+        48
+      ],
+      "primaryPage": 39,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "السماح بالوصول إلى خادم الويب مع منع الوصول الخارجي المباشر إلى قاعدة البيانات",
+        "page": 39
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  }
+]

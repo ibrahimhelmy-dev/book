@@ -97,7 +97,8 @@ it("sw.js serves /data/*.json network first, ignoring the query string", () => {
   assert.ok(start > -1, "Must have a /data/ JSON branch");
   const branch = sw.slice(start, sw.indexOf("// Strategy 1:", start));
   assert.ok(branch.includes("networkFirst(event, request"), "Must fetch fresh data first while online");
-  assert.ok(branch.includes("caches.match(cacheKey, { ignoreSearch: true })"), "Must look up all caches ignoring search");
+  assert.ok(branch.includes("cacheKey = `${url.origin}${url.pathname}`"), "Must key data without the query");
+  assert.ok(branch.includes("caches.match(cacheKey)"), "Must look up all caches by the exact key");
   assert.ok(branch.includes("refreshCachedEverywhere"), "Must store refreshed data");
 });
 
@@ -106,6 +107,8 @@ it("sw.js serves pages and RSC payloads network first, revalidating the HTTP cac
   assert.ok(helper.includes("cache: 'no-cache'"), "A deploy must not hide behind the HTTP cache");
   assert.ok(helper.includes("self.navigator.onLine === false"), "Offline must answer from the cache at once");
   assert.ok(helper.includes("NETWORK_TIMEOUT_MS"), "A slow connection must fall back to the cache");
+  assert.ok(helper.includes("Date.now() < networkBadUntil"), "A dead connection must not be waited for on every request");
+  assert.ok(!/await store\(/.test(helper), "A page must not wait until it is stored");
   for (const marker of ["// Strategy 2:", "// Strategy 3:"]) {
     const start = sw.indexOf(marker);
     const branch = sw.slice(start, sw.indexOf("// Strategy", start + marker.length) > -1 ? sw.indexOf("// Strategy", start + marker.length) : sw.indexOf("// Default:", start));

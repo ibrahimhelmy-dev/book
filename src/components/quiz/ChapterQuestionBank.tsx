@@ -11,6 +11,7 @@ import { UNIT_BANK_ANCHOR, parseUnitBankHash, tagLinkQuestions, type UnitBankTar
 import { UNIT_BANK_OPEN_EVENT, takePendingUnitBank } from "@/components/common/UnitBankLink";
 import { BankStatus } from "./LessonQuestionBanks";
 import { DeepComprehensionViewer } from "./DeepComprehensionViewer";
+import { lessonNo } from "@/lib/bidi";
 
 export interface ChapterBankLesson {
   id: string;
@@ -20,7 +21,8 @@ export interface ChapterBankLesson {
 
 /**
  * The chapter's review bank (deep/<n>-review.json): every question kind, filtered by lesson. A unit
- * with a unit review adds its questions as the kind «ربط الدروس», filtered by link instead.
+ * with a unit review adds its questions as the kind «ربط الدروس», filtered by link instead. Either
+ * part may be missing.
  * Fetched only after the learner opens it, like the lesson question banks.
  */
 export function ChapterQuestionBank({
@@ -29,6 +31,7 @@ export function ChapterQuestionBank({
   chapterId,
   lessons,
   links,
+  hasReviewBank,
   count,
 }: {
   partKey: string;
@@ -37,6 +40,8 @@ export function ChapterQuestionBank({
   lessons: ChapterBankLesson[];
   /** The unit review's links between lessons; empty when the unit has no review. */
   links: { id: string; title: string }[];
+  /** False when the unit has no deep/<n>-review.json: then the linking questions are the whole bank. */
+  hasReviewBank: boolean;
   count: number;
 }) {
   const [open, setOpen] = useState(false);
@@ -82,7 +87,7 @@ export function ChapterQuestionBank({
         keyConcepts: [],
         sections: [
           // "الدرس " first: the viewer strips a leading number from section titles ("1. …")
-          ...lessons.map((l) => ({ id: l.id, title: `الدرس ${l.number}: ${l.title}`, content: "" })),
+          ...lessons.map((l) => ({ id: l.id, title: `الدرس ${lessonNo(l.number)}: ${l.title}`, content: "" })),
           { id: integratedSectionId(chapterNumber), title: "أسئلة شاملة تربط دروس الوحدة", content: "" },
         ],
       }) as unknown as Lesson,
@@ -98,6 +103,7 @@ export function ChapterQuestionBank({
           chapterId={chapterId}
           lesson={pseudoLesson}
           links={links}
+          hasReviewBank={hasReviewBank}
           target={target}
           onReady={handleReady}
         />
@@ -114,7 +120,8 @@ export function ChapterQuestionBank({
             <span>
               <span className="block text-base font-black text-white">بنك أسئلة الوحدة ({count} سؤالًا)</span>
               <span className="block text-xs text-slate-400 mt-1">
-                اختيار من متعدد، وصواب وخطأ، وأكمل، ومقالي{links.length > 0 && "، وربط الدروس"} — أسئلة بمستوى الامتحان على دروس الوحدة كلها
+                {hasReviewBank ? "اختيار من متعدد، وصواب وخطأ، وأكمل، ومقالي" : "اختيار من متعدد، وصواب وخطأ، ومقالي"}
+                {links.length > 0 && "، وربط الدروس"} — أسئلة بمستوى الامتحان على دروس الوحدة كلها
               </span>
             </span>
           </span>
@@ -131,6 +138,7 @@ function ChapterBankLoader({
   chapterId,
   lesson,
   links,
+  hasReviewBank,
   target,
   onReady,
 }: {
@@ -139,11 +147,12 @@ function ChapterBankLoader({
   chapterId: string;
   lesson: Lesson;
   links: { id: string; title: string }[];
+  hasReviewBank: boolean;
   target?: UnitBankTarget;
   onReady: () => void;
 }) {
   const state = useJsonMany<DeepChallengingQuestion[]>([
-    dataUrl(partKey, `deep/${chapterNumber}-review.json`),
+    ...(hasReviewBank ? [dataUrl(partKey, `deep/${chapterNumber}-review.json`)] : []),
     ...(links.length > 0 ? [dataUrl(partKey, `unit-reviews/${chapterId}-questions.json`)] : []),
   ]);
   useEffect(() => {
@@ -151,12 +160,16 @@ function ChapterBankLoader({
   }, [state.status, onReady]);
   return (
     <BankStatus state={state}>
-      {([questions, linkQuestions = []]) => (
+      {(files) => (
         <DeepComprehensionViewer
           lesson={lesson}
-          questions={tagChapterQuestions([...questions, ...tagLinkQuestions(linkQuestions)], chapterNumber)}
+          questions={tagChapterQuestions(
+            [...(hasReviewBank ? files[0] : []), ...(links.length > 0 ? tagLinkQuestions(files[files.length - 1]) : [])],
+            chapterNumber
+          )}
           links={links}
-          initialLinkId={target}
+          // Nothing but linking questions: start with the link filter, the lesson one would be empty
+          initialLinkId={target ?? (hasReviewBank ? undefined : "all")}
           heading={`بنك أسئلة الوحدة ${chapterNumber}`}
           sectionFilterLabel="الدرس"
         />

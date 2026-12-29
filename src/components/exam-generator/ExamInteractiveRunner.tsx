@@ -18,6 +18,7 @@ import {
   FileCheck2,
 } from "lucide-react";
 import { fireConfetti } from "@/lib/confetti";
+import { lessonNo } from "@/lib/bidi";
 
 interface ExamInteractiveRunnerProps {
   model: GeneratedExamModel;
@@ -281,7 +282,7 @@ export function ExamInteractiveRunner({ model, onExit }: ExamInteractiveRunnerPr
                   سؤال {currentIndex + 1} من {questions.length}
                 </span>
                 <span className="text-xs font-mono text-slate-400 bg-slate-950 px-2 py-0.5 rounded border border-slate-800">
-                  الدرس {currentQ.lessonNumber}: {currentQ.lessonTitle}
+                  الدرس {lessonNo(currentQ.lessonNumber)}: {currentQ.lessonTitle}
                 </span>
               </div>
 

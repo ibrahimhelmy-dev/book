@@ -1,0 +1,3152 @@
+[
+  {
+    "id": "unit-5-link-01",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 1,
+    "title": "استبيان العام الماضي",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-02",
+      "concept-5-1-03",
+      "concept-5-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "أجرى فريق بنفسه استبيانًا عن النوم قبل عام، ويريد اليوم إعادة استخدام ردوده في دراسة عن وقت الشاشة، ومعها جدول نزّله من World Bank Open Data. أي العبارات صحيحة؟\n(1) ردود الاستبيان بيانات ثانوية في الدراسة الجديدة.\n(2) الجدول الدولي أكثر موثوقية من ردود الاستبيان لأنه منشور.\n(3) يلزم فحص مناسبة التعريفات للسؤال الجديد في المصدرين معًا.\n(4) التحقق من ترخيص الجدول الدولي يغني عن فحص طريقة جمعه.",
+    "options": [
+      "2 و3 فقط",
+      "1 و4 فقط",
+      "1 و3 فقط",
+      "1 و3 و4"
+    ],
+    "answer": "1 و3 فقط",
+    "correctAnswer": 2,
+    "correctAnswerText": "1 و3 فقط",
+    "misconceptionTrap": "الحكم على نوع البيانات بمن جمعها، وعلى موثوقيتها بأنها منشورة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالثانوية جُمعت لغرض سابق «سواء جمعها آخرون أو الباحث نفسه سابقًا» (ص 5)، فالمصدران ثانويان هنا، و«يجب فحص طريقة جمعها وتعريفاتها ونقصها وتحيزاتها ومدى مناسبتها للسؤال الحالي» (ص 5).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) النشر لا يثبت الموثوقية، بل يجب فحص طريقة الجمع. والعبارة 1 صحيحة لأن الردود جُمعت لغرض سابق.\n• (ب) العبارة 4 خاطئة: الترخيص يحدد المسموح به ولا يكشف طريقة الجمع. والعبارة 3 صحيحة.\n• (د) أضاف العبارة 4، مع أن الترخيص وطريقة الجمع أمران يُفحص كل منهما على حدة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5
+      ],
+      "primaryPage": 5,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "سواء جمعها آخرون أو الباحث نفسه سابقًا",
+        "page": 5
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-02",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 2,
+    "title": "ملفان بلا مقابل",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-03",
+      "concept-5-3-01",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "وجد باحث ملفين جاهزين للتنزيل مجانًا: ملف شركة لا يذكر أي ترخيص، وملف حكومي ترخيصه يسمح بإعادة الاستخدام والتوزيع. أي العبارات صحيحة؟\n(1) الملفان بيانات مفتوحة لأن كليهما متاح للعامة.\n(2) الملفان بيانات ثانوية إذا استُخدما في دراسة الباحث.\n(3) وضوح ترخيص الملف الحكومي يعني أنه مناسب لسؤال الدراسة.\n(4) تجب قراءة شروط الملف الحكومي رغم أنه مفتوح.",
+    "options": [
+      "2 و4 فقط",
+      "1 و4 فقط",
+      "2 و3 فقط",
+      "1 و2 و4"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "اعتبار المجاني مفتوحًا، والمفتوح مناسبًا بلا شروط.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالملفان موجودان قبل الدراسة فهما ثانويان، لكن «الإتاحة العامة أو المجانية وحدها لا تجعل البيانات مفتوحة» (ص 20). والمفتوحة نفسها لها ترخيص أو شروط، لذلك «يجب قراءة الشروط الخاصة بالمجموعة قبل الاستخدام» (ص 22).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) ملف الشركة متاح، لكن لا ترخيص واضحًا له، فلا يكفي ذلك لعدّه مفتوحًا.\n• (ج) الترخيص يخص السماح بالاستخدام، ومناسبة السؤال أمر آخر. والعبارة 4 صحيحة.\n• (د) العبارات 2 و4 صحيحة، لكن العبارة 1 ساوت بين المتاح مجانًا والمفتوح.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        20,
+        22
+      ],
+      "primaryPage": 20,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الإتاحة العامة أو المجانية وحدها لا تجعل البيانات مفتوحة",
+        "page": 20
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-03",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 3,
+    "title": "لماذا نفحص التعريف؟",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-5-1-03",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "نزّل باحث مجموعة بيانات مفتوحة لدراسته.\nالعبارة الأولى: على الباحث أن يفحص تعريفات المجموعة قبل أن يبني عليها إجابة سؤاله.\nالعبارة الثانية: جُمعت المجموعة لغرض سابق قد لا يطابق سؤال الباحث.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "الظن أن سبب الفحص هو انفتاح البيانات أو الشك في المصدر، لا اختلاف الغرض.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمجموعة ثانوية بالنسبة للباحث: «بيانات موجودة مسبقًا، جُمعت لغرض سابق ثم يعاد استخدامها» (ص 5)، ولأن الغرض مختلف «قد تناسب السؤال أو لا تناسبه» (ص 5)، فلزم فحص تعريفاتها. فالثانية سبب الأولى.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5
+      ],
+      "primaryPage": 5,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بيانات موجودة مسبقًا، جُمعت لغرض سابق ثم يعاد استخدامها",
+        "page": 5
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-04",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 4,
+    "title": "سجل المصادر الأربعة",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-1-02",
+      "concept-5-1-03",
+      "concept-5-3-01",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "سجّل فريق مصادر دراسته الحالية:\nس: ردود جمعها الفريق هذا الشهر للدراسة\nص: إحصاء حكومي منشور، ترخيصه يسمح بإعادة الاستخدام والتوزيع\nع: قياسات أخذها الفريق العام الماضي لدراسة أخرى ولم ينشرها\nل: جدول شركة على موقعها، شروطه «للمشاهدة فقط»\nكم مصدرًا ثانويًا وكم مصدرًا مفتوحًا في السجل؟",
+    "options": [
+      "مصدران ثانويان ومصدر واحد مفتوح",
+      "3 مصادر ثانوية ومصدران مفتوحان",
+      "3 مصادر ثانوية ومصدر واحد مفتوح",
+      "مصدران ثانويان ومصدران مفتوحان"
+    ],
+    "answer": "3 مصادر ثانوية ومصدر واحد مفتوح",
+    "correctAnswer": 2,
+    "correctAnswerText": "3 مصادر ثانوية ومصدر واحد مفتوح",
+    "misconceptionTrap": "ربط «أولية» باسم من جمع، وربط «مفتوحة» بإمكان المشاهدة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 مصادر ثانوية ومصدر واحد مفتوح\n\n**توضيح المعلومة وفهمها ببساطة:**\nص وع ول موجودة قبل الدراسة ولغرض سابق، فهي 3 ثانوية. والمفتوح منها ص وحده لأن «الانفتاح يتطلب ترخيصًا أو شروطًا واضحة تسمح بالوصول وإعادة الاستخدام وإعادة التوزيع» (ص 20).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) عدّ المصدر ع أوليًا لأن الفريق جمعه، مع أنه جُمع لدراسة أخرى.\n• (ب) عدّ المصدر ل مفتوحًا لأنه معروض للجميع، مع أن شروطه لا تسمح بإعادة الاستخدام.\n• (د) جمع الخطأين: ع ليس أوليًا في هذه الدراسة، ول غير مفتوح.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        20
+      ],
+      "primaryPage": 20,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الانفتاح يتطلب ترخيصًا أو شروطًا واضحة تسمح بالوصول وإعادة الاستخدام وإعادة التوزيع",
+        "page": 20
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-05",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 5,
+    "title": "ثلاث جمل من فصل المصادر",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-5-1-02",
+      "concept-5-1-03",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب باحث: (أ) «سجّلنا الملاحظات بأنفسنا لهذه الدراسة»، (ب) «أخذنا أرقامًا نُشرت قبلها ولم نجد لها ترخيصًا»، (ج) «أخذنا أرقامًا منشورة يسمح ترخيصها بإعادة استخدامها وتوزيعها». ما الوصف الأدق لكل منها بالترتيب؟",
+    "options": [
+      "أولية، ثم مفتوحة لم يثبت مصدرها، ثم ثانوية مفتوحة",
+      "أولية، ثم ثانوية لم يثبت انفتاحها، ثم أولية مفتوحة",
+      "ثانوية، ثم ثانوية لم يثبت انفتاحها، ثم أولية مفتوحة",
+      "أولية، ثم ثانوية لم يثبت انفتاحها، ثم ثانوية مفتوحة"
+    ],
+    "answer": "أولية، ثم ثانوية لم يثبت انفتاحها، ثم ثانوية مفتوحة",
+    "correctAnswer": 3,
+    "correctAnswerText": "أولية، ثم ثانوية لم يثبت انفتاحها، ثم ثانوية مفتوحة",
+    "misconceptionTrap": "خلط سؤالين مستقلين: متى ولماذا جُمعت؟ وهل يُسمح بإعادة استخدامها؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nأولية، ثم ثانوية لم يثبت انفتاحها، ثم ثانوية مفتوحة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالملاحظات من أمثلة ما «يجمعها الباحث أو الفريق مباشرة لغرض الدراسة أو التحليل الحالي» (ص 5). أما (ب) و(ج) فثانويتان، ولا تفصل بينهما إلا شروط الترخيص.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) النشر وحده لا يجعل (ب) مفتوحة، والناقص فيها هو الترخيص لا المصدر.\n• (ب) الترخيص لا يحوّل (ج) إلى أولية؛ فهي منشورة قبل الدراسة ولم يجمعها الباحث لها.\n• (ج) الملاحظات في (أ) جُمعت مباشرة للدراسة فهي أولية، والأرقام في (ج) ثانوية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5
+      ],
+      "primaryPage": 5,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يجمعها الباحث أو الفريق مباشرة لغرض الدراسة أو التحليل الحالي",
+        "page": 5
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-06",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 6,
+    "title": "استبيان جديد أم UN Data؟",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-5-1-02",
+      "concept-5-1-03",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "يفاضل فريق بين إعداد استبيان جديد وتنزيل مجموعة من UN Data. جميع ما يلي أسباب سليمة في المفاضلة ما عدا:",
+    "options": [
+      "موثوقية الاستبيان أعلى لأنه صُمم للسؤال نفسه.",
+      "قد يكلف الاستبيان وقتًا وجهدًا يوفرهما التنزيل.",
+      "قد لا يطابق تعريف المؤشر المنزّل سؤال الفريق.",
+      "قد يصلح الجمع بين المصدرين بحسب الغرض والقيود."
+    ],
+    "answer": "موثوقية الاستبيان أعلى لأنه صُمم للسؤال نفسه.",
+    "correctAnswer": 0,
+    "correctAnswerText": "موثوقية الاستبيان أعلى لأنه صُمم للسؤال نفسه.",
+    "misconceptionTrap": "تحويل «أنسب للسؤال» إلى «أكثر موثوقية».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nموثوقية الاستبيان أعلى لأنه صُمم للسؤال نفسه.\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولية قد تكون مناسبة جدًا لسؤال محدد «لكن موثوقيتها لا تكون عالية تلقائيًا؛ فهي تعتمد على جودة التصميم والتنفيذ» (ص 5).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) يوافق الكتاب: الأولية قد يتطلب جمعها وقتًا وجهدًا وتكلفة، والثانوية قد توفرها.\n• (ج) يوافق الكتاب: مؤشرات UN Data تُستخدم مع التحقق من مصدر المؤشر وتعريفه.\n• (د) يوافق الكتاب: يمكن الجمع بين النوعين بحسب الغرض والقيود.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5
+      ],
+      "primaryPage": 5,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لكن موثوقيتها لا تكون عالية تلقائيًا؛ فهي تعتمد على جودة التصميم والتنفيذ",
+        "page": 5
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-07",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 7,
+    "title": "رسم سينشر في تقرير عام",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-5-1-03",
+      "concept-5-3-03",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "تعد رسمًا يقارن نسبة التعليم في دولتين خلال خمس سنوات، وسيُنشر في تقرير عام. أي مصدر تختار؟",
+    "options": [
+      "طلب API لأحدث سنة فقط، بتعريف واحد للدولتين وترخيص يسمح بإعادة النشر",
+      "طلب API للسنوات الخمس، بتعريف واحد للدولتين وشروط لا تسمح بإعادة النشر",
+      "تنزيل يدوي للسنوات الخمس، بتعريفين مختلفين للدولتين وترخيص يسمح بإعادة النشر",
+      "تنزيل يدوي للسنوات الخمس، بتعريف واحد للدولتين وترخيص يسمح بإعادة النشر"
+    ],
+    "answer": "تنزيل يدوي للسنوات الخمس، بتعريف واحد للدولتين وترخيص يسمح بإعادة النشر",
+    "correctAnswer": 3,
+    "correctAnswerText": "تنزيل يدوي للسنوات الخمس، بتعريف واحد للدولتين وترخيص يسمح بإعادة النشر",
+    "misconceptionTrap": "تفضيل طريقة الوصول الأحدث على مناسبة البيانات وشروطها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتنزيل يدوي للسنوات الخمس، بتعريف واحد للدولتين وترخيص يسمح بإعادة النشر\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمقارنات الدولية تصح «إذا كانت التعريفات والفترات الزمنية مناسبة للسؤال» (ص 20)، والنشر يحتاج إلى ترخيص يسمح به. أما التنزيل أو API فطريقة وصول فقط، و«لا يلغي الوصول عبر API شروط الاستخدام أو الترخيص» (ص 21).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الحداثة لا تعوض السنوات الناقصة، والسؤال عن خمس سنوات.\n• (ب) يناسب السؤال، لكن الشروط تمنع الغرض، والوصول عبر API لا يلغيها.\n• (ج) الترخيص مناسب، لكن اختلاف التعريف يفسد المقارنة بين الدولتين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        20,
+        21
+      ],
+      "primaryPage": 20,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إذا كانت التعريفات والفترات الزمنية مناسبة للسؤال",
+        "page": 20
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-08",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 8,
+    "title": "جمع واحد وسؤالان",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-5-1-01",
+      "concept-5-1-02",
+      "concept-5-1-03",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد نادٍ أن يعرف سبب انقطاع أعضائه، وأن يقارن أعمارهم بأعمار سكان المدينة. يستطيع تنفيذ استبيان واحد فقط. ما الخطة الأنسب؟",
+    "options": [
+      "استبيان السكان عن أعمارهم، واستنتاج سبب الانقطاع من سجل الأعضاء",
+      "استبيان الأعضاء عن السبب، وإحصاء منشور للسكان تُفحص تعريفاته وترخيصه",
+      "استبيان الأعضاء عن السبب، وأول إحصاء مجاني للسكان دون الرجوع إلى شروطه",
+      "استبيان السكان عن سبب انقطاع الأعضاء، وإحصاء منشور لأعمار المدينة"
+    ],
+    "answer": "استبيان الأعضاء عن السبب، وإحصاء منشور للسكان تُفحص تعريفاته وترخيصه",
+    "correctAnswer": 1,
+    "correctAnswerText": "استبيان الأعضاء عن السبب، وإحصاء منشور للسكان تُفحص تعريفاته وترخيصه",
+    "misconceptionTrap": "جمع جديد لما هو متاح، وترك ما لا يمكن الحصول عليه إلا بالجمع.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nاستبيان الأعضاء عن السبب، وإحصاء منشور للسكان تُفحص تعريفاته وترخيصه\n\n**توضيح المعلومة وفهمها ببساطة:**\nالجمع الأولي «يمكن تصميم طريقة الجمع لتناسب السؤال» (ص 5) فيصلح لسبب الانقطاع، والثانوية توفر أعمار السكان بعد فحصها، و«يمكن الجمع بين النوعين بحسب الغرض والقيود» (ص 5).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أنفق الجمع الجديد على ما قد يتوفر جاهزًا، وترك السبب الذي لا يعرفه إلا الأعضاء.\n• (ج) نصف الخطة سليم، لكن المجانية لا تغني عن فحص الترخيص والمناسبة.\n• (د) المجتمع المسؤول خاطئ: السؤال عن أسباب الأعضاء لا عن رأي السكان فيهم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5
+      ],
+      "primaryPage": 5,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يمكن تصميم طريقة الجمع لتناسب السؤال",
+        "page": 5
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-09",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 9,
+    "title": "مباشرة من المصدر",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-5-1-02",
+      "concept-5-1-03",
+      "concept-5-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا جلب باحث إحصاءات منشورة عبر API الجهة التي نشرتها، صارت بيانات أولية له لأنه حصل عليها مباشرة من مصدرها.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "تظل بيانات ثانوية بالنسبة له؛ فالمباشرة المقصودة في الأولية هي مباشرة الجمع لغرض الدراسة، لا مباشرة الوصول إلى الناشر.",
+    "misconceptionTrap": "فهم كلمة «مباشرة» على أنها طريقة وصول لا طريقة جمع.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nالأولية «تُجمع مباشرة لغرض الدراسة الحالية» (ص 5)، أما API فتتيح «لبرنامج أن يطلب بيانات أو وظائف من برنامج أو خدمة أخرى» (ص 21)، أي بيانات موجودة قبل الطلب.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5,
+        21
+      ],
+      "primaryPage": 5,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تُجمع مباشرة لغرض الدراسة الحالية",
+        "page": 5
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-10",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 10,
+    "title": "ثلاثة استنتاجات متعجلة",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-5-1-03",
+      "concept-5-3-01",
+      "concept-5-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب زميلك عن جدول من موقع عام: «هو مجاني إذن هو مفتوح، وحديث النشر إذن هو مناسب لسؤالنا، وذكرت مصدره إذن هو موثوق». صحّح الاستنتاجات الثلاثة، واذكر بعد كل تصحيح ما يجب فحصه.",
+    "options": [],
+    "answer": "1) المجانية لا تكفي: البيانات تكون مفتوحة إذا وُجد ترخيص أو شروط واضحة تسمح بالوصول وإعادة الاستخدام وإعادة التوزيع، فيجب قراءة شروط الجدول.\n2) الحداثة لا تكفي: الجدول بيانات ثانوية جُمعت لغرض سابق، فقد يناسب السؤال أو لا يناسبه، ويجب فحص طريقة جمعه وتعريفاته ونقصه وتحيزاته والفترة التي يغطيها.\n3) ذكر المصدر لا يثبت وحده الموثوقية، بل يساعد الآخرين على العثور على البيانات ومراجعتها، فيجب تقييم جودة البيانات والمنهج تقييمًا مستقلًا.",
+    "modelAnswer": "1) المجانية لا تكفي: البيانات تكون مفتوحة إذا وُجد ترخيص أو شروط واضحة تسمح بالوصول وإعادة الاستخدام وإعادة التوزيع، فيجب قراءة شروط الجدول.\n2) الحداثة لا تكفي: الجدول بيانات ثانوية جُمعت لغرض سابق، فقد يناسب السؤال أو لا يناسبه، ويجب فحص طريقة جمعه وتعريفاته ونقصه وتحيزاته والفترة التي يغطيها.\n3) ذكر المصدر لا يثبت وحده الموثوقية، بل يساعد الآخرين على العثور على البيانات ومراجعتها، فيجب تقييم جودة البيانات والمنهج تقييمًا مستقلًا.",
+    "keyPoints": [
+      "الانفتاح يحدده الترخيص لا المجانية",
+      "حداثة بيانات ثانوية لا تعني مناسبتها للسؤال",
+      "فحص طريقة الجمع والتعريفات والنقص والتحيزات",
+      "ذكر المصدر يسمح بالمراجعة ولا يثبت الموثوقية"
+    ],
+    "misconceptionTrap": "جعل صفة واحدة (مجاني، حديث، منسوب) دليلًا على صفة أخرى لا علاقة لها بها.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالكتاب يفصل بين الصفات الثلاث: «الإتاحة العامة أو المجانية وحدها لا تجعل البيانات مفتوحة» (ص 20)، والثانوية «قد تناسب السؤال أو لا تناسبه» (ص 5)، و«لا يثبت ذكر المصدر وحده موثوقية البيانات» (ص 22).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5,
+        20,
+        22
+      ],
+      "primaryPage": 20,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الإتاحة العامة أو المجانية وحدها لا تجعل البيانات مفتوحة",
+        "page": 20
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-11",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 11,
+    "title": "حافلة ومشاة",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-1-04",
+      "concept-5-1-06",
+      "concept-5-1-08",
+      "concept-5-2-01"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "مدرسة فيها 700 طالب يأتون بالحافلة و300 سيرًا. سأل فريق 100 طالب عند موقف الحافلة، فكان منهم 90 من راكبي الحافلة و10 من المشاة. متوسط الرحلة 40 دقيقة للراكبين و10 دقائق للمشاة، في العينة وفي المدرسة. ما متوسط المدرسة، وأين يُعالج سبب الفرق بينه وبين متوسط العينة؟",
+    "options": [
+      "37 دقيقة، ويُعالج في تنظيف الردود",
+      "25 دقيقة، ويُعالج في اختيار العينة",
+      "31 دقيقة، ويُعالج في اختيار العينة",
+      "31 دقيقة، ويُعالج في تنظيف الردود"
+    ],
+    "answer": "31 دقيقة، ويُعالج في اختيار العينة",
+    "correctAnswer": 2,
+    "correctAnswerText": "31 دقيقة، ويُعالج في اختيار العينة",
+    "misconceptionTrap": "اعتبار متوسط العينة متوسط المدرسة، ثم البحث عن الخلل داخل الجدول.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n31 دقيقة، ويُعالج في اختيار العينة\n\n**توضيح المعلومة وفهمها ببساطة:**\n(700 × 40 + 300 × 10) ÷ 1000 = 31، ومتوسط العينة 37. جعل المكان راكبي الحافلة أكثر احتمالًا للتمثيل، و«يمكن تقليل تحيز المعاينة بتحسين إطار المعاينة وطريقة اختيار المشاركين وتوقيت الوصول إليهم» (ص 7).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) 37 هو متوسط العينة المنحازة: (90 × 40 + 10 × 10) ÷ 100، والردود نفسها سليمة.\n• (ب) 25 متوسط الرقمين 40 و10 دون مراعاة أن الراكبين 700 والمشاة 300.\n• (د) الرقم صحيح، لكن لا قيمة مفقودة أو خاطئة ليصلحها التنظيف.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7
+      ],
+      "primaryPage": 7,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يمكن تقليل تحيز المعاينة بتحسين إطار المعاينة وطريقة اختيار المشاركين وتوقيت الوصول إليهم",
+        "page": 7
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-12",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 12,
+    "title": "يوم من 48 ساعة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-04",
+      "concept-5-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "في استطلاع على الويب شارك فيه من رغب، كانت ساعات الشاشة اليومية: 2، 3، 4، 3، 48. ثبت أن 48 خطأ إدخال لا يمكن معرفة صوابه، فحُذف سجله. ما المتوسط، وما الحكم على تمثيله لكل الطلاب؟",
+    "options": [
+      "3 ساعات، ويمثل كل الطلاب بعد حذف القيمة الخاطئة",
+      "2.4 ساعة، ويبقى تمثيله لكل الطلاب موضع شك",
+      "3 ساعات، ويبقى تمثيله لكل الطلاب موضع شك",
+      "12 ساعة، ويبقى تمثيله لكل الطلاب موضع شك"
+    ],
+    "answer": "3 ساعات، ويبقى تمثيله لكل الطلاب موضع شك",
+    "correctAnswer": 2,
+    "correctAnswerText": "3 ساعات، ويبقى تمثيله لكل الطلاب موضع شك",
+    "misconceptionTrap": "الظن أن إصلاح قيمة خاطئة يصلح طريقة اختيار المشاركين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 ساعات، ويبقى تمثيله لكل الطلاب موضع شك\n\n**توضيح المعلومة وفهمها ببساطة:**\n(2 + 3 + 4 + 3) ÷ 4 = 3. والخطأ الثابت يُعالج هكذا: «صحّح القيمة أو احذفها» (ص 13). أما المشاركة بالرغبة فتسبب تحيز الاختيار الذاتي: «تحيز ناتج عن استجابة من يرغبون في الاستجابة فقط» (ص 7).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الحساب صحيح، لكن الحذف عالج خطأ الإدخال ولم يعالج اقتصار المشاركة على من رغب.\n• (ب) قسم المجموع 12 على 5 مع أن السجل الخامس حُذف.\n• (د) أبقى 48 في الحساب (60 ÷ 5) مع أن خطأها ثابت، والقاعدة هنا التصحيح أو الحذف.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7,
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "صحّح القيمة أو احذفها",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-13",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 13,
+    "title": "استطلاع أمام المحطة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-01",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "أُجري استطلاع أمام محطة بعد ظهر أيام الأسبوع. في الجدول 200 رد، منها 6 ردود بلا عمر وردّان متطابقان. أي العبارات صحيحة؟\n(1) ملء خانات العمر يعيد تمثيل الموظفين الذين استبعدهم التوقيت.\n(2) قد يكون الردّان المتطابقان من شخصين مختلفين فلا يُحذف أحدهما قبل التحقق.\n(3) تغيير أوقات الاستطلاع يعالج سببًا لا يصل إليه التنظيف.\n(4) تحسين صياغة الأسئلة يقلل التحيز الذي سببه التوقيت.",
+    "options": [
+      "2 و3 فقط",
+      "1 و2 فقط",
+      "3 و4 فقط",
+      "2 و3 و4"
+    ],
+    "answer": "2 و3 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و3 فقط",
+    "misconceptionTrap": "وصف علاج واحد لمشكلات تنشأ في مراحل مختلفة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالكتاب يفصل الصياغة عن المعاينة: «وهما مشكلتان مختلفتان عن تحيز المعاينة» (ص 7). والمتطابقان لا يُحذف أحدهما فورًا؛ «فقد تمثل السجلات المتشابهة أحداثًا حقيقية منفصلة» (ص 13).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) خانة العمر تخص من شارك، وملؤها لا يضيف رأي من لم يُسأل. والعبارة 3 صحيحة.\n• (ج) الصياغة تقلل أخطاء القياس وتحيز الاستجابة، لا التحيز الناتج عن التوقيت. والعبارة 2 صحيحة.\n• (د) العبارة 4 وضعت علاج طريقة الإجابة مكان علاج طريقة الاختيار.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7,
+        13
+      ],
+      "primaryPage": 7,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وهما مشكلتان مختلفتان عن تحيز المعاينة",
+        "page": 7
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-14",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 14,
+    "title": "قرعة من كشف قديم",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-05",
+      "concept-5-1-07",
+      "concept-5-2-02"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "اختار فريق 40 طالبًا بالقرعة من كشف قديم لا يضم الطلاب الجدد، ثم وجد بعض الأعمار مخزنة نصًا مثل \"١٦\". أي العبارات صحيحة؟\n(1) القرعة أعطت كل طالب في المدرسة فرصة متساوية.\n(2) سلامة القرعة لا تعالج غياب الجدد عن إطار المعاينة.\n(3) تحويل \"١٦\" إلى رقم يجعل العينة أكثر تمثيلًا للمدرسة.\n(4) تحديث الكشف قبل القرعة إصلاح في مرحلة الجمع لا التنظيف.",
+    "options": [
+      "1 و4 فقط",
+      "2 و3 فقط",
+      "2 و4 فقط",
+      "1 و2 و4"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 2,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "النظر إلى عشوائية السحب ونسيان القائمة التي سُحب منها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعشوائية البسيطة «تحتاج إلى إطار مناسب يمكن الاختيار منه عشوائيًا» (ص 6)، والكشف القديم إطار ناقص. أما الخطوة الثانية فأثرها «تحويل الأرقام المخزنة كنصوص إلى قيم رقمية يمكن استخدامها في الحسابات» (ص 13) فقط.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الفرصة المتساوية كانت لأسماء الكشف وحدها، والجدد فرصتهم صفر.\n• (ب) تحويل النوع يسمح بالحساب ولا يغير من اختيروا. والعبارة 4 صحيحة.\n• (د) العبارة 1 تناقض العبارة 2: من ليس في الإطار لا فرصة له.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        6,
+        13
+      ],
+      "primaryPage": 6,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تحتاج إلى إطار مناسب يمكن الاختيار منه عشوائيًا",
+        "page": 6
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-15",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 15,
+    "title": "نظيفة وما زالت مضللة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-01"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد تبقى نتائج عينة متحيزة مضللة بعد إصلاح كل خطأ في جدولها.\nالعبارة الثانية: قد يغير التعويض البسيط بالمتوسط توزيع البيانات.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "اعتبار الثانية سببًا لأنها صحيحة وتتحدث هي أيضًا عن نتيجة مضللة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن سبب الأولى هو الاختيار لا التعويض: «فالعينة غير المتوازنة تعطي استنتاجًا واثقًا لكنه خاطئ» (ص 7). أما أثر التعويض فمشكلة في معالجة القيم المفقودة، وقد لا يكون في الجدول تعويض أصلًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7
+      ],
+      "primaryPage": 7,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "فالعينة غير المتوازنة تعطي استنتاجًا واثقًا لكنه خاطئ",
+        "page": 7
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-16",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 16,
+    "title": "العشوائية وحدها",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-5-1-07",
+      "concept-5-2-03",
+      "concept-5-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: إذا اختيرت العينة عشوائيًا صح تعميم نتيجتها دون فحص الفقد وأخطاء القياس.\nالعبارة الثانية: قد يقلل الاختيار العشوائي السليم بعض أنواع تحيز الاختيار.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "correctAnswer": 3,
+    "correctAnswerText": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "misconceptionTrap": "تحويل «قد يدعم التعميم» إلى «يكفي للتعميم».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى خاطئة، والثانية صحيحة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالثانية نص الكتاب، والأولى تسقط شروطه: العشوائية قد تدعم التعميم «مع مراعاة حجم العينة وإطار المعاينة وعدم الاستجابة وأخطاء القياس» (ص 6).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        6
+      ],
+      "primaryPage": 6,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "مع مراعاة حجم العينة وإطار المعاينة وعدم الاستجابة وأخطاء القياس",
+        "page": 6
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-17",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 17,
+    "title": "ثلاث حالات لسؤال المذاكرة",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "في استبيان عن ساعات المذاكرة: (أ) طالب يذاكر 3 ساعات وكتب 6 ليبدو مجتهدًا، (ب) طالب أراد كتابة 6 فسجّل الجهاز 66، (ج) لم يفتح الاستبيان إلا محبو المذاكرة. ما الوصف الأدق لكل حالة بالترتيب؟",
+    "options": [
+      "تحيز الاستجابة، ثم قيمة غير طبيعية، ثم تحيز الاختيار الذاتي",
+      "تحيز الاختيار الذاتي، ثم قيمة غير طبيعية، ثم تحيز الاستجابة",
+      "قيمة غير طبيعية، ثم تحيز الاستجابة، ثم تحيز الاختيار الذاتي",
+      "تحيز الاستجابة، ثم قيمة شاذة حقيقية، ثم تحيز الاختيار الذاتي"
+    ],
+    "answer": "تحيز الاستجابة، ثم قيمة غير طبيعية، ثم تحيز الاختيار الذاتي",
+    "correctAnswer": 0,
+    "correctAnswerText": "تحيز الاستجابة، ثم قيمة غير طبيعية، ثم تحيز الاختيار الذاتي",
+    "misconceptionTrap": "وضع كل رقم غير صحيح تحت اسم واحد دون السؤال: من أين جاء الخطأ؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتحيز الاستجابة، ثم قيمة غير طبيعية، ثم تحيز الاختيار الذاتي\n\n**توضيح المعلومة وفهمها ببساطة:**\nتحيز الاستجابة سببه «اختيار المستجيبين إجابات تبدو مرغوبة بدلًا من استجابة دقيقة» (ص 7)، والقيمة غير الطبيعية «قيمة شاذة ناتجة عن خطأ» (ص 13)، والاختيار الذاتي أن يستجيب من يرغب فقط.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) بدّل بين التحيزين: (أ) خلل في الإجابة، و(ج) خلل فيمن شارك.\n• (ج) الرقم 6 ليس بعيدًا ولا خطأ إدخال بل إجابة مرغوبة، أما 66 فخطأ إدخال.\n• (د) القيمة 66 بعيدة، لكن سببها خطأ معروف، فهي غير طبيعية لا حقيقية نادرة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7,
+        13
+      ],
+      "primaryPage": 7,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "اختيار المستجيبين إجابات تبدو مرغوبة بدلًا من استجابة دقيقة",
+        "page": 7
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-18",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 18,
+    "title": "متشابهة لكنها ليست مكررة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-5-1-05",
+      "concept-5-1-08",
+      "concept-5-2-01"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "قد يفسد حذف السجلات المتشابهة دون تحقق تمثيل عينة طبقية اختيرت بطريقة سليمة.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "اعتبار إزالة المتشابه تنظيفًا آمنًا دائمًا لا يمس تمثيل الفئات.",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nقد يكون السجلان لشخصين مختلفين من طبقة واحدة، فيقل تمثيلها إذا حُذف أحدهما؛ «فقد تمثل السجلات المتشابهة أحداثًا حقيقية منفصلة» (ص 13).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "فقد تمثل السجلات المتشابهة أحداثًا حقيقية منفصلة",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-19",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 19,
+    "title": "فاتورة كبيرة يوم السبت",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "يقيس مركز تسوق متوسط إنفاق جميع عملائه باستطلاع زوار السبت فقط. في الردود مبلغ كبير جدًا، وأثبتت الفاتورة أنه صحيح. ما القرار الأنسب؟",
+    "options": [
+      "حذف المبلغ، وتوزيع الاستطلاع على أيام أخرى",
+      "إبقاء المبلغ، وتوضيح صياغة سؤال الإنفاق",
+      "إبقاء المبلغ، وتوزيع الاستطلاع على أيام أخرى",
+      "تعويض المبلغ بالوسيط، وزيادة عدد زوار السبت"
+    ],
+    "answer": "إبقاء المبلغ، وتوزيع الاستطلاع على أيام أخرى",
+    "correctAnswer": 2,
+    "correctAnswerText": "إبقاء المبلغ، وتوزيع الاستطلاع على أيام أخرى",
+    "misconceptionTrap": "علاج التحيز بحذف قيمة، أو علاج التوقيت بصياغة السؤال.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nإبقاء المبلغ، وتوزيع الاستطلاع على أيام أخرى\n\n**توضيح المعلومة وفهمها ببساطة:**\n«إذا كانت القيمة صحيحة، فلا تحذفها لمجرد أنها بعيدة عن الباقي» (ص 13)، وقصر الاستطلاع على يوم واحد «تحيز في التغطية أو الاختيار بسبب قصر وقت الاستطلاع أو مكانه على فئات معينة» (ص 7)، فعلاجه توقيت أوسع.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) عالج التوقيت، لكنه حذف قيمة صحيحة لمجرد بعدها عن الباقي.\n• (ب) تعامل مع القيمة بشكل سليم، لكن الصياغة لا تُدخل زوار الأيام الأخرى.\n• (د) المبلغ ليس مفقودًا، وزيادة زوار اليوم نفسه تبقي الباقين مستبعدين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7,
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إذا كانت القيمة صحيحة، فلا تحذفها لمجرد أنها بعيدة عن الباقي",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-20",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 20,
+    "title": "تقرير بثلاثة أخطاء",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-5-1-04",
+      "concept-5-1-06",
+      "concept-5-2-02",
+      "concept-5-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "جاء في تقرير: «سألنا المارة أمام المحطة ظهر الثلاثاء، ثم حذفنا أعلى عشر قيم لأنها بعيدة، ثم طبقنا التوحيد القياسي، فأصبحت النتيجة تمثل كل سكان المدينة». حدد خطأ كل خطوة من الخطوات الثلاث، وبيّن لماذا لا تعالج الخطوتان الأخيرتان الخطوة الأولى.",
+    "options": [],
+    "answer": "1) الاختيار: قصر الاستطلاع على وقت ومكان واحد يسبب تحيز الوقت/ الموقع ويستبعد فئات مثل الموظفين والطلاب. الإصلاح: أوقات وأماكن أوسع وإطار أفضل.\n2) الحذف: البعد عن الباقي لا يكفي؛ يجب التحقق من مصدر كل قيمة، فيُصحح الخطأ أو يُحذف، ولا تُحذف القيمة الصحيحة لمجرد بعدها.\n3) التوحيد القياسي: يغير المقياس ليصبح المتوسط 0 والانحراف المعياري 1، ولا يعني ذلك تمثيل السكان.\nالخطوتان الأخيرتان تعملان على قيم من سُئلوا فقط، فلا تضيفان أحدًا ممن استُبعدوا.",
+    "modelAnswer": "1) الاختيار: قصر الاستطلاع على وقت ومكان واحد يسبب تحيز الوقت/ الموقع ويستبعد فئات مثل الموظفين والطلاب. الإصلاح: أوقات وأماكن أوسع وإطار أفضل.\n2) الحذف: البعد عن الباقي لا يكفي؛ يجب التحقق من مصدر كل قيمة، فيُصحح الخطأ أو يُحذف، ولا تُحذف القيمة الصحيحة لمجرد بعدها.\n3) التوحيد القياسي: يغير المقياس ليصبح المتوسط 0 والانحراف المعياري 1، ولا يعني ذلك تمثيل السكان.\nالخطوتان الأخيرتان تعملان على قيم من سُئلوا فقط، فلا تضيفان أحدًا ممن استُبعدوا.",
+    "keyPoints": [
+      "تحيز الوقت/ الموقع واستبعاد فئات",
+      "التحقق من سبب القيمة البعيدة قبل حذفها",
+      "التوحيد القياسي يغير المقياس لا التمثيل",
+      "معالجة القيم لا تضيف من لم يُسألوا"
+    ],
+    "misconceptionTrap": "الظن أن كثرة خطوات المعالجة ترفع تمثيل العينة.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالمحطة ظهر أيام الأسبوع مثال الكتاب «مما يستبعد الموظفين والطلاب» (ص 7)، والقيم الشاذة «ليست أخطاء بالضرورة» (ص 13)، والتوحيد القياسي «تحويل البيانات إلى صيغة متوسطها 0 وانحرافها المعياري 1» (ص 14).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7,
+        13,
+        14
+      ],
+      "primaryPage": 7,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "مما يستبعد الموظفين والطلاب",
+        "page": 7
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-21",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 21,
+    "title": "ثلاثة سجلات من خدمة طقس",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-2-02",
+      "concept-5-2-03",
+      "concept-5-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "أعادت خدمة طقس هذه الاستجابة:\n[{\"city\":\"س\", \"date\":\"2026/4/1\", \"temp\":\"31\"},\n {\"city\":\"ص\", \"date\":\"2026-04-01\", \"temp\":33},\n {\"city\":\"ص\", \"date\":\"01 Apr 2026\", \"temp\":\"\"}]\nتريد متوسط الحرارة لكل تاريخ. ما الذي يحتاج إليه الجدول؟",
+    "options": [
+      "تحويل \"31\" إلى رقم، وتحجيم الحرارة، ومعالجة القيمة المفقودة",
+      "تحويل \"31\" إلى رقم، وتوحيد التاريخ، وتوحيد كتابة أسماء المدن",
+      "تحويل التاريخ إلى رقم، وتوحيد صيغة الحرارة، ومعالجة القيمة المفقودة",
+      "تحويل \"31\" إلى رقم، وتوحيد التاريخ، ومعالجة القيمة المفقودة"
+    ],
+    "answer": "تحويل \"31\" إلى رقم، وتوحيد التاريخ، ومعالجة القيمة المفقودة",
+    "correctAnswer": 3,
+    "correctAnswerText": "تحويل \"31\" إلى رقم، وتوحيد التاريخ، ومعالجة القيمة المفقودة",
+    "misconceptionTrap": "خلط تغيير النوع بتوحيد الصيغة، والظن أن JSON تعني بيانات جاهزة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتحويل \"31\" إلى رقم، وتوحيد التاريخ، ومعالجة القيمة المفقودة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالقيمة \"31\" نص رقمي، والتواريخ ثلاث صيغ ليوم واحد، والخانة الأخيرة فارغة. «يجب الفصل بين تغيير نوع البيانات، مثل تحويل نص رقمي إلى رقم، وبين توحيد الصيغ أو الترميز» (ص 13).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التحجيم ليس مطلوبًا لحساب متوسط، وتُركت التواريخ الثلاثة كأنها أيام مختلفة.\n• (ب) أسماء المدن مكتوبة بطريقة واحدة أصلًا، والقيمة الفارغة تُركت دون معالجة.\n• (ج) عكس العلاجين: التاريخ يحتاج إلى توحيد صيغة، و\"31\" تحتاج إلى تغيير نوع.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يجب الفصل بين تغيير نوع البيانات، مثل تحويل نص رقمي إلى رقم، وبين توحيد الصيغ أو الترميز",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-22",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 22,
+    "title": "متوسط قبل التحويل وبعده",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-2-02",
+      "concept-5-2-03",
+      "concept-5-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "أعادت API خمسة سجلات للمبيعات: 12، \"15\"، 9، \"24\"، وسجلًا خانته فارغة. الأداة المستخدمة تتجاهل النصوص والخانات الفارغة عند حساب المتوسط. ما المتوسط الذي تعطيه الآن، وما المتوسط بعد تحويل النصوص إلى أرقام وحذف السجل الفارغ؟",
+    "options": [
+      "10.5 ثم 12",
+      "10.5 ثم 15",
+      "4.2 ثم 15",
+      "10.5 ثم 19.5"
+    ],
+    "answer": "10.5 ثم 15",
+    "correctAnswer": 1,
+    "correctAnswerText": "10.5 ثم 15",
+    "misconceptionTrap": "قسمة المجموع على عدد السجلات الواصلة لا على عدد القيم الداخلة في الحساب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n10.5 ثم 15\n\n**توضيح المعلومة وفهمها ببساطة:**\nالآن: (12 + 9) ÷ 2 = 10.5. وبعد التحويل والحذف: (12 + 15 + 9 + 24) ÷ 4 = 15. و«إذا خُزنت الأرقام كنصوص، فقد تفشل بعض الحسابات أو تتعامل الأداة معها بوصفها نصوصًا» (ص 13).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) قسم المجموع 60 على 5، فعدّ السجل المحذوف.\n• (ج) قسم 21 على 5 في الحساب الأول، مع أن الأداة لا تعدّ النصوص والخانة الفارغة.\n• (د) حسب متوسط القيمتين المحوّلتين وحدهما (39 ÷ 2) وترك 12 و9.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إذا خُزنت الأرقام كنصوص، فقد تفشل بعض الحسابات أو تتعامل الأداة معها بوصفها نصوصًا",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-23",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 23,
+    "title": "طلب أُرسل مرتين",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-2-01",
+      "concept-5-3-03",
+      "concept-5-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "أعاد برنامج إرسال طلب إلى نقطة النهاية بعد انقطاع، فتكرر جزء من النتيجة. رقم الفاتورة لا تحمله عمليتان. وصلت السجلات:\nفاتورة 101: 50 جنيهًا\nفاتورة 102: 70 جنيهًا\nفاتورة 102: 70 جنيهًا\nفاتورة 103: 70 جنيهًا\nفاتورة 104: 50 جنيهًا\nما إجمالي المبيعات الصحيح؟",
+    "options": [
+      "310 جنيهات",
+      "120 جنيهًا",
+      "170 جنيهًا",
+      "240 جنيهًا"
+    ],
+    "answer": "240 جنيهًا",
+    "correctAnswer": 3,
+    "correctAnswerText": "240 جنيهًا",
+    "misconceptionTrap": "الحكم بالتكرار من تساوي المبلغ لا من كونه الحدث نفسه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n240 جنيهًا\n\n**توضيح المعلومة وفهمها ببساطة:**\nالفاتورة 102 وحدها تكرار مؤكد: 50 + 70 + 70 + 50 = 240. ولا يُحذف السجل «إلا بعد التأكد أنه تكرار غير مقصود لنفس الملاحظة أو الحدث» (ص 13).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) جمع السجلات الخمسة كما وصلت، فحسب الفاتورة 102 مرتين.\n• (ب) عدّ كل مبلغ متساوٍ تكرارًا، مع أن 101 و104، و102 و103، عمليات منفصلة.\n• (ج) حذف سجلي الفاتورة 102 معًا، والمطلوب إبقاء واحد منهما.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إلا بعد التأكد أنه تكرار غير مقصود لنفس الملاحظة أو الحدث",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-24",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 24,
+    "title": "أيهما أبعد عن المعتاد؟",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-2-02",
+      "concept-5-2-04",
+      "concept-5-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "وصل من خدمة الطقس: {\"temp\":26, \"humidity\":\"62\"}. متوسط الحرارة في البيانات 20 وانحرافها المعياري 4، ومتوسط الرطوبة 50 وانحرافها المعياري 10. بعد تجهيز القيمتين، أيهما أبعد عن متوسط متغيرها بوحدات الانحراف المعياري؟",
+    "options": [
+      "الحرارة: 1.5 مقابل 1.2",
+      "الرطوبة: 12 مقابل 6",
+      "الحرارة: 1.3 مقابل 1.24",
+      "الحرارة: 6.5 مقابل 6.2"
+    ],
+    "answer": "الحرارة: 1.5 مقابل 1.2",
+    "correctAnswer": 0,
+    "correctAnswerText": "الحرارة: 1.5 مقابل 1.2",
+    "misconceptionTrap": "تنفيذ خطوة واحدة من خطوتي التوحيد القياسي.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالحرارة: 1.5 مقابل 1.2\n\n**توضيح المعلومة وفهمها ببساطة:**\nتُحوّل \"62\" إلى رقم، ثم: (26 − 20) ÷ 4 = 1.5 و(62 − 50) ÷ 10 = 1.2. فالكتاب: «يطرح التوحيد القياسي المتوسط من كل قيمة ثم يقسم على الانحراف المعياري» (ص 14).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) توقف عند الفرق عن المتوسط ولم يقسم على الانحراف المعياري.\n• (ج) قسم القيمة على المتوسط (26 ÷ 20 و62 ÷ 50) بدل طرحه ثم القسمة على الانحراف.\n• (د) قسم القيمة على الانحراف المعياري دون أن يطرح المتوسط أولًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        14
+      ],
+      "primaryPage": 14,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يطرح التوحيد القياسي المتوسط من كل قيمة ثم يقسم على الانحراف المعياري",
+        "page": 14
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-25",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 25,
+    "title": "من الشروط إلى المتوسط الشهري",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-5-2-08",
+      "concept-5-3-04",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "يعد برنامج متوسطًا شهريًا من قراءات يومية تأتي عبر API، وبعض القراءات مخزنة نصوصًا. رتّب الخطوات:\n(1) التأكد من أن الاستجابة بيانات وليست رسالة خطأ\n(2) إرسال الطلب إلى نقطة النهاية\n(3) تحويل القراءات النصية إلى أرقام\n(4) قراءة حدود الطلبات وشروط الاستخدام\n(5) حساب متوسط كل شهر",
+    "options": [
+      "2 ← 4 ← 1 ← 3 ← 5",
+      "4 ← 2 ← 3 ← 1 ← 5",
+      "4 ← 2 ← 1 ← 5 ← 3",
+      "4 ← 2 ← 1 ← 3 ← 5"
+    ],
+    "answer": "4 ← 2 ← 1 ← 3 ← 5",
+    "correctAnswer": 3,
+    "correctAnswerText": "4 ← 2 ← 1 ← 3 ← 5",
+    "misconceptionTrap": "اعتبار وصول الاستجابة نهاية الفحص، أو تأجيل الشروط إلى ما بعد الجلب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n4 ← 2 ← 1 ← 3 ← 5\n\n**توضيح المعلومة وفهمها ببساطة:**\n«يجب قراءة الشروط الخاصة بالمجموعة قبل الاستخدام» (ص 22)، والاستجابة «قد تحتوي على بيانات أو رسالة خطأ» (ص 21)، ثم «تُفحص الأنواع والصيغ قبل التحليل بحسب الأداة» (ص 13).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أرسل الطلب قبل معرفة حدوده وشروطه، والشروط تُقرأ قبل الاستخدام.\n• (ب) حوّل قراءات من استجابة لم يتأكد أنها بيانات؛ فقد تكون رسالة خطأ.\n• (ج) جمّع القراءات وهي نصوص، فقد يفشل الحساب أو تُعامل نصوصًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13,
+        21,
+        22
+      ],
+      "primaryPage": 22,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يجب قراءة الشروط الخاصة بالمجموعة قبل الاستخدام",
+        "page": 22
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-26",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 26,
+    "title": "JSON وفحص الأنواع",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-5-2-02",
+      "concept-5-3-03",
+      "concept-5-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: استلام البيانات بصيغة JSON لا يغني عن فحص أنواع قيمها قبل الحساب.\nالعبارة الثانية: تلتزم كل واجهات برمجة التطبيقات بإعادة البيانات بصيغة JSON.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "correctAnswer": 2,
+    "correctAnswerText": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "misconceptionTrap": "تحويل «شائعة» إلى «ملزمة لكل خدمة».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى صحيحة، والثانية خاطئة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى صحيحة لأن الأرقام قد تصل نصوصًا أيًا كانت الصيغة. والثانية خاطئة: JSON شائعة «لكنها ليست الصيغة الوحيدة التي قد تستخدمها API» (ص 21).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        21
+      ],
+      "primaryPage": 21,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لكنها ليست الصيغة الوحيدة التي قد تستخدمها API",
+        "page": 21
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-27",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 27,
+    "title": "مبيعات يومية من خدمة عامة",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-5-2-01",
+      "concept-5-2-08",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "استقبل برنامج مبيعات يومية عبر API، ويريد الفريق نشر اتجاهها الشهري. جميع التصرفات التالية توافق الكتاب ما عدا:",
+    "options": [
+      "التعامل مع الاستجابة بحسب حالتها قبل استخراج المبيعات منها.",
+      "نشر النسخة المنظفة دون مراجعة الشروط لأنها لم تعد البيانات الأصلية.",
+      "تجميع المبيعات اليومية حسب الشهر قبل رسم الاتجاه المطلوب.",
+      "إبقاء يوم مبيعاته ضخمة بعد التأكد من أن الرقم صحيح."
+    ],
+    "answer": "نشر النسخة المنظفة دون مراجعة الشروط لأنها لم تعد البيانات الأصلية.",
+    "correctAnswer": 1,
+    "correctAnswerText": "نشر النسخة المنظفة دون مراجعة الشروط لأنها لم تعد البيانات الأصلية.",
+    "misconceptionTrap": "الظن أن التنظيف يُخرج البيانات من ترخيصها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nنشر النسخة المنظفة دون مراجعة الشروط لأنها لم تعد البيانات الأصلية.\n\n**توضيح المعلومة وفهمها ببساطة:**\nللبيانات شروط تحدد ما يسمح به عند «إعادة استخدامها وإعادة توزيعها» (ص 22)، والتنظيف إعادة استخدام لا تلغيها، و«تحقق من نطاق إعادة الاستخدام المسموح» (ص 21).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يوافق الكتاب: يقرأ البرنامج الاستجابة ثم يستخدم البيانات أو يتعامل مع الخطأ بحسب الحالة.\n• (ج) يوافق الكتاب: رؤية اتجاهات المبيعات الشهرية تحتاج إلى تجميع البيانات اليومية حسب الشهر.\n• (د) يوافق الكتاب: القيمة الصحيحة لا تُحذف لمجرد أنها بعيدة عن الباقي.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        21,
+        22
+      ],
+      "primaryPage": 22,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إعادة استخدامها وإعادة توزيعها",
+        "page": 22
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-28",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 28,
+    "title": "قراءة تساوي 999",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-2-02",
+      "concept-5-2-04",
+      "concept-5-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "أعادت API درجات حرارة: 18، 24، \"30\"، 999. أي العبارات صحيحة؟\n(1) وصول 999 ضمن استجابة فيها بيانات يثبت أنها قراءة صحيحة.\n(2) إذا حُوّل \"30\" ثم حُجّم العمود بطريقة Min–Max كما هو، صارت 999 مقابلة للقيمة 1.\n(3) يلزم تحجيم العمود قبل حساب متوسط الحرارة.\n(4) قد يكون للرقم 999 معنى خاص في تعريف المتغير لدى الخدمة.",
+    "options": [
+      "2 و4 فقط",
+      "1 و2 فقط",
+      "3 و4 فقط",
+      "2 و3 و4"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "التحجيم قبل التحقق من القيمة التي ستصبح حدًا للنطاق.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nMin–Max يحوّل العمود إلى 0–1 «باستخدام حديه في البيانات» (ص 14)، والحد الأكبر هنا 999 فيقابل 1. والقيمة الغريبة «قد تكون خطأً أو وحدة مختلفة أو رمزًا ذا معنى» (ص 13)، فالتحقق منها يسبق التحجيم.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الاستجابة تنقل القيمة ولا تتحقق من صحتها. والعبارة 4 صحيحة.\n• (ج) التحجيم ليس مطلوبًا لكل تحليل، والمتوسط يُحسب دونه. والعبارة 2 صحيحة.\n• (د) العبارة 3 جعلت التحجيم شرطًا لحساب متوسط متغير واحد.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13,
+        14
+      ],
+      "primaryPage": 14,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "باستخدام حديه في البيانات",
+        "page": 14
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-29",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 29,
+    "title": "خوارزمية حساسة وخدمة لها سياسة حفظ",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-5-2-02",
+      "concept-5-3-03",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "جُلب عبر API عمودان: الدخل (0 إلى 100000) والعمر (0 إلى 100)، والخوارزمية المختارة حساسة للمقياس. وتمنع شروط الخدمة الاحتفاظ بأي نسخة، أصلية أو معدلة، أكثر من يوم. ما القرار الأنسب؟",
+    "options": [
+      "ترك العمودين كما هما، وحذف النسخ المحفوظة خلال يوم",
+      "تحجيم العمودين معًا، والاحتفاظ بالنسخة المحجّمة وحدها",
+      "استبعاد عمود الدخل، وحذف النسخ المحفوظة خلال يوم",
+      "تحجيم العمودين معًا، وحذف النسخ المحفوظة خلال يوم"
+    ],
+    "answer": "تحجيم العمودين معًا، وحذف النسخ المحفوظة خلال يوم",
+    "correctAnswer": 3,
+    "correctAnswerText": "تحجيم العمودين معًا، وحذف النسخ المحفوظة خلال يوم",
+    "misconceptionTrap": "إتقان التحضير مع نسيان أن البيانات ما زالت خاضعة لشروط مصدرها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتحجيم العمودين معًا، وحذف النسخ المحفوظة خلال يوم\n\n**توضيح المعلومة وفهمها ببساطة:**\nفي الخوارزمية الحساسة «قد يكون للمتغير ذي النطاق الأكبر تأثير أكبر لمجرد مقياسه» (ص 14)، فيُستخدم التحجيم. وتبقى قاعدة API: «اتبع حدود الطلبات وسياسات الحفظ والنشر» (ص 21).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) التزم بالشروط، لكن الدخل قد يسيطر على الخوارزمية بسبب نطاقه.\n• (ب) حل مشكلة المقياس، لكن الشروط تشمل النسخة المعدلة أيضًا.\n• (ج) أضاع متغيرًا كاملًا لمجرد كبر نطاقه، والتحجيم يعالج ذلك.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        14,
+        21
+      ],
+      "primaryPage": 14,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قد يكون للمتغير ذي النطاق الأكبر تأثير أكبر لمجرد مقياسه",
+        "page": 14
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-30",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 30,
+    "title": "خطة برنامج تحتاج إلى مراجعة",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-5-2-01",
+      "concept-5-2-03",
+      "concept-5-2-04",
+      "concept-5-3-03",
+      "concept-5-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب مبرمج خطته: «(1) نرسل ما نشاء من الطلبات لأن البيانات مفتوحة. (2) نستخدم كل استجابة تصل فورًا. (3) نملأ عمودًا معظمه فارغ بالمتوسط. (4) نكتب رابط المصدر فنستوفي الشروط». حدد الخطأ في كل خطوة، واكتب بديلها في جملة واحدة.",
+    "options": [],
+    "answer": "(1) الانفتاح لا يلغي حدود الخدمة؛ البديل: قراءة حدود الطلبات وشروط الاستخدام والعمل ضمنها.\n(2) الاستجابة قد تكون رسالة خطأ أو قيمًا بأنواع غير مناسبة؛ البديل: التحقق من حالتها ثم فحص الأنواع والصيغ.\n(3) التعويض بالمتوسط مع فقد كبير قد يغير التوزيع ويقلل التباين؛ البديل: فهم سبب الفقد ونمطه، ثم اختيار الحذف أو التعويض أو العلامة وفحص الأثر.\n(4) الرابط جزء من الإسناد وليس الترخيص؛ البديل: الالتزام بالترخيص والإسناد بالطريقة المطلوبة، مثل الجهة الناشرة واسم المجموعة والتاريخ والرابط.",
+    "modelAnswer": "(1) الانفتاح لا يلغي حدود الخدمة؛ البديل: قراءة حدود الطلبات وشروط الاستخدام والعمل ضمنها.\n(2) الاستجابة قد تكون رسالة خطأ أو قيمًا بأنواع غير مناسبة؛ البديل: التحقق من حالتها ثم فحص الأنواع والصيغ.\n(3) التعويض بالمتوسط مع فقد كبير قد يغير التوزيع ويقلل التباين؛ البديل: فهم سبب الفقد ونمطه، ثم اختيار الحذف أو التعويض أو العلامة وفحص الأثر.\n(4) الرابط جزء من الإسناد وليس الترخيص؛ البديل: الالتزام بالترخيص والإسناد بالطريقة المطلوبة، مثل الجهة الناشرة واسم المجموعة والتاريخ والرابط.",
+    "keyPoints": [
+      "الالتزام بحدود الطلبات والشروط",
+      "التحقق من حالة الاستجابة والأنواع",
+      "خطر التعويض بالمتوسط عند كثرة الفقد",
+      "الإسناد لا يساوي الالتزام بالترخيص"
+    ],
+    "misconceptionTrap": "اعتبار انفتاح البيانات وكتابة رابطها بديلين عن الشروط والفحص.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nتجمع الإجابة قاعدتي الدرسين: «لا يلغي الوصول عبر API شروط الاستخدام أو الترخيص» (ص 21)، و«قد يغير التعويض البسيط بالمتوسط توزيع البيانات ويقلل التباين، خاصةً إذا كان الفقد كبيرًا» (ص 13).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13,
+        21
+      ],
+      "primaryPage": 21,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا يلغي الوصول عبر API شروط الاستخدام أو الترخيص",
+        "page": 21
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-31",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 31,
+    "title": "ثلاثة أسباب لعدم وجود رقم",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "استبيان في مدرسة: (أ) طلاب الفترة المسائية لم يُدرجوا في القائمة أصلًا، (ب) طالبة أجابت عن كل الأسئلة ونسيت سؤال المسافة، (ج) طالب رفض ذكر دخل أسرته، فأضاف الفريق فئة «رفض الإجابة». ما الوصف الأدق لكل حالة بالترتيب؟",
+    "options": [
+      "قيم مفقودة، ثم خلل في إطار المعاينة، ثم وضع علامة",
+      "خلل في إطار المعاينة، ثم قيمة مفقودة، ثم وضع علامة",
+      "خلل في إطار المعاينة، ثم قيمة مفقودة، ثم تعويض",
+      "تحيز الاستجابة، ثم قيمة مفقودة، ثم وضع علامة"
+    ],
+    "answer": "خلل في إطار المعاينة، ثم قيمة مفقودة، ثم وضع علامة",
+    "correctAnswer": 1,
+    "correctAnswerText": "خلل في إطار المعاينة، ثم قيمة مفقودة، ثم وضع علامة",
+    "misconceptionTrap": "تسمية كل غياب «قيمة مفقودة» سواء غاب الشخص أو غابت خانته.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nخلل في إطار المعاينة، ثم قيمة مفقودة، ثم وضع علامة\n\n**توضيح المعلومة وفهمها ببساطة:**\nوضع العلامة «إنشاء مؤشر يوضح أن القيمة كانت مفقودة، أو استخدام فئة مناسبة إذا كان الغياب نفسه يحمل معنى» (ص 13). أما غياب فئة من القائمة فمشكلة في إطار المعاينة، أي قبل وجود الجدول.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) طلاب المساء بلا سجلات أصلًا، والطالبة موجودة في العينة وتنقصها خانة.\n• (ج) فئة «رفض الإجابة» تحفظ معنى الغياب ولا تقدّر قيمة بديلة للدخل.\n• (د) تحيز الاستجابة يخص من أجاب إجابة مرغوبة، وطلاب المساء لم يُسألوا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إنشاء مؤشر يوضح أن القيمة كانت مفقودة، أو استخدام فئة مناسبة إذا كان الغياب نفسه يحمل معنى",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-32",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 32,
+    "title": "نسبتان ومقامان",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-1-04",
+      "concept-5-1-05",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في مدرسة 1000 طالب، اختير 200 بالقرعة وأُرسل إليهم استبيان. أعاده 120 طالبًا، ومن هؤلاء ترك 30 خانة «ساعات العمل» فارغة. ما نسبة عدم الاستجابة في العينة، وما نسبة القيم المفقودة في هذا العمود بين الاستبيانات العائدة؟",
+    "options": [
+      "40% و15%",
+      "40% و25%",
+      "88% و25%",
+      "55% و25%"
+    ],
+    "answer": "40% و25%",
+    "correctAnswer": 1,
+    "correctAnswerText": "40% و25%",
+    "misconceptionTrap": "اختيار مقام لا يطابق نوع الغياب: المجتمع أو العينة أو الردود.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n40% و25%\n\n**توضيح المعلومة وفهمها ببساطة:**\nلم يرد 80 من 200 = 40%، والخانات الفارغة 30 من 120 = 25%. عدم الاستجابة يخص العينة «جزء منه ندرسه ونريد أن يمثله قدر الإمكان» (ص 6)، والقيمة المفقودة تخص سجلًا وصل فعلًا.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) قسم الخانات الفارغة على العينة كلها (30 ÷ 200) لا على الاستبيانات العائدة.\n• (ج) حسب عدم الاستجابة من المجتمع كله (880 ÷ 1000)، مع أن 800 طالب لم يُرسل إليهم شيء.\n• (د) جمع من لم يردوا ومن تركوا الخانة (110 ÷ 200) كأنهما غياب واحد.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        6
+      ],
+      "primaryPage": 6,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "جزء منه ندرسه ونريد أن يمثله قدر الإمكان",
+        "page": 6
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-33",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 33,
+    "title": "سؤال الدخل المحرج",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "من 100 استبيان ترك 40 مشاركًا خانة الدخل فارغة، وأغلبهم من حي واحد. أي العبارات صحيحة؟\n(1) حذف السجلات الأربعين قد يقلل تمثيل ذلك الحي.\n(2) معرفة أن نسبة الفقد 40% تكفي لاختيار المعالجة.\n(3) وضع متوسط الستين مكان الفارغ قد يجعل الدخول أقل تباينًا.\n(4) قد يستحق الفراغ علامة إذا كان تعبيرًا عن رفض الإجابة.",
+    "options": [
+      "1 و2 و4",
+      "3 و4 فقط",
+      "1 و3 فقط",
+      "1 و3 و4"
+    ],
+    "answer": "1 و3 و4",
+    "correctAnswer": 3,
+    "correctAnswerText": "1 و3 و4",
+    "misconceptionTrap": "اختيار المعالجة من نسبة الفقد وحدها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 و4\n\n**توضيح المعلومة وفهمها ببساطة:**\n«يعتمد الاختيار على مقدار الفقد وسببه ونمطه وغرض التحليل» (ص 13). والحذف مشروط بأنه لا «يفقد معلومات مهمة أو يسبب تحيزًا مهمًا» (ص 13)، والتعويض بالمتوسط قد يقلل التباين.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 2 اكتفت بالمقدار وأهملت السبب والنمط والغرض، والعبارة 3 صحيحة.\n• (ب) أسقط العبارة 1، مع أن تركّز الفقد في حي واحد يجعل الحذف مصدر تحيز.\n• (ج) أسقط العبارة 4، مع أن الرفض من أمثلة الغياب الذي له معنى.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يعتمد الاختيار على مقدار الفقد وسببه ونمطه وغرض التحليل",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-34",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 34,
+    "title": "خانة فارغة ورقم مبالغ فيه",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-01",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "سُئل 50 طالبًا عن ساعات المذاكرة: ترك 10 الخانة فارغة، وكتب 15 أرقامًا أكبر من الواقع بقليل ليظهروا مجتهدين. أي العبارات صحيحة؟\n(1) البحث عن الخانات الفارغة لا يكشف مشكلة الخمسة عشر.\n(2) تحسين صياغة السؤال قد يقلل مشكلة الخمسة عشر.\n(3) تعويض العشرة بمتوسط الباقين يخلّص النتيجة من المبالغة.\n(4) المبالغة تحيز معاينة لأنها تجعل النتيجة أقل دقة.",
+    "options": [
+      "1 و2 فقط",
+      "1 و2 و3",
+      "1 و4 فقط",
+      "2 و3 فقط"
+    ],
+    "answer": "1 و2 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و2 فقط",
+    "misconceptionTrap": "اعتبار كل ما يفسد النتيجة تحيز معاينة، أو ظن أن التعويض ينقي البيانات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و2 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمبالغة «تحيز ناتج عن اختيار المستجيبين إجابات تبدو مرغوبة» (ص 7)، و«صياغة الأسئلة وطريقة الإجابة فتساعدان على تقليل أخطاء القياس وتحيز الاستجابة» (ص 7).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) المتوسط محسوب من أرقام فيها مبالغة، فيكررها في الخانات العشر ولا يزيلها.\n• (ج) المبالغة تحيز استجابة ناتج عن الإجابة لا عن اختيار المشاركين. والعبارة 2 صحيحة.\n• (د) أسقط العبارة 1 وهي صحيحة، وأخذ تعويضًا ينقل المبالغة إلى خانات جديدة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7
+      ],
+      "primaryPage": 7,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تحيز ناتج عن اختيار المستجيبين إجابات تبدو مرغوبة",
+        "page": 7
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-35",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 35,
+    "title": "صفر و9999 وصمت",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-04",
+      "concept-5-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في استطلاع عن وقت الشاشة: (أ) كُتب 0 لطالب لا يستخدم أي شاشة، (ب) كُتب 9999 ولم يُعرف سببه بعد، (ج) لم يرد إلا المهتمون بالأجهزة. ما الوصف الأدق لكل حالة الآن بالترتيب؟",
+    "options": [
+      "قيمة صحيحة، ثم قيمة شاذة، ثم تحيز الاختيار الذاتي",
+      "قيمة مفقودة، ثم قيمة شاذة، ثم تحيز الاختيار الذاتي",
+      "قيمة صحيحة، ثم قيمة غير طبيعية، ثم تحيز الاختيار الذاتي",
+      "قيمة صحيحة، ثم قيمة شاذة، ثم تحيز الاستجابة"
+    ],
+    "answer": "قيمة صحيحة، ثم قيمة شاذة، ثم تحيز الاختيار الذاتي",
+    "correctAnswer": 0,
+    "correctAnswerText": "قيمة صحيحة، ثم قيمة شاذة، ثم تحيز الاختيار الذاتي",
+    "misconceptionTrap": "الحكم على القيمة من شكلها قبل معرفة سببها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nقيمة صحيحة، ثم قيمة شاذة، ثم تحيز الاختيار الذاتي\n\n**توضيح المعلومة وفهمها ببساطة:**\nلا تصير الشاذة غير طبيعية إلا إذا كانت «قيمة شاذة ناتجة عن خطأ» (ص 13)، والكتاب يطلب في 9999 أن «تحقّق من مصدرها وتعريف المتغير قبل تقرير تصحيحها أو حذفها» (ص 17).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الصفر هنا إجابة حقيقية، والمفقودة قيمة غائبة لم تُسجّل.\n• (ج) وصف «غير طبيعية» يحتاج إلى ثبوت الخطأ، والسبب لم يُعرف بعد.\n• (د) في (ج) المشكلة فيمن رد، لا في دقة ما كتبوه.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13,
+        17
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قيمة شاذة ناتجة عن خطأ",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-36",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 36,
+    "title": "حذف قد يصنع تحيزًا",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-5-1-05",
+      "concept-5-1-06",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد تصبح العينة أقل تمثيلًا للمجتمع بعد حذف كل سجل فيه قيمة مفقودة.\nالعبارة الثانية: قد تتركز القيم المفقودة في سجلات فئة معينة من المشاركين.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "اعتبار الحذف خطوة تنظيف لا علاقة لها بتمثيل العينة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nإذا تركز الفقد في فئة، خرج معظمها مع الحذف فقل تمثيلها؛ فالثانية تفسر الأولى. ولهذا قد يناسب الحذف «عندما يكون الفقد قليلًا وفقد السجلات لا يسبب تحيزًا أو خسارة مهمة» (ص 13).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عندما يكون الفقد قليلًا وفقد السجلات لا يسبب تحيزًا أو خسارة مهمة",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-37",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 37,
+    "title": "عطل عابر ورفض مقصود",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في استبيان 400 طالب: ضاعت 3 إجابات متفرقة عن العمر بسبب عطل عابر، ورفض 90 طالبًا الإجابة عن سؤال التدخين. ما المعالجة الأنسب للحالتين؟",
+    "options": [
+      "تعويض الأعمار الثلاثة بالوسيط، وحذف سجلات التسعين",
+      "حذف السجلات الثلاثة، وتعويض التسعين بأكثر إجابة شيوعًا",
+      "حذف السجلات الثلاثة، ووضع علامة «رفض الإجابة» للتسعين",
+      "وضع علامة «رفض الإجابة» للثلاثة، وللتسعين كذلك"
+    ],
+    "answer": "حذف السجلات الثلاثة، ووضع علامة «رفض الإجابة» للتسعين",
+    "correctAnswer": 2,
+    "correctAnswerText": "حذف السجلات الثلاثة، ووضع علامة «رفض الإجابة» للتسعين",
+    "misconceptionTrap": "تطبيق علاج واحد على فقدين مختلفين في السبب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nحذف السجلات الثلاثة، ووضع علامة «رفض الإجابة» للتسعين\n\n**توضيح المعلومة وفهمها ببساطة:**\nالثلاثة فقد قليل متفرق فيصلح له الحذف، والتسعون لهم حالة العلامة: «عندما يكون للغياب نفسه معنى (مثل حقيقة أن شخصًا ما رفض الإجابة)» (ص 13).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الجزء الأول مقبول، لكن حذف التسعين يضيع معنى الرفض وقد يسبب تحيزًا.\n• (ب) نسب إلى الرافضين إجابات لم يقولوها، وأخفى أن الغياب نفسه له معنى.\n• (د) سبب الثلاثة عطل لا رفض، فالعلامة نفسها تعطيها معنى غير صحيح.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عندما يكون للغياب نفسه معنى (مثل حقيقة أن شخصًا ما رفض الإجابة)",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-38",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 38,
+    "title": "خانة فارغة دليل على ماذا؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا ترك بعض المشاركين سؤالًا واحدًا فارغًا، فهذا يثبت أن طريقة اختيار العينة كانت متحيزة.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "الخانة الفارغة قيمة مفقودة يُبحث عن سببها ونمطها، أما تحيز المعاينة فيُحكم عليه من طريقة الاختيار والتغطية.",
+    "misconceptionTrap": "الانتقال من نقص في الإجابة إلى حكم على الاختيار.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nتحيز المعاينة يحدث «عندما تجعل طريقة اختيار العينة بعض أفراد المجتمع أكثر أو أقل احتمالًا للتمثيل» (ص 6). ومن ترك سؤالًا واختير بطريقة سليمة ممثل في العينة، وتنقصه قيمة فقط.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        6
+      ],
+      "primaryPage": 6,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عندما تجعل طريقة اختيار العينة بعض أفراد المجتمع أكثر أو أقل احتمالًا للتمثيل",
+        "page": 6
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-39",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 39,
+    "title": "اثنتا عشرة قيمة من صف واحد",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-5-1-08",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في عينة طبقية من 600 طالب فُقدت 12 قيمة، كلها من طلاب الصف الأول. جميع التصرفات التالية مقبولة ما عدا:",
+    "options": [
+      "البحث عن سبب الفقد لدى طلاب الصف الأول.",
+      "حذف سجلاتها مباشرة لأن 2% نسبة قليلة.",
+      "الاحتفاظ بمؤشر يبيّن مواضع القيم المفقودة.",
+      "تعويضها بطريقة مناسبة ثم فحص أثر ذلك."
+    ],
+    "answer": "حذف سجلاتها مباشرة لأن 2% نسبة قليلة.",
+    "correctAnswer": 1,
+    "correctAnswerText": "حذف سجلاتها مباشرة لأن 2% نسبة قليلة.",
+    "misconceptionTrap": "الاطمئنان إلى قلة النسبة وإهمال النمط الذي تركز في طبقة واحدة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nحذف سجلاتها مباشرة لأن 2% نسبة قليلة.\n\n**توضيح المعلومة وفهمها ببساطة:**\nالنسبة صحيحة (12 ÷ 600 = 2%)، لكن التمركز في طبقة قد يضر تمثيلها. والكتاب يطلب النظر «إلى مقدار الفقد وسببه ونمطه، لا النسبة وحدها» (ص 17).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) مقبول: سبب الفقد ونمطه مما يعتمد عليه اختيار المعالجة.\n• (ج) مقبول: الاحتفاظ بمؤشر من الطرق الشائعة مع الحذف والتعويض.\n• (د) مقبول: التعويض يصح بعد فهم السبب والنمط مع فحص أثره في النتائج.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        17
+      ],
+      "primaryPage": 17,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إلى مقدار الفقد وسببه ونمطه، لا النسبة وحدها",
+        "page": 17
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-40",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 40,
+    "title": "هل يعوّض المتوسط الغائبين؟",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "يقول زميلك: «ملأنا الخانات الفارغة بالمتوسط، فعوّضنا أيضًا من لم يصل إليهم الاستطلاع». قارن بين الغيابين من حيث: ما الذي غاب، وهل يظهر في الجدول، وكيف يُعالج، ثم اذكر خطر المتوسط إذا كان الفقد كبيرًا.",
+    "options": [],
+    "answer": "ما الذي غاب: في الأول قيمة لشخص شارك، وفي الثاني فئة من المجتمع لم تُمثَّل.\nالظهور: القيمة المفقودة تظهر خانة فارغة في سجل موجود، أما من لم يصل إليهم الاستطلاع فلا سجل لهم.\nالعلاج: القيمة المفقودة تُحذف سجلاتها أو تُعوَّض أو توضع لها علامة بحسب المقدار والسبب والنمط والغرض، أما الفئة الغائبة فيعالجها تحسين إطار المعاينة وطريقة الاختيار وتوقيت الوصول.\nالخطر: التعويض بالمتوسط قد يغير التوزيع ويقلل التباين، خاصةً مع الفقد الكبير، فيجب فحص أثره.\nإذن المتوسط يملأ خانات المشاركين فقط، ولا يمثل من غابوا عن العينة.",
+    "modelAnswer": "ما الذي غاب: في الأول قيمة لشخص شارك، وفي الثاني فئة من المجتمع لم تُمثَّل.\nالظهور: القيمة المفقودة تظهر خانة فارغة في سجل موجود، أما من لم يصل إليهم الاستطلاع فلا سجل لهم.\nالعلاج: القيمة المفقودة تُحذف سجلاتها أو تُعوَّض أو توضع لها علامة بحسب المقدار والسبب والنمط والغرض، أما الفئة الغائبة فيعالجها تحسين إطار المعاينة وطريقة الاختيار وتوقيت الوصول.\nالخطر: التعويض بالمتوسط قد يغير التوزيع ويقلل التباين، خاصةً مع الفقد الكبير، فيجب فحص أثره.\nإذن المتوسط يملأ خانات المشاركين فقط، ولا يمثل من غابوا عن العينة.",
+    "keyPoints": [
+      "قيمة غائبة مقابل فئة غائبة",
+      "الأولى تظهر خانة فارغة والثانية بلا سجل",
+      "معالجة الفقد مقابل تحسين الاختيار والإطار",
+      "التعويض بالمتوسط قد يغير التوزيع ويقلل التباين"
+    ],
+    "misconceptionTrap": "اعتبار ملء الجدول ملئًا لفجوة التمثيل.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nعلاج الفئة الغائبة في 5-1: «تحسين إطار المعاينة وطريقة اختيار المشاركين وتوقيت الوصول إليهم» (ص 7)، وخطر المتوسط في 5-2: «لذلك يجب فحص أثر الطريقة في النتائج» (ص 13).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7,
+        13
+      ],
+      "primaryPage": 7,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تحسين إطار المعاينة وطريقة اختيار المشاركين وتوقيت الوصول إليهم",
+        "page": 7
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-41",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 41,
+    "title": "كم صفًا يبقى؟",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-2-06",
+      "concept-5-2-08",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "مجموعة بيانات مفتوحة فيها صف لكل يوم ولكل منتج: 60 يومًا (شهران كاملان) و3 منتجات. حوّلها فريق محوريًا إلى «التاريخ × المنتج»، وحوّلها فريق آخر من شكلها الأصلي إلى إجمالي شهري لكل منتج، في صف لكل إجمالي. كم صفًا في ناتج كل فريق، دون العناوين؟",
+    "options": [
+      "180 صفًا ثم 6 صفوف",
+      "60 صفًا ثم صفان",
+      "60 صفًا ثم 6 صفوف",
+      "60 صفًا ثم 3 صفوف"
+    ],
+    "answer": "60 صفًا ثم 6 صفوف",
+    "correctAnswer": 2,
+    "correctAnswerText": "60 صفًا ثم 6 صفوف",
+    "misconceptionTrap": "نسيان أن المجموعة في التجميع تحددها كل العناصر المذكورة في السؤال.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n60 صفًا ثم 6 صفوف\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمحور: صف لكل يوم = 60. والتجميع: شهران × 3 منتجات = 6. فالمحور «تحويل البيانات بين شكل طويل وعريض وفق صفوف وأعمدة محددة» (ص 14)، والتجميع «حساب المجاميع والمتوسطات وما إلى ذلك لكل مجموعة وتلخيصها» (ص 14).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) 180 هو عدد صفوف الشكل الأصلي، والمحور جعل المنتجات أعمدة فبقي صف لكل يوم.\n• (ب) جمع المنتجات معًا في كل شهر، والمطلوب إجمالي لكل منتج.\n• (د) جمع الشهرين معًا لكل منتج، والمطلوب إجمالي كل شهر على حدة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        14
+      ],
+      "primaryPage": 14,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تحويل البيانات بين شكل طويل وعريض وفق صفوف وأعمدة محددة",
+        "page": 14
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-42",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 42,
+    "title": "استبياننا مع جدول المدن",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-1-02",
+      "concept-5-2-07",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "استبيان الفريق (المدينة، دقائق التنقل): (س، 40)، (ص، 14)، (س، 30)، (ع، 20).\nومجموعة مفتوحة (المدينة، السكان بالألف): (س، 900)، (ص، 300)، (ع، 800).\nما متوسط دقائق المشاركين من مدن يزيد سكانها على 500 ألف، وما العملية التي وصلت بين الجدولين؟",
+    "options": [
+      "30 دقيقة، والعملية هي الربط",
+      "27.5 دقيقة، والعملية هي الربط",
+      "26 دقيقة، والعملية هي الربط",
+      "30 دقيقة، والعملية هي المحور"
+    ],
+    "answer": "30 دقيقة، والعملية هي الربط",
+    "correctAnswer": 0,
+    "correctAnswerText": "30 دقيقة، والعملية هي الربط",
+    "misconceptionTrap": "أخذ متوسط المتوسطات بدل متوسط المشاركين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n30 دقيقة، والعملية هي الربط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمدينتان س وع تزيدان على 500 ألف: (40 + 30 + 20) ÷ 3 = 30. ووصل الجدولين باسم المدينة ربط: «دمج بيانات من جداول متعددة باستخدام مفتاح أو شرط مطابق» (ص 14).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) حسب متوسط المدينتين (35 و20)، والمطلوب متوسط المشاركين الثلاثة.\n• (ج) حسب المشاركين الأربعة، مع أن سكان المدينة ص أقل من الحد المطلوب.\n• (د) الرقم صحيح، لكن المحور يغير شكل الجدول الواحد ولا يصل بين جدولين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        14
+      ],
+      "primaryPage": 14,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "دمج بيانات من جداول متعددة باستخدام مفتاح أو شرط مطابق",
+        "page": 14
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-43",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 43,
+    "title": "درجات يومية وسجل نشاط قديم",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-02",
+      "concept-5-1-03",
+      "concept-5-2-07",
+      "concept-5-2-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "تريد مدرسة معرفة متوسط درجات كل طالب شهريًا مع عدد ساعات نشاطه. لديها جدول درجات يومي، وسجل نشاط منفصل أعدته سابقًا لتوزيع القاعات. أي العبارات صحيحة؟\n(1) يصلح رقم الطالب مفتاحًا لربط الجدولين إذا وُجد فيهما.\n(2) سجل النشاط بيانات أولية هنا لأن المدرسة نفسها أعدته.\n(3) يلزم تحجيم الدرجات والساعات قبل عرضهما لأن وحدتيهما مختلفتان.\n(4) يحتاج السؤال إلى تجميع الدرجات حسب الطالب والشهر.",
+    "options": [
+      "1 و2 و4",
+      "1 و4 فقط",
+      "1 و3 و4",
+      "2 و4 فقط"
+    ],
+    "answer": "1 و4 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "1 و4 فقط",
+    "misconceptionTrap": "جعل التحجيم عادة ثابتة، وربط نوع البيانات بمالكها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nمثال الربط في الكتاب: «ربط سجل الطلاب وورقة الدرجات عبر \"رقم الطالب\" في جدول واحد» (ص 14). والمتوسط الشهري لكل طالب تجميع. أما التحجيم فهو «ليس مطلوبًا لكل تحليل» (ص 14).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) السجل أُعد لغرض سابق ويعاد استخدامه، فهو ثانوي ولو أعدته المدرسة.\n• (ج) اختلاف الوحدات وحده لا يوجب التحجيم، ولا توجد هنا خوارزمية حساسة للمقياس.\n• (د) أخذ العبارة 2 الخاطئة وأسقط العبارة 1، والربط يحتاج إلى مفتاح مشترك.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        14
+      ],
+      "primaryPage": 14,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ربط سجل الطلاب وورقة الدرجات عبر \"رقم الطالب\" في جدول واحد",
+        "page": 14
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-44",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 44,
+    "title": "من السؤال إلى الإجمالي السنوي",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-5-1-01",
+      "concept-5-2-02",
+      "concept-5-2-08",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد باحث إجمالي الأمطار لكل سنة من بيانات منشورة تواريخها بصيغ مختلفة. رتّب خطواته:\n(1) حساب إجمالي كل سنة بالتجميع\n(2) اختيار مجموعة فيها الحقول المطلوبة وترخيصها مناسب\n(3) توحيد صيغة التاريخ\n(4) تحديد الحقول التي يحتاجها السؤال\n(5) تنزيل المجموعة",
+    "options": [
+      "2 ← 4 ← 5 ← 3 ← 1",
+      "4 ← 5 ← 2 ← 3 ← 1",
+      "4 ← 2 ← 5 ← 1 ← 3",
+      "4 ← 2 ← 5 ← 3 ← 1"
+    ],
+    "answer": "4 ← 2 ← 5 ← 3 ← 1",
+    "correctAnswer": 3,
+    "correctAnswerText": "4 ← 2 ← 5 ← 3 ← 1",
+    "misconceptionTrap": "البدء من المصدر المتاح بدل البدء من السؤال.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n4 ← 2 ← 5 ← 3 ← 1\n\n**توضيح المعلومة وفهمها ببساطة:**\nيوجّه الكتاب: «ابدأ من السؤال، لا من المصدر» (ص 24)، ثم التحقق من الشروط قبل الالتزام. و«إذا اختلفت الصيغ أو الترميزات، فقد يعامل البرنامج القيم المتشابهة على أنها مختلفة» (ص 13)، فالتوحيد يسبق التجميع حسب السنة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدأ من المصدر، فاختار مجموعة قبل أن يعرف الحقول التي يحتاجها.\n• (ب) نزّل مجموعة قبل التحقق من حقولها وترخيصها.\n• (ج) حسب الإجماليات والتواريخ بصيغ مختلفة، فقد لا تُنسب كل قراءة إلى سنتها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13,
+        24
+      ],
+      "primaryPage": 24,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ابدأ من السؤال، لا من المصدر",
+        "page": 24
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-45",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 45,
+    "title": "ثلاث مرات «حسب الصف»",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-5-1-08",
+      "concept-5-2-06",
+      "concept-5-2-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب فريق في خطته: (أ) «نقسم الطلاب حسب الصف ونختار من كل صف من نسأله»، (ب) «نقسم الردود حسب الصف ونحسب متوسط كل صف»، (ج) «نجعل كل صف دراسي عمودًا وكل يوم سطرًا». ما اسم كل خطوة بالترتيب؟",
+    "options": [
+      "تجميع، ثم معاينة طبقية، ثم تحويل محوري",
+      "معاينة طبقية، ثم تجميع، ثم تحويل محوري",
+      "معاينة طبقية، ثم تحويل محوري، ثم تجميع",
+      "معاينة عشوائية بسيطة، ثم تجميع، ثم ربط"
+    ],
+    "answer": "معاينة طبقية، ثم تجميع، ثم تحويل محوري",
+    "correctAnswer": 1,
+    "correctAnswerText": "معاينة طبقية، ثم تجميع، ثم تحويل محوري",
+    "misconceptionTrap": "الاعتماد على عبارة «حسب الصف» بدل السؤال: ماذا نتج عن التقسيم؟",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمعاينة طبقية، ثم تجميع، ثم تحويل محوري\n\n**توضيح المعلومة وفهمها ببساطة:**\nالطبقية «تقسيم المجتمع إلى فئات مهمة لسؤال الدراسة، ثم اختيار عينة من كل فئة وفق تصميم محدد» (ص 6)، والتجميع تلخيص لكل مجموعة، والمحور «صفوف طويلة ← جدول صفوف × أعمدة» (ص 17).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل بين الأولى والثانية: اختيار من يُسأل يسبق الجمع، وحساب المتوسط يأتي بعده.\n• (ج) حساب متوسط لكل صف تلخيص، أما وضع الصفوف أعمدة فتغيير لشكل الجدول.\n• (د) البسيطة لا تقسم إلى فئات، والخطوة (ج) لا تدمج جدولين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        6,
+        17
+      ],
+      "primaryPage": 6,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقسيم المجتمع إلى فئات مهمة لسؤال الدراسة، ثم اختيار عينة من كل فئة وفق تصميم محدد",
+        "page": 6
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-46",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 46,
+    "title": "جدول دقيق لا يجيب",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-5-1-03",
+      "concept-5-3-02",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد يعجز جدول دقيق من World Bank Open Data عن الإجابة عن سؤال باحث.\nالعبارة الثانية: تختلف شروط الاستخدام من مجموعة بيانات مفتوحة إلى أخرى.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "قبول أي عبارة صحيحة عن البيانات المفتوحة سببًا للأولى.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن العجز عن الإجابة سببه عدم مناسبة التعريفات والفترات: فالمقارنة تصح «إذا كانت التعريفات والفترات الزمنية مناسبة للسؤال» (ص 20). أما الشروط فتحدد المسموح به، لا ما يجيب عنه الجدول.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        20
+      ],
+      "primaryPage": 20,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إذا كانت التعريفات والفترات الزمنية مناسبة للسؤال",
+        "page": 20
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-47",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 47,
+    "title": "صف لكل شهر وعمود لكل فرع",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-5-1-03",
+      "concept-5-2-06",
+      "concept-5-2-08"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "جدول الفواتير القديم فيه صف لكل فرع في كل يوم. يريد المدير إعادة استخدامه ليرى صفًا لكل شهر وعمودًا لكل فرع، وفي كل خانة إجمالي المبيعات. ما الخطوتان المناسبتان؟",
+    "options": [
+      "تجميع حسب الشهر والفرع، ثم محور يجعل الفروع أعمدة",
+      "تجميع حسب الشهر وحده، ثم محور يجعل الفروع أعمدة",
+      "تجميع حسب الفرع وحده، ثم محور يجعل الشهور صفوفًا",
+      "ربط الجدول بأسماء الشهور، ثم محور يجعل الفروع أعمدة"
+    ],
+    "answer": "تجميع حسب الشهر والفرع، ثم محور يجعل الفروع أعمدة",
+    "correctAnswer": 0,
+    "correctAnswerText": "تجميع حسب الشهر والفرع، ثم محور يجعل الفروع أعمدة",
+    "misconceptionTrap": "التجميع على عنصر واحد ثم محاولة إظهار عنصر اختفى.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتجميع حسب الشهر والفرع، ثم محور يجعل الفروع أعمدة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالإجمالي يحتاج إلى «تجميع بيانات المبيعات اليومية حسب الشهر» (ص 15) مع إبقاء الفرع، ثم يغير المحور الشكل. وترتيب ذلك يحدده الغرض: «من المهم توضيح غرض التحليل أولًا، ثم التخطيط لكيفية إعادة تشكيل البيانات» (ص 15).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) دمج الفروع في إجمالي واحد، فلم يبق فرع يصير عمودًا.\n• (ج) دمج الشهور في إجمالي واحد لكل فرع، فضاع الشهر المطلوب.\n• (د) الربط يصل بين جداول ولا يحسب إجماليًا لكل شهر.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        15
+      ],
+      "primaryPage": 15,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تجميع بيانات المبيعات اليومية حسب الشهر",
+        "page": 15
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-48",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 48,
+    "title": "زمن التنقل محليًا ودوليًا",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-5-1-08",
+      "concept-5-2-07",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "السؤال: هل يختلف زمن وصول طلاب مدرستك بين المشاة وراكبي الحافلات، وكيف يقارن بمتوسط دولي منشور؟ أي خطة تناسب شقي السؤال؟",
+    "options": [
+      "طبقات حسب الفصل الدراسي، ومصدر مفتوح يعرّف الزمن كما تعرّفه",
+      "طبقات حسب وسيلة التنقل، ومصدر مفتوح يعرّف الزمن كما تعرّفه",
+      "طبقات حسب وسيلة التنقل، وأحدث مصدر مفتوح مهما كان تعريفه",
+      "زملاء يسهل سؤالهم، ومصدر مفتوح يعرّف الزمن كما تعرّفه"
+    ],
+    "answer": "طبقات حسب وسيلة التنقل، ومصدر مفتوح يعرّف الزمن كما تعرّفه",
+    "correctAnswer": 1,
+    "correctAnswerText": "طبقات حسب وسيلة التنقل، ومصدر مفتوح يعرّف الزمن كما تعرّفه",
+    "misconceptionTrap": "اختيار أي طبقات وأي مصدر ما دام الاسمان «طبقية» و«مفتوح».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nطبقات حسب وسيلة التنقل، ومصدر مفتوح يعرّف الزمن كما تعرّفه\n\n**توضيح المعلومة وفهمها ببساطة:**\nالطبقية «تقسيم المجتمع إلى فئات مهمة لسؤال الدراسة» (ص 6)، وهي هنا وسائل التنقل. والمقارنة الدولية مشروطة بأن تكون «التعريفات والفترات الزمنية مناسبة للسؤال» (ص 20).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) المصدر مناسب، لكن الطبقات لا تضمن فئتي السؤال: المشاة والراكبين.\n• (ج) الطبقات مناسبة، لكن اختلاف تعريف الزمن يفسد المقارنة ولو كان المصدر حديثًا.\n• (د) المصدر مناسب، لكن من يسهل سؤالهم ليسوا بالضرورة عينة ممثلة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        6,
+        20
+      ],
+      "primaryPage": 6,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقسيم المجتمع إلى فئات مهمة لسؤال الدراسة",
+        "page": 6
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-49",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 49,
+    "title": "مقارنة زوار المكتبات",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-5-2-02",
+      "concept-5-2-08",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد باحث أن يعرف أي محافظة متوسط زوار مكتباتها أعلى، من مجموعة مفتوحة فيها زيارات يومية. جميع الخطوات التالية تخدم سؤاله ما عدا:",
+    "options": [
+      "التأكد من أن تعريف «زائر» واحد في كل المحافظات قبل المقارنة.",
+      "توحيد زيارات كل محافظة قياسيًا على حدة، ثم مقارنة متوسطاتها.",
+      "تجميع الزيارات اليومية حسب المحافظة، ثم مقارنة المتوسطات.",
+      "توحيد كتابة أسماء المحافظات قبل حساب متوسط كل محافظة."
+    ],
+    "answer": "توحيد زيارات كل محافظة قياسيًا على حدة، ثم مقارنة متوسطاتها.",
+    "correctAnswer": 1,
+    "correctAnswerText": "توحيد زيارات كل محافظة قياسيًا على حدة، ثم مقارنة متوسطاتها.",
+    "misconceptionTrap": "الظن أن التوحيد القياسي يحسّن كل مقارنة، مع أنه هنا يمحو الفرق المطلوب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتوحيد زيارات كل محافظة قياسيًا على حدة، ثم مقارنة متوسطاتها.\n\n**توضيح المعلومة وفهمها ببساطة:**\nعند توحيد كل محافظة على حدة «يصبح متوسط البيانات المستخدمة في الحساب 0 وانحرافها المعياري 1» (ص 14)، فتتساوى المتوسطات كلها عند 0 ويختفي الفرق الذي يسأل عنه الباحث.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) تخدم السؤال: يجب أن تكون التعريفات مناسبة للسؤال قبل المقارنة.\n• (ج) تخدم السؤال: التجميع يحسب المتوسطات لكل مجموعة ويلخصها.\n• (د) تخدم السؤال: اختلاف الكتابة قد يجعل البرنامج يعامل المحافظة الواحدة محافظتين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        14
+      ],
+      "primaryPage": 14,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يصبح متوسط البيانات المستخدمة في الحساب 0 وانحرافها المعياري 1",
+        "page": 14
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-50",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 50,
+    "title": "الزوار والحرارة",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-5-1-01",
+      "concept-5-1-03",
+      "concept-5-2-07",
+      "concept-5-2-08",
+      "concept-5-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "السؤال: هل يزيد زوار المتحف في الشهور الأعلى حرارة؟ لديك جدول زوار يومي قديم، ووجدت مجموعة مفتوحة لمتوسط الحرارة الشهري تكتب الشهر بصيغة مختلفة. ضع خطة من أربع خطوات حتى الجدول النهائي، وبرر كل خطوة، ثم بيّن هل يلزم التحجيم.",
+    "options": [],
+    "answer": "1) فحص المجموعة المفتوحة: ترخيصها وطريقة جمعها وتعريفها والفترة التي تغطيها، وفحص جدول الزوار القديم أيضًا لأنه بيانات ثانوية في هذا السؤال.\n2) توحيد صيغة التاريخ في الجدولين، حتى لا يعامل البرنامج الشهر الواحد على أنه قيم مختلفة.\n3) تجميع الزوار اليوميين حسب الشهر، لأن السؤال عن الشهور والحرارة شهرية.\n4) ربط الجدولين بمفتاح مشترك هو الشهر، فيصبح لكل شهر عدد زوار ومتوسط حرارة.\nالتحجيم: ليس لازمًا لمجرد اختلاف الوحدتين؛ يُستخدم إذا كانت الطريقة المختارة خوارزمية حساسة للمقياس.",
+    "modelAnswer": "1) فحص المجموعة المفتوحة: ترخيصها وطريقة جمعها وتعريفها والفترة التي تغطيها، وفحص جدول الزوار القديم أيضًا لأنه بيانات ثانوية في هذا السؤال.\n2) توحيد صيغة التاريخ في الجدولين، حتى لا يعامل البرنامج الشهر الواحد على أنه قيم مختلفة.\n3) تجميع الزوار اليوميين حسب الشهر، لأن السؤال عن الشهور والحرارة شهرية.\n4) ربط الجدولين بمفتاح مشترك هو الشهر، فيصبح لكل شهر عدد زوار ومتوسط حرارة.\nالتحجيم: ليس لازمًا لمجرد اختلاف الوحدتين؛ يُستخدم إذا كانت الطريقة المختارة خوارزمية حساسة للمقياس.",
+    "keyPoints": [
+      "فحص الترخيص والتعريف والفترة",
+      "توحيد صيغة التاريخ قبل التجميع والربط",
+      "التجميع حسب الشهر ثم الربط بالشهر",
+      "التحجيم مشروط بخوارزمية حساسة للمقياس"
+    ],
+    "misconceptionTrap": "ربط جدول يومي بجدول شهري قبل توحيد الصيغة ومستوى التفصيل.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nكل خطوة مشتقة من السؤال: «تعتمد العملية التي يجب إجراؤها على غرض التحليل» (ص 15)، والتحجيم يأتي «في بعض الخوارزميات الحساسة للمقياس» (ص 14).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        14,
+        15
+      ],
+      "primaryPage": 15,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تعتمد العملية التي يجب إجراؤها على غرض التحليل",
+        "page": 15
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-51",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 51,
+    "title": "دراسة كاملة في خمس خطوات",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-5-1-01",
+      "concept-5-1-05",
+      "concept-5-2-01",
+      "concept-5-2-07",
+      "concept-5-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "رتّب خطوات دراسة عن زمن القراءة تنتهي بتقرير منشور:\n(1) ربط الردود المنظفة بمجموعة مفتوحة فُحصت شروطها\n(2) اختيار عينة من إطار مناسب وجمع ردودها\n(3) توضيح غرض الدراسة\n(4) كتابة النتيجة مع إسناد المجموعة المفتوحة\n(5) التحقق من القيم البعيدة والسجلات المتشابهة في الردود",
+    "options": [
+      "2 ← 3 ← 5 ← 1 ← 4",
+      "3 ← 5 ← 2 ← 1 ← 4",
+      "3 ← 2 ← 5 ← 4 ← 1",
+      "3 ← 2 ← 5 ← 1 ← 4"
+    ],
+    "answer": "3 ← 2 ← 5 ← 1 ← 4",
+    "correctAnswer": 3,
+    "correctAnswerText": "3 ← 2 ← 5 ← 1 ← 4",
+    "misconceptionTrap": "نسيان أن وصف «المنظفة» في خطوة الربط يعني أن التنظيف سبقها.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 ← 2 ← 5 ← 1 ← 4\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتسلسل «الجمع ← التنظيم ← التحليل» يأتي بعد توضيح الغرض، و«تنظيف البيانات هو عمل ترتيب البيانات المجمّعة، ويُجرى بعد الجمع» (ص 16)، ثم الربط بالمجموعة، ثم إسنادها في التقرير.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) اختار العينة قبل الغرض، والغرض هو ما يحدد من نسأل وكيف.\n• (ب) وضع فحص الردود قبل جمعها، والتنظيف يُجرى بعد الجمع.\n• (ج) كتب النتيجة والإسناد قبل أن تدخل المجموعة المفتوحة في التحليل.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        16
+      ],
+      "primaryPage": 16,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تنظيف البيانات هو عمل ترتيب البيانات المجمّعة، ويُجرى بعد الجمع",
+        "page": 16
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-52",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 52,
+    "title": "رحلة قيمة بعيدة",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-5-1-08",
+      "concept-5-2-04",
+      "concept-5-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "رتّب ما فعله فريق درس زمن تنقل الطلاب بطريقة سليمة:\n(1) لاحظ في الردود رحلة زمنها أكبر كثيرًا من الباقي\n(2) قسم المدرسة إلى فئات واختار عشوائيًا من كل فئة\n(3) أبقى القيمة لأنها صحيحة وتخدم السؤال\n(4) راجع مصدر القيمة وتعريف «زمن الرحلة»\n(5) قارن متوسط الردود بعد المعالجة بمؤشر مفتوح نسبه إلى ناشره",
+    "options": [
+      "1 ← 2 ← 4 ← 3 ← 5",
+      "2 ← 1 ← 3 ← 4 ← 5",
+      "2 ← 1 ← 4 ← 3 ← 5",
+      "2 ← 4 ← 1 ← 3 ← 5"
+    ],
+    "answer": "2 ← 1 ← 4 ← 3 ← 5",
+    "correctAnswer": 2,
+    "correctAnswerText": "2 ← 1 ← 4 ← 3 ← 5",
+    "misconceptionTrap": "اتخاذ القرار بالإبقاء أو الحذف قبل معرفة السبب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 1 ← 4 ← 3 ← 5\n\n**توضيح المعلومة وفهمها ببساطة:**\n«يجب التحقق من مصدر القيمة وتعريف المتغير قبل تعديلها» (ص 13)، فتأتي المراجعة بين الملاحظة والقرار. ثم يُحسب المتوسط ويُقارن بالمؤشر.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) لا توجد ردود تُلاحظ فيها قيمة قبل اختيار العينة وسؤالها.\n• (ب) قرر إبقاء القيمة قبل أن يراجع مصدرها، والتحقق يسبق القرار.\n• (د) راجع قيمة لم يلاحظها بعد؛ الملاحظة تسبق مراجعة المصدر.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يجب التحقق من مصدر القيمة وتعريف المتغير قبل تعديلها",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-53",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 53,
+    "title": "رسم من متابعي صفحة",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-03",
+      "concept-5-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "نشر طالب رسمًا: سأل متابعي صفحته، ووضع المتوسط مكان نصف القيم لأنها مفقودة، وقارن الناتج بمؤشر من UN Data ذكر مصدره كاملًا. أي العبارات صحيحة؟\n(1) اكتمال الإسناد دليل على أن المقارنة صحيحة.\n(2) قد لا ينطبق المتوسط على من لا يتابعون الصفحة.\n(3) قد يبدو تباين القيم أقل مما كان قبل التعويض.\n(4) كثرة القيم المعوّضة تزيد تمثيل العينة.\n(5) يستطيع القارئ بالإسناد أن يراجع المؤشر الأصلي.",
+    "options": [
+      "2 و3 و5",
+      "1 و2 و5",
+      "2 و4 و5",
+      "3 و4 و5"
+    ],
+    "answer": "2 و3 و5",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و3 و5",
+    "misconceptionTrap": "نقل قوة عنصر سليم (الإسناد) إلى عناصر ضعيفة في العمل نفسه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و3 و5\n\n**توضيح المعلومة وفهمها ببساطة:**\nالإسناد «يساعد الآخرين على العثور عليها وتقييمها ومراجعة التحليل» (ص 22) فقط. والتعويض بالمتوسط قد «يقلل التباين، خاصةً إذا كان الفقد كبيرًا» (ص 13)، واختيار المتابعين يجعل التعميم غير موثوق.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الإسناد يساعد على المراجعة ولا يثبت الصحة، والعبارة 3 صحيحة لكثرة التعويض.\n• (ج) التعويض يملأ خانات من شاركوا ولا يضيف فئات جديدة، والعبارة 3 صحيحة.\n• (د) العبارة 4 خاطئة، والعبارة 2 صحيحة لأن الاختيار اقتصر على المتابعين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13,
+        22
+      ],
+      "primaryPage": 22,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يساعد الآخرين على العثور عليها وتقييمها ومراجعة التحليل",
+        "page": 22
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-54",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 54,
+    "title": "قد أم دائمًا؟",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-5-1-03",
+      "concept-5-1-07",
+      "concept-5-2-02",
+      "concept-5-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "راجع فريق ملخصًا للوحدة. أي عباراته صحيحة؟\n(1) الطلب عبر API يعيد أحدث البيانات ما دامت الاستجابة ناجحة.\n(2) البيانات الثانوية قد توفر التكلفة، وتبقى محتاجة إلى فحص نقصها وتحيزاتها.\n(3) الاختيار العشوائي السليم قد يقلل تحيز الاختيار، ولا يمنع أخطاء القياس.\n(4) التوحيد القياسي يجعل «M» و«ذكر» قيمة واحدة في الجدول.",
+    "options": [
+      "1 و2 فقط",
+      "2 و3 فقط",
+      "3 و4 فقط",
+      "2 و3 و4"
+    ],
+    "answer": "2 و3 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "2 و3 فقط",
+    "misconceptionTrap": "الانخداع بكلمة «توحيد» وبكلمة «ناجحة».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\n«مدى حداثة البيانات يعتمد على الخدمة» (ص 21)، و«دمج القيم ذات المعنى الواحد في صيغة كتابة واحدة» (ص 13) هو توحيد طريقة الكتابة، أما القياسي فيعمل على المتوسط والانحراف المعياري.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) حداثة البيانات تعتمد على الخدمة لا على نجاح الطلب. والعبارة 3 صحيحة.\n• (ج) توحيد «M» و«ذكر» توحيد لطريقة الكتابة لا توحيد قياسي. والعبارة 2 صحيحة.\n• (د) خلط في العبارة 4 بين توحيد الكتابة وتوحيد المقياس.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13,
+        21
+      ],
+      "primaryPage": 21,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "مدى حداثة البيانات يعتمد على الخدمة",
+        "page": 21
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-55",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 55,
+    "title": "سجل تحضير من خمسة أسطر",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-5-1-01",
+      "concept-5-2-01",
+      "concept-5-2-03",
+      "concept-5-2-05",
+      "concept-5-3-03"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "سجل تحضير استطلاع جُلب عبر API:\nالسجلات الواصلة: 500\nنسخ زائدة ثبت أنها تكرار غير مقصود: 20 (حُذفت)\nسجلات بلا عمر بعد ذلك: 48 (حُذفت لأنها متفرقة ولا تسبب تحيزًا)\nأعمار بعيدة في السجلات الباقية: 6، ثبت خطأ 2 منها ولا يمكن تصحيحهما\nكم سجلًا يدخل في تحليل العمر، وما نسبة الفقد بين السجلات بعد حذف النسخ الزائدة؟",
+    "options": [
+      "426 سجلًا، ونسبة الفقد 10%",
+      "430 سجلًا، ونسبة الفقد 9.6%",
+      "430 سجلًا، ونسبة الفقد 10%",
+      "432 سجلًا، ونسبة الفقد 10%"
+    ],
+    "answer": "430 سجلًا، ونسبة الفقد 10%",
+    "correctAnswer": 2,
+    "correctAnswerText": "430 سجلًا، ونسبة الفقد 10%",
+    "misconceptionTrap": "حذف كل بعيد، أو حساب النسبة على عدد السجلات قبل إزالة التكرار.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n430 سجلًا، ونسبة الفقد 10%\n\n**توضيح المعلومة وفهمها ببساطة:**\n500 − 20 = 480، ثم 480 − 48 − 2 = 430، ونسبة الفقد 48 ÷ 480 = 10%. فلا يُحذف من الأعمار البعيدة إلا ما ثبت خطؤه؛ لأن القيم الشاذة «ليست أخطاء بالضرورة» (ص 13).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) حذف الأعمار البعيدة الستة، مع أن 4 منها لم يثبت خطؤها.\n• (ب) قسم 48 على 500، والمطلوب بعد حذف النسخ الزائدة أي على 480.\n• (د) توقف بعد حذف السجلات الناقصة (480 − 48) وترك العمرين الخاطئين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        13
+      ],
+      "primaryPage": 13,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ليست أخطاء بالضرورة",
+        "page": 13
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-56",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 56,
+    "title": "أربع جمل من دفتر الفريق",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-5-1-07",
+      "concept-5-2-02",
+      "concept-5-3-04",
+      "concept-5-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "في دفتر فريق: (أ) «صارت القيمة 1.5، أي أعلى من المتوسط بانحراف معياري ونصف»، (ب) «صار 2026/4/1 و01 Apr 2026 شيئًا واحدًا»، (ج) «هذا المسار في الخدمة يستقبل طلبات الطقس»، (د) «كل اسم في الكشف فرصته مساوية لغيره». ما المفاهيم بالترتيب؟",
+    "options": [
+      "تحجيم Min–Max، توحيد صيغة، نقطة نهاية، معاينة عشوائية بسيطة",
+      "توحيد صيغة، توحيد قياسي، نقطة نهاية، معاينة عشوائية بسيطة",
+      "توحيد قياسي، توحيد صيغة، رابط المصدر، معاينة عشوائية بسيطة",
+      "توحيد قياسي، توحيد صيغة، نقطة نهاية، معاينة عشوائية بسيطة"
+    ],
+    "answer": "توحيد قياسي، توحيد صيغة، نقطة نهاية، معاينة عشوائية بسيطة",
+    "correctAnswer": 3,
+    "correctAnswerText": "توحيد قياسي، توحيد صيغة، نقطة نهاية، معاينة عشوائية بسيطة",
+    "misconceptionTrap": "الاعتماد على اللفظ المشترك «توحيد» أو «عنوان».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتوحيد قياسي، توحيد صيغة، نقطة نهاية، معاينة عشوائية بسيطة\n\n**توضيح المعلومة وفهمها ببساطة:**\nفي التوحيد القياسي «تمثل القيمة الجديدة عدد الانحرافات المعيارية عن المتوسط» (ص 14)، ونقطة النهاية «عنوان أو مسار محدد في API يستقبل نوعًا معينًا من الطلبات» (ص 21).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) ناتج Min–Max بين 0 و1، والقيمة 1.5 خارج النطاق وتقاس بالانحراف المعياري.\n• (ب) بدّل بين التوحيدين: (أ) عن المقياس و(ب) عن كتابة التاريخ.\n• (ج) رابط المصدر يُذكر في الإسناد، أما ما يستقبل الطلبات فهو نقطة النهاية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        14,
+        21
+      ],
+      "primaryPage": 14,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تمثل القيمة الجديدة عدد الانحرافات المعيارية عن المتوسط",
+        "page": 14
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-57",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 57,
+    "title": "مرخّصة ومنسوبة ومتحيزة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-3-06",
+      "concept-5-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد تكون عينة دراسة متحيزة مع أن بياناتها منشورة بترخيص واضح وإسناد كامل.\nالعبارة الثانية: يساعد ذكر المصدر القارئ على العثور على البيانات ومراجعة التحليل.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "قبول فائدة الإسناد تفسيرًا لبقاء التحيز، مع أنها قد تكشفه ولا تسببه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن سبب الأولى أن التحيز ينشأ من طريقة الاختيار، ولا يمنعه ترخيص ولا إسناد. لذلك «تظل جودة البيانات والمنهج بحاجة إلى تقييم مستقل» (ص 22).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        22
+      ],
+      "primaryPage": 22,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تظل جودة البيانات والمنهج بحاجة إلى تقييم مستقل",
+        "page": 22
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-58",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 58,
+    "title": "تحضير متقن لسؤال آخر",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-5-1-01",
+      "concept-5-2-01",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد تكون نتيجة بيانات مفتوحة نُظفت بدقة مضللة إذا لم تناسب السؤال.\nالعبارة الثانية: للتنظيف سلسلة خطوات ثابتة تصلح بترتيبها لكل البيانات.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "correctAnswer": 2,
+    "correctAnswerText": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "misconceptionTrap": "فهم الخطوات المقترحة على أنها ترتيب إلزامي لكل حالة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى صحيحة، والثانية خاطئة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى صحيحة: «إذا كانت البيانات غير مناسبة للسؤال أو منخفضة الجودة، فقد تكون النتائج مضللة مهما كان التنظيم والتحليل دقيقين» (ص 5). والثانية خاطئة: «لا توجد سلسلة إصلاح واحدة تناسب كل البيانات» (ص 12).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5,
+        12
+      ],
+      "primaryPage": 5,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إذا كانت البيانات غير مناسبة للسؤال أو منخفضة الجودة، فقد تكون النتائج مضللة مهما كان التنظيم والتحليل دقيقين",
+        "page": 5
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-59",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 59,
+    "title": "أربع صفات لجدول واحد",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-5-1-03",
+      "concept-5-1-06",
+      "concept-5-2-01",
+      "concept-5-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "يمكن أن يكون جدول واحد بيانات ثانوية بالنسبة لك، ومفتوحًا، وخاليًا من القيم المفقودة والمكررة، ومبنيًا على عينة متحيزة في الوقت نفسه.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "الظن أن «مفتوح» أو «منظف» ينفي «متحيز».",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nكل صفة تجيب عن سؤال مختلف: غرض الجمع، والترخيص، وحالة الجدول، وطريقة الاختيار. ولذلك تُفحص الثانوية في «طريقة جمعها وتعريفاتها ونقصها وتحيزاتها» (ص 5) ولو كانت مفتوحة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        5
+      ],
+      "primaryPage": 5,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "طريقة جمعها وتعريفاتها ونقصها وتحيزاتها",
+        "page": 5
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-5-link-60",
+    "lessonId": "chapter-5-connections",
+    "lessonNumber": "5-connections",
+    "index": 60,
+    "title": "قبل أن تصدق 92%",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-5-1-06",
+      "concept-5-2-03",
+      "concept-5-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "قرأت: «92% من شباب المدينة يفضلون التعلم عبر الإنترنت، حسب استطلاع على الويب، بعد استبعاد الردود الناقصة»، دون مصدر. اكتب ثلاثة أسئلة تطرحها قبل التصديق، سؤالًا من كل درس، واذكر مع كل سؤال الإجابة التي تجعلك تشك في النتيجة.",
+    "options": [],
+    "answer": "من 5-1: من شارك وكيف اختير؟ أشك إذا شارك من رغب فقط، لأن ذلك تحيز اختيار ذاتي يستبعد غير المهتمين ومن لم يروا الاستطلاع، فلا يصح التعميم على شباب المدينة.\nمن 5-2: كم ردًا ناقصًا استُبعد، وما سببه ونمطه؟ أشك إذا كان العدد كبيرًا أو تركز في فئة معينة، لأن الحذف قد يفقد معلومات مهمة أو يسبب تحيزًا.\nمن 5-3: من الناشر، وما اسم المجموعة وتاريخها ورابطها؟ أشك إذا لم أجد ما يسمح بالعثور على البيانات ومراجعتها، مع أن وجود المصدر وحده لا يثبت الموثوقية.",
+    "modelAnswer": "من 5-1: من شارك وكيف اختير؟ أشك إذا شارك من رغب فقط، لأن ذلك تحيز اختيار ذاتي يستبعد غير المهتمين ومن لم يروا الاستطلاع، فلا يصح التعميم على شباب المدينة.\nمن 5-2: كم ردًا ناقصًا استُبعد، وما سببه ونمطه؟ أشك إذا كان العدد كبيرًا أو تركز في فئة معينة، لأن الحذف قد يفقد معلومات مهمة أو يسبب تحيزًا.\nمن 5-3: من الناشر، وما اسم المجموعة وتاريخها ورابطها؟ أشك إذا لم أجد ما يسمح بالعثور على البيانات ومراجعتها، مع أن وجود المصدر وحده لا يثبت الموثوقية.",
+    "keyPoints": [
+      "تحيز الاختيار الذاتي في استطلاع الويب",
+      "مقدار الردود المستبعدة وسببها ونمطها",
+      "عناصر الإسناد التي تسمح بالمراجعة",
+      "وجود المصدر لا يثبت الموثوقية وحده"
+    ],
+    "misconceptionTrap": "الانبهار بارتفاع النسبة ودقة الحساب دون سؤال عن مراحل الوصول إليها.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nمثال الكتاب للاختيار الذاتي: «في استطلاع عبر الويب، يستجيب فقط من لديهم اهتمام عالٍ» (ص 7)، والحذف يصح إذا كان «لا يفقد معلومات مهمة أو يسبب تحيزًا مهمًا» (ص 13)، والمصدر يساعد على المراجعة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-5-connections",
+      "pages": [
+        7,
+        13
+      ],
+      "primaryPage": 7,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "في استطلاع عبر الويب، يستجيب فقط من لديهم اهتمام عالٍ",
+        "page": 7
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  }
+]

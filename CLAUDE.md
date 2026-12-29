@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-An Arabic (RTL) study site for Egyptian Ministry textbooks, organised as **grade (الصف) → book → part (الترم) → companion books** (e.g. «كتيب التقييمات»). The first book is «البرمجة والذكاء الاصطناعي — الصف الثاني الثانوي», with both parts available: term 1 (4 chapters, 14 lessons, 95 pages + the official assessments booklet) and term 2 (3 chapters, 9 lessons, 77 pages; its assessments booklet is "coming soon" — no authored deep-comprehension questions or storylines yet either, so those lessons show an empty state). Next.js 15 App Router + React 19 + Tailwind 4, built as a fully static export (`output: "export"`) and deployed to GitHub Pages with PWA/offline support. There is no backend and no database. Progress is stored in `localStorage` and offline-pack metadata in IndexedDB.
+An Arabic (RTL) study site for Egyptian Ministry textbooks, organised as **grade (الصف) → book → part (الترم) → companion books** (e.g. «كتيب التقييمات»). The first book is «البرمجة والذكاء الاصطناعي — الصف الثاني الثانوي», with both parts available: term 1 (4 chapters, 14 lessons, 95 pages + the official assessments booklet) and term 2 (3 chapters, 9 lessons, 77 pages; its assessments booklet is "coming soon" — no authored deep-comprehension questions or storylines yet either, so those lessons show an empty state and a unit's bank holds only its unit-review questions). Next.js 15 App Router + React 19 + Tailwind 4, built as a fully static export (`output: "export"`) and deployed to GitHub Pages with PWA/offline support. There is no backend and no database. Progress is stored in `localStorage` and offline-pack metadata in IndexedDB.
 
 Project docs (in Arabic): `rules.md` (the original product brief), `HOW_TO_EDIT_DATA.md` (question schema and allowed enum values), `book-sources/RULES.md` (provenance rules). Feature spec/plan/tasks: `specs/001-multi-grade-catalog/`.
 
@@ -47,8 +47,8 @@ book-sources/
       authored/  deep-questions/chapter-N/lesson-X-Y.json, simulators.json, storylines/chapter-N.json,
                  committee-questions.json,
                  trap-questions/chapter-N.json  («تركات الامتحان» tab on the exams page; src/lib/traps.ts validates)
-                 unit-reviews/chapter-N/{review,questions}.json  (one-page unit review + 60 cross-lesson questions;
-                                                                  src/lib/unit-review.ts validates; so far chapter 4 only;
+                 unit-reviews/chapter-N/{review,questions}.json  (one-page unit review + 60 cross-lesson exam questions,
+                                                                  every unit of both terms; src/lib/unit-review.ts validates;
                                                                   the questions show in the chapter page bank as «ربط الدروس»)
     06-build-modules/chapterN.mjs → scripts/generate-official-curriculum.mjs --part <key>
     07-validation/                               SHA-256 hashes + provenance (scripts/generate-source-manifest.mjs)
@@ -95,10 +95,13 @@ public/data/<grade>/<book>/<part>/
 - `trailingSlash: true` and `images.unoptimized: true` are required by the static export.
 - `public/sw.js` has `APP_VERSION` / `CONTENT_VERSION`, and `src/lib/offline-db.ts` has `APP_VERSION` / `CURRENT_CONTENT_VERSION`. They must match (verify:pwa checks). Bump them together when the SW or pack format changes; bumping `APP_VERSION` deletes old caches on activate.
 - Offline packs are per part: `scripts/build.mjs` walks `out/` and writes `out/offline/<grade>__<book>__<part>.json` (every page `index.html` + `index.txt` RSC payload, the part's data JSON, images and all `_next/static` assets, including lazy chunks). The SW caches them in `ai-curriculum-pack-v<APP_VERSION>::<partKey>`; IndexedDB stores `{partKey, contentHash}` so a changed part shows "تحديث متاح". `/data/**/*.json` is stale-while-revalidate.
+- `scripts/build.mjs` then runs `reveal-streamed-content.mjs`: `app/loading.tsx` makes the export stream every page as skeleton + hidden content, which React shows about 2 s late; the script puts the content in place in the HTML. It warns when React's markup no longer matches.
+- In `sw.js`, a failed or timed-out request marks the connection bad for 30 s, so cached copies are served at once (Wi-Fi without internet). Offline, pages come from the pack caches before the shell cache, because a pack holds one complete build. Look caches up by exact url: `ignoreSearch` scans the whole cache.
 - The repo lives in OneDrive on Windows, so builds are forced single-threaded (`scripts/build.mjs`, `experimental.cpus/workerThreads` in `next.config.ts`), dev uses polling file watching, data writes retry and skip unchanged files, and Playwright uses one worker. Keep these workarounds in place.
 
 ## Conventions
 
 - Path alias `@/*` → `src/*`. TypeScript strict. ESLint allows `any` and warns on unused variables.
+- A lesson number shown after Arabic text goes through `lessonNo()` (`src/lib/bidi.ts`), otherwise «6-1» is drawn as «1-6»; `build-data.ts` does the same for every string in the data.
 - UI text is Arabic and `dir="rtl"`. Mobile-first (the e2e project runs a Pixel 7 viewport).
 - Files are LF.

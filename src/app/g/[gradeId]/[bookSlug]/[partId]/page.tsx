@@ -18,6 +18,7 @@ import { ContentIcon } from "@/components/common/ContentIcon";
 import { Breadcrumbs } from "@/components/catalog/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, pageMetadata, partTrail } from "@/lib/seo";
+import { lessonNo } from "@/lib/bidi";
 
 interface Props {
   params: Promise<PartRouteParams>;
@@ -87,7 +88,7 @@ export default async function PartHomePage({ params }: Props) {
                 href={lessonHref(part.key, firstChapter.id, firstLesson.slug)}
                 className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-bold text-sm shadow-xl shadow-indigo-600/30 transition-all flex items-center gap-2 group"
               >
-                <span>ابدأ دراسة الدرس الأول ({firstLesson.number})</span>
+                <span>ابدأ دراسة الدرس الأول ({lessonNo(firstLesson.number)})</span>
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
               </Link>
             )}

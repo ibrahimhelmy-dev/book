@@ -58,11 +58,20 @@ const formatDate = (iso: string) =>
     minute: "2-digit",
   });
 
-/** Lookup keys a cached url may be stored under (the SW also stores directory pages without the slash). */
+/** Lookup keys a cached url may be stored under (packs from older versions also hold pages without the slash). */
 function cacheKeysFor(url: string): string[] {
   const full = new URL(url, window.location.href).href;
   if (full.endsWith("/") && new URL(full).pathname !== "/") return [full, full.slice(0, -1)];
   return [full];
+}
+
+/** Asks the browser not to evict the downloaded packs when the device runs low on space. */
+async function requestPersistentStorage() {
+  try {
+    if (navigator.storage?.persist && !(await navigator.storage.persisted())) await navigator.storage.persist();
+  } catch {
+    /* not supported: the pack still works, the browser just may evict it */
+  }
 }
 
 /** Keeps the phone screen on while a pack downloads (a locked screen freezes the page). */
@@ -182,7 +191,7 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
     batchIndex: number,
     onProgress: (done: number) => void
   ) =>
-    new Promise<void>((resolve) => {
+    new Promise<void>((resolve, reject) => {
       let timer: ReturnType<typeof setTimeout> | null = null;
       const finish = () => {
         if (timer) clearTimeout(timer);
@@ -203,6 +212,8 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
           arm();
           onProgress(event.data.completed || 0);
         } else if (event.data.type === "OFFLINE_PACK_COMPLETE") {
+          // A full device: stop here instead of failing every remaining file one by one
+          if (event.data.quotaExceeded) reject(new DOMException("Storage is full", "QuotaExceededError"));
           finish();
         }
       }
@@ -223,9 +234,7 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
         try {
           const resp = await fetch(url, { cache: "no-cache" });
           if (resp.status === 200) {
-            const [fullKey, noSlashKey] = cacheKeysFor(url);
-            await cache.put(fullKey, resp.clone());
-            if (noSlashKey) await cache.put(noSlashKey, resp.clone());
+            await cache.put(cacheKeysFor(url)[0], resp);
           }
         } catch (e: any) {
           if (e?.name === "QuotaExceededError") throw e;
@@ -258,6 +267,7 @@ export function OfflinePackModal({ part, isOpen, onClose }: Props) {
     const runId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
     let batchCount = 0;
     const wakeLock = await requestWakeLock();
+    await requestPersistentStorage();
 
     /** Downloads `urls` in batches; progress counts against `total`. */
     const downloadAll = async (urls: string[], label: string) => {

@@ -1,0 +1,3218 @@
+[
+  {
+    "id": "unit-6-link-01",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 1,
+    "title": "ثلاث ساعات بين التقدير والنموذج",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-2-02",
+      "concept-6-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "قدّر باحث متوسط زمن المذاكرة اليومي في مجتمع الطلاب من عينة بـ 3 ساعات، ثم بالفترة من 2.6 إلى 3.4 ساعة بمستوى ثقة 95%، ثم بنى نموذجًا يتنبأ بالدرجة من زمن المذاكرة. أي العبارات صحيحة؟\n(1) القيمة 3 ساعات تقدير نقطي لا يُظهر وحده عدم اليقين.\n(2) احتمال أن تحتوي هذه الفترة بعينها المتوسط الحقيقي 95%.\n(3) زمن المذاكرة متغير تفسيري في النموذج، وليس سببًا مثبتًا للدرجة.\n(4) زمن المذاكرة متغير الاستجابة؛ لأنه الخاصية التي قدّرها الباحث أولًا.",
+    "options": [
+      "1 و2 و3 فقط",
+      "1 و4 فقط",
+      "2 و3 فقط",
+      "1 و3 فقط"
+    ],
+    "answer": "1 و3 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "1 و3 فقط",
+    "misconceptionTrap": "قراءة مستوى الثقة احتمالًا لفترة واحدة، والخلط بين الخاصية المقدّرة ومتغير الاستجابة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nمستوى الثقة يصف «أداء طريقة بناء الفترات عند تكرار أخذ العينات، لا احتمالًا لاحقًا لاحتواء فترة بعينها» (ص 27). والمتغير التفسيري «لا يمثل سببًا مثبتًا بمجرد دخوله النموذج» (ص 35).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 2 نقلت نسبة 95% من أداء الطريقة عند تكرارها إلى فترة واحدة بعينها.\n• (ب) العبارة 4 خاطئة؛ فالمتغير الذي يتنبأ النموذج بقيمته هو الدرجة، والعبارة 3 صحيحة.\n• (ج) العبارة 2 خاطئة لأن 95% تصف الطريقة، والعبارة 1 صحيحة فلا يجوز تركها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        27,
+        35
+      ],
+      "primaryPage": 27,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "أداء طريقة بناء الفترات عند تكرار أخذ العينات، لا احتمالًا لاحقًا لاحتواء فترة بعينها",
+        "page": 27
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-02",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 2,
+    "title": "فترة للمتوسط وخطأ للنموذج",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-1-01",
+      "concept-6-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "جاء في تقرير: «يقع متوسط إنفاق الأسرة في المجتمع بين 480 و520 جنيهًا بمستوى ثقة 95%، ونموذج التنبؤ بإنفاق الأسرة له MAE = 60 جنيهًا». أي العبارات صحيحة؟\n(1) عرض الفترة 40 جنيهًا، وهو نفسه متوسط خطأ النموذج.\n(2) الفترة تقدّر متوسط المجتمع، ولا تحدد إنفاق 95% من الأسر.\n(3) لا يتجاوز خطأ النموذج 60 جنيهًا في أي أسرة.\n(4) متوسط القيم المطلقة للفروق بين المتوقع والفعلي 60 جنيهًا.",
+    "options": [
+      "2 و4 فقط",
+      "1 و2 فقط",
+      "2 و3 و4 فقط",
+      "3 و4 فقط"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "تحويل متوسط الخطأ إلى حد أقصى، وتحويل فترة المتوسط إلى مدى للأفراد.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتقدير الفاصل «تقدير أن خصائص المجتمع تقع ضمن مدى معين (فاصل)» (ص 27)، والخاصية هنا هي المتوسط. وMAE هو «متوسط القيم المطلقة للفروق بين القيم المتوقعة والفعلية» (ص 37)، والمتوسط لا يمنع خطأ أكبر منه.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) عرض الفترة يخص تقدير المتوسط، أما خطأ النموذج فهو 60 جنيهًا لا 40.\n• (ج) العبارة 3 حوّلت المتوسط إلى حد أقصى، وقد يزيد خطأ أسرة معينة على 60.\n• (د) العبارة 3 خاطئة لأن MAE متوسط لا سقف، والعبارة 2 صحيحة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        27,
+        37
+      ],
+      "primaryPage": 27,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقدير أن خصائص المجتمع تقع ضمن مدى معين (فاصل)",
+        "page": 27
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-03",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 3,
+    "title": "قيمة واحدة في درسين",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-2-01",
+      "concept-6-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: عرض تقدير نقطي للمتوسط، أو قيمة تنبأ بها نموذج انحدار، من دون أي بيان آخر لا يكفي للثقة بالرقم.\nالعبارة الثانية: القيمة الواحدة لا تُظهر بنفسها عدم يقين التقدير ولا حجم خطأ التنبؤ.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "الظن أن العبارتين عن موضوعين منفصلين، مع أن الثانية سبب واحد يجمع الحالتين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتقدير النقطي «سهل الفهم لأنه يُعرض كقيمة واحدة، ولكن عدم يقين التقدير يكون غير مرئي» (ص 28)، وكذلك يحتاج التنبؤ إلى مؤشر للخطأ؛ إذ «يشير كل من RMSE وMAE إلى حجم أخطاء التنبؤ» (ص 37). فغياب هذين البيانين هو سبب عدم الكفاية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        37
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "سهل الفهم لأنه يُعرض كقيمة واحدة، ولكن عدم يقين التقدير يكون غير مرئي",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-04",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 4,
+    "title": "أربعة فروع ومعادلة",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-2-06",
+      "concept-6-2-08"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "عينة من 4 فروع لمكتبة، ونموذج المبيعات y = 2x + 10:\nx (عدد الإعلانات): 5، 10، 15، 20\ny الفعلية: 22، 27، 40، 43\nما قيمة MAE للنموذج؟ وما التقدير النقطي لمتوسط المبيعات الفعلي في المجتمع؟",
+    "options": [
+      "MAE = 2، والتقدير النقطي 33",
+      "MAE = 3، والتقدير النقطي 35",
+      "MAE = 3، والتقدير النقطي 33",
+      "MAE = 4، والتقدير النقطي 33"
+    ],
+    "answer": "MAE = 3، والتقدير النقطي 33",
+    "correctAnswer": 2,
+    "correctAnswerText": "MAE = 3، والتقدير النقطي 33",
+    "misconceptionTrap": "جمع الفروق بإشاراتها، أو حساب متوسط العينة من القيم المتوقعة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nMAE = 3، والتقدير النقطي 33\n\n**توضيح المعلومة وفهمها ببساطة:**\nالقيم المتوقعة 20، 30، 40، 50، والفروق المطلقة 2، 3، 0، 7، فمجموعها 12 ÷ 4 = 3. ومتوسط الفعلي 132 ÷ 4 = 33، لأن التقدير النقطي «تقدير خاصية للمجتمع بقيمة واحدة تحسب من العينة» (ص 27)، وMAE «متوسط القيم المطلقة للفروق بين القيم المتوقعة والفعلية» (ص 37).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) جمع الفروق بإشاراتها (سالب 8 ÷ 4) فألغى بعضها بعضًا، والمطلوب قيمها المطلقة.\n• (ب) الرقم 35 متوسط القيم المتوقعة، والتقدير يُحسب من بيانات العينة الفعلية.\n• (د) قسم مجموع الأخطاء 12 على 3 لأنه أسقط الفرع الذي خطؤه صفر، والفروع 4.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        27,
+        37
+      ],
+      "primaryPage": 27,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تقدير خاصية للمجتمع بقيمة واحدة تحسب من العينة",
+        "page": 27
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-05",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 5,
+    "title": "حد 0.01 ومعامل 4",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-1-04",
+      "concept-6-1-10",
+      "concept-6-2-07",
+      "concept-6-2-08"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "حدد باحث α = 0.01 قبل التحليل، ثم اختبر H₀: «لا علاقة بين x وy» فحصل على p = 0.03، وكان النموذج المقدّر y = 4x + 12. ما الحكم؟ وما تغير القيمة المتوقعة المرتبط بزيادة x وحدتين؟",
+    "options": [
+      "نرفض H₀، والتغير 8 وحدات",
+      "لا نرفض H₀، والتغير 20 وحدة",
+      "نرفض H₀، والتغير 20 وحدة",
+      "لا نرفض H₀، والتغير 8 وحدات"
+    ],
+    "answer": "لا نرفض H₀، والتغير 8 وحدات",
+    "correctAnswer": 3,
+    "correctAnswerText": "لا نرفض H₀، والتغير 8 وحدات",
+    "misconceptionTrap": "استعمال 0.05 لأنها شائعة، وإدخال نقطة التقاطع في حساب التغير.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nلا نرفض H₀، والتغير 8 وحدات\n\n**توضيح المعلومة وفهمها ببساطة:**\n0.03 > 0.01 فالحكم «عدم رفض فرضية العدم (لا يمكن القول بوجود دلالة إحصائية)» (ص 29). والمعامل «يصف مقدار تغير التنبؤ المرتبط بزيادة وحدة واحدة منه» (ص 36)، فالتغير 4 × 2 = 8، والثابت 12 لا يتغير.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) قارن p بالقيمة الشائعة 0.05، والحد الذي اختاره الباحث مسبقًا هو 0.01.\n• (ب) أضاف نقطة التقاطع (4 × 2 + 12)، وهي ثابتة لا تدخل في مقدار التغير.\n• (ج) خطآن معًا: استعمال حد 0.05 بدل 0.01، وإدخال الثابت 12 في التغير.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        36
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عدم رفض فرضية العدم (لا يمكن القول بوجود دلالة إحصائية)",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-06",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 6,
+    "title": "من الفرضية إلى التنبؤ",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-1-10",
+      "concept-6-2-01"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "قرر فريق أن يختبر أولًا هل ترتبط الحرارة بالمبيعات، ثم يبني نموذجًا للتنبؤ. ما الترتيب الصحيح؟\n(1) حساب p بعد فحص افتراضات الاختبار، ثم الحكم.\n(2) الاعتماد على النموذج في التنبؤ داخل نطاق بياناته.\n(3) صياغة H₀ «لا علاقة» وH₁.\n(4) تقدير معاملات الخط بالمربعات الصغرى.\n(5) تحديد α.\n(6) فحص أخطاء التنبؤ على بيانات لم تستخدم في الملاءمة.",
+    "options": [
+      "3 ← 1 ← 5 ← 4 ← 6 ← 2",
+      "3 ← 5 ← 1 ← 4 ← 2 ← 6",
+      "3 ← 5 ← 1 ← 4 ← 6 ← 2",
+      "5 ← 3 ← 1 ← 4 ← 6 ← 2"
+    ],
+    "answer": "3 ← 5 ← 1 ← 4 ← 6 ← 2",
+    "correctAnswer": 2,
+    "correctAnswerText": "3 ← 5 ← 1 ← 4 ← 6 ← 2",
+    "misconceptionTrap": "تأخير α إلى ما بعد النتيجة، أو استعمال النموذج فور إنشائه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 ← 5 ← 1 ← 4 ← 6 ← 2\n\n**توضيح المعلومة وفهمها ببساطة:**\nيبدأ الاختبار بالفرضيتين «قبل النظر إلى النتيجة» (ص 28) ثم α ثم p والحكم. وبعد تقدير الخط: «تأكد من دقته باستخدام مؤشرات التقييم وتحقق من صلاحيته في ضوء الغرض» (ص 37).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) حدد α بعد معرفة p والحكم، وα يُحدد مسبقًا.\n• (ب) اعتمد على التنبؤ قبل فحص أخطائه، والنموذج لا يكتمل بمجرد إنشائه.\n• (د) قدّم الحد على الفرضيتين، وأول خطوة في التسلسل هي صياغة H₀ وH₁.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        37
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "قبل النظر إلى النتيجة",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-07",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 7,
+    "title": "ثلاثة أخطاء في شركة توصيل",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-6-1-07",
+      "concept-6-1-08",
+      "concept-6-2-01",
+      "concept-6-2-05"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "وقعت في شركة توصيل ثلاث حالات:\n(أ) أعلنت الشركة أن متوسطي زمن الطريقين مختلفان، والواقع أنهما متساويان.\n(ب) توقع نموذجها وصول طلب بعد 30 دقيقة، فوصل بعد 36.\n(ج) لم ترفض «لا علاقة بين المنطقة ونوع المركبة»، والعلاقة موجودة في الواقع.\nما المفهوم المقابل لكل حالة بالترتيب؟",
+    "options": [
+      "خطأ من النوع الثاني، ثم متبقٍّ، ثم خطأ من النوع الأول",
+      "خطأ من النوع الأول، ثم RMSE، ثم خطأ من النوع الثاني",
+      "خطأ من النوع الأول، ثم خطأ من النوع الثاني، ثم متبقٍّ",
+      "خطأ من النوع الأول، ثم متبقٍّ، ثم خطأ من النوع الثاني"
+    ],
+    "answer": "خطأ من النوع الأول، ثم متبقٍّ، ثم خطأ من النوع الثاني",
+    "correctAnswer": 3,
+    "correctAnswerText": "خطأ من النوع الأول، ثم متبقٍّ، ثم خطأ من النوع الثاني",
+    "misconceptionTrap": "اعتبار كل «خطأ» شيئًا واحدًا: خطأ حكم على فرضية، أو فرق تنبؤ في حالة، أو مؤشر للنموذج كله.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nخطأ من النوع الأول، ثم متبقٍّ، ثم خطأ من النوع الثاني\n\n**توضيح المعلومة وفهمها ببساطة:**\nالنوع الأول «رفض فرضية العدم بينما تكون في الواقع صحيحة» (ص 29)، والثاني عدم رفضها وهي خاطئة، «والمتبقّي هو الفرق بين القيمة الفعلية والقيمة المتوقعة» (ص 36)، وهو هنا 36 − 30 = 6 دقائق.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل النوعين؛ ففي (أ) رُفضت H₀ وهي صحيحة، وفي (ج) لم تُرفض وهي خاطئة.\n• (ب) الفرق هنا لطلب واحد، أما RMSE فمؤشر يُحسب من متوسط مربعات الفروق في الحالات.\n• (ج) بدّل (ب) و(ج): الفرق بين 36 و30 متبقٍّ، وعدم رفض فرضية خاطئة خطأ حكم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        36
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "رفض فرضية العدم بينما تكون في الواقع صحيحة",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-08",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 8,
+    "title": "خفض الخطأين معًا",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-6-1-09",
+      "concept-6-1-08",
+      "concept-6-2-05",
+      "concept-6-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد فريق، في دراسته القادمة، أن يحاول خفض احتمالي خطأ النوعين الأول والثاني معًا، وأن يُظهر لصاحب القرار مؤشر خطأ يكشف الأخطاء الكبيرة النادرة في نموذجه. أي خطة أقرب إلى المطلبين؟",
+    "options": [
+      "زيادة حجم العينة، وعرض RMSE للنموذج",
+      "خفض α مع ثبات حجم العينة، وعرض RMSE للنموذج",
+      "زيادة حجم العينة، وعرض MAE وحده للنموذج",
+      "زيادة حجم العينة، وعرض R² وحده للنموذج"
+    ],
+    "answer": "زيادة حجم العينة، وعرض RMSE للنموذج",
+    "correctAnswer": 0,
+    "correctAnswerText": "زيادة حجم العينة، وعرض RMSE للنموذج",
+    "misconceptionTrap": "الظن أن تشديد α يخفض الخطأين، أو أن كل مؤشرات النموذج تكشف الأخطاء الكبيرة بالقدر نفسه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nزيادة حجم العينة، وعرض RMSE للنموذج\n\n**توضيح المعلومة وفهمها ببساطة:**\n«يمكن تحسين التصميم أو زيادة حجم العينة أحيانًا لتقليل كليهما» (ص 29)، أما المؤشر المناسب فلأن «RMSE يميل إلى إعطاء وزن أكبر للفروق الكبيرة» (ص 37).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) خفض α وحده يقلل النوع الأول، لكنه قد يزيد احتمال النوع الثاني.\n• (ج) MAE أقل تأثرًا بالفروق الكبيرة، فلا يبرز ما يخشاه صاحب القرار.\n• (د) R² يصف التباين المفسَّر، لا حجم أخطاء التنبؤ الكبيرة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        37
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يمكن تحسين التصميم أو زيادة حجم العينة أحيانًا لتقليل كليهما",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-09",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 9,
+    "title": "نسبتان بقيمة 95%",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كما أن مستوى ثقة 95% يعني أن نحو 95% من الفترات المبنية بالطريقة نفسها عند تكرار العينات ستحتوي القيمة الحقيقية، فإن R² = 0.95 يعني أن نحو 95% من تنبؤات النموذج ستطابق القيم الفعلية.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "الجزء الأول صحيح، أما R² = 0.95 فيعني أن النموذج يفسر 95% من التباين في البيانات، ولا يحدد عدد التنبؤات المطابقة.",
+    "misconceptionTrap": "قياس R² على مستوى الثقة لمجرد أن كليهما يُكتب نسبة.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nR² «يوضح مقدار التباين الذي يفسره النموذج مقارنة بنموذج مرجعي» (ص 37)، فلا يعدّ التنبؤات الصحيحة. أما مستوى الثقة فيعدّ الفترات عند التكرار: «فستحتوي نحو 95% من الفترات على القيمة الحقيقية» (ص 27).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        27,
+        37
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يوضح مقدار التباين الذي يفسره النموذج مقارنة بنموذج مرجعي",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-10",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 10,
+    "title": "ثلاث جمل في كراسة طالب",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-6-1-01",
+      "concept-6-1-02",
+      "concept-6-2-01",
+      "concept-6-2-06"
+    ],
+    "sourceBlockIds": [
+      "link-1"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب طالب: «(أ) قدّرت متوسط الوزن في المجتمع بـ 62 كجم من العينة، فظهر مقدار عدم اليقين. (ب) فترتي بمستوى ثقة 90%، إذن احتمال أن تحتوي هذه الفترة المتوسط الحقيقي 90%. (ج) نموذجي له MAE = 4 كجم، إذن يخطئ في كل شخص 4 كجم». صحح الأخطاء الثلاثة، ثم اذكر الفكرة التي تجمع حاجة التقدير والتنبؤ إلى رقم ثانٍ بجوار القيمة.",
+    "options": [],
+    "answer": "(أ) 62 كجم تقدير نقطي، وعدم اليقين فيه غير مرئي؛ ويُظهره التقدير الفاصل لأن له عرضًا.\n(ب) النسبة 90% تصف الطريقة: لو كررنا أخذ العينات وبناء الفترات مرات كثيرة لاحتوت نحو 90% منها القيمة الحقيقية، وليست احتمالًا لهذه الفترة.\n(ج) MAE متوسط للقيم المطلقة للفروق، فقد يخطئ النموذج أقل من 4 كجم في شخص وأكثر منها في آخر.\nالفكرة الجامعة: القيمة الواحدة لا تكشف مقدار الخطأ الممكن؛ فيحتاج التقدير إلى فترة ثقة، ويحتاج التنبؤ إلى مؤشر خطأ.",
+    "modelAnswer": "(أ) 62 كجم تقدير نقطي، وعدم اليقين فيه غير مرئي؛ ويُظهره التقدير الفاصل لأن له عرضًا.\n(ب) النسبة 90% تصف الطريقة: لو كررنا أخذ العينات وبناء الفترات مرات كثيرة لاحتوت نحو 90% منها القيمة الحقيقية، وليست احتمالًا لهذه الفترة.\n(ج) MAE متوسط للقيم المطلقة للفروق، فقد يخطئ النموذج أقل من 4 كجم في شخص وأكثر منها في آخر.\nالفكرة الجامعة: القيمة الواحدة لا تكشف مقدار الخطأ الممكن؛ فيحتاج التقدير إلى فترة ثقة، ويحتاج التنبؤ إلى مؤشر خطأ.",
+    "keyPoints": [
+      "التقدير النقطي لا يُظهر عدم اليقين، والتقدير الفاصل يُظهره",
+      "مستوى الثقة وصف للطريقة عند التكرار لا لفترة بعينها",
+      "MAE متوسط أخطاء وليس خطأ ثابتًا لكل حالة",
+      "التقدير والتنبؤ يحتاجان معًا إلى بيان يوضح مقدار الخطأ الممكن"
+    ],
+    "misconceptionTrap": "تحويل وصف جماعي (تكرار الطريقة أو متوسط الأخطاء) إلى حكم على حالة واحدة.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالجملة (أ) تخالف أن «عدم يقين التقدير يكون غير مرئي» (ص 28) في التقدير النقطي، والجملة (ب) تخالف أن المستوى يصف الطريقة «لا احتمالًا لاحقًا لاحتواء فترة بعينها» (ص 27)، والجملة (ج) تنسى أن MAE «متوسط القيم المطلقة للفروق بين القيم المتوقعة والفعلية» (ص 37).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        27,
+        28,
+        37
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عدم يقين التقدير يكون غير مرئي",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-11",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 11,
+    "title": "الرياضة والدرجات",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-1-05",
+      "concept-6-1-06",
+      "concept-6-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "نموذج يتنبأ بالدرجة من ساعات الرياضة: R² = 0.93، واختبار H₀ «لا علاقة» أعطى p = 0.002 عند α = 0.01 المحدد مسبقًا. أي العبارات صحيحة؟\n(1) نرفض H₀ وفق α المحدد.\n(2) احتمال صحة H₀ هو 0.2%.\n(3) ثبتت H₁ يقينًا؛ لأن p أصغر كثيرًا من α.\n(4) لا يكفي R² هنا للقول إن الرياضة سبب الدرجات.\n(5) لا تضمن قيمة R² أداء النموذج على بيانات جديدة.",
+    "options": [
+      "1 و2 و4 فقط",
+      "1 و4 و5 فقط",
+      "1 و3 و5 فقط",
+      "4 و5 فقط"
+    ],
+    "answer": "1 و4 و5 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "1 و4 و5 فقط",
+    "misconceptionTrap": "الانتقال من رفض H₀ إلى إثبات H₁، ومن قوة الملاءمة إلى السببية.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و4 و5 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالحكم عند p ≤ α: «نرفض H₀، وتكون النتيجة ذات دلالة إحصائية وفق α المحدد، من دون إثبات H₁ يقينًا» (ص 29). وقيمة R² «لا تكفي وحدها للحكم على النموذج أو أدائه على بيانات جديدة» (ص 37).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 2 جعلت p احتمالًا لصحة H₀، والعبارة 5 صحيحة وتُركت.\n• (ج) العبارة 3 حوّلت الرفض إلى إثبات يقيني لـ H₁، والعبارة 4 صحيحة وتُركت.\n• (د) ترك العبارة 1 مع أن 0.002 أصغر من 0.01 فالحكم هو الرفض.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        37
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "نرفض H₀، وتكون النتيجة ذات دلالة إحصائية وفق α المحدد، من دون إثبات H₁ يقينًا",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-12",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 12,
+    "title": "المظلات والحوادث",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-1-04",
+      "concept-6-2-03",
+      "concept-6-2-09"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "في الأيام التي تزيد فيها مبيعات المظلات تزيد حوادث المرور، ورُفضت H₀ القائلة «لا علاقة بينهما». أي العبارات صحيحة؟\n(1) إدخال مبيعات المظلات متغيرًا تفسيريًا يجعلها سببًا للحوادث.\n(2) قد يكون المطر عاملًا مربكًا يحرك المتغيرين معًا.\n(3) إذا سبقت زيادة المبيعات زيادة الحوادث زمنيًا كفى ذلك لإثبات السببية.\n(4) رفض H₀ دليل إحصائي على العلاقة، وليس بيانًا لسببها.",
+    "options": [
+      "2 و4 فقط",
+      "2 و3 و4 فقط",
+      "1 و2 فقط",
+      "3 و4 فقط"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "اعتبار الأسبقية الزمنية، أو تسمية المتغير «تفسيريًا»، إثباتًا كافيًا للسبب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\n«يحتاج الادعاء السببي إلى تصميم دراسة وأدلة إضافية تسمح بالاستدلال السببي؛ ولا تكفي الملاءمة أو الأسبقية الزمنية وحدهما» (ص 37)، والعامل المربك «سبب ثالث خفي وراء ارتباط ما» (ص 39).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) العبارة 3 خاطئة؛ فالأسبقية الزمنية وحدها لا تكفي للاستدلال السببي.\n• (ج) العبارة 1 خاطئة؛ فدخول المتغير في النموذج لا يجعله سببًا، والعبارة 4 صحيحة.\n• (د) العبارة 3 خاطئة لأن الأسبقية شرط لا يكفي وحده، والعبارة 2 صحيحة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        37,
+        39
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يحتاج الادعاء السببي إلى تصميم دراسة وأدلة إضافية تسمح بالاستدلال السببي؛ ولا تكفي الملاءمة أو الأسبقية الزمنية وحدهما",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-13",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 13,
+    "title": "ملاءمة ودلالة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-12",
+      "concept-6-2-04"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: لا يثبت R² المرتفع أن المتغير التفسيري سبب لتغير متغير الاستجابة.\nالعبارة الثانية: قد تكون نتيجة الاختبار ذات دلالة إحصائية من دون أن تكون مهمة عمليًا.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "ربط العبارتين بالسببية لأن كلتيهما تحذير صحيح من المبالغة في قراءة النتائج.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن عدم إثبات R² للسبب يرجع إلى أن «الانحدار وحده لا يثبت السببية» (ص 37)، لا إلى الفرق بين الدلالة والأهمية: «كون النتيجة ذات دلالة إحصائية وكونها مهمة عمليًا أمران مختلفان» (ص 30).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        30,
+        37
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الانحدار وحده لا يثبت السببية",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-14",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 14,
+    "title": "ماذا يستبعد الرفض؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-6-1-04",
+      "concept-6-1-03",
+      "concept-6-2-09"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد يلائم خط الانحدار بيانات متغيرين ملاءمة جيدة، ويكون وراء ارتباطهما عامل ثالث.\nالعبارة الثانية: رفض فرضية العدم القائلة «لا علاقة» يستبعد وجود عامل ثالث وراء الارتباط.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "correctAnswer": 2,
+    "correctAnswerText": "العبارة الأولى صحيحة، والثانية خاطئة",
+    "misconceptionTrap": "الظن أن رفض «لا علاقة» يجيب أيضًا عن سؤال «لماذا توجد العلاقة؟».",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى صحيحة، والثانية خاطئة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأولى صحيحة لأن العامل المربك «سبب ثالث خفي وراء ارتباط ما» (ص 39) ولا تنفيه الملاءمة. والثانية خاطئة لأن قرار p مقابل α «لا يثبت صحة النتيجة أو أهميتها العملية، ولا يحدد الحقيقة العلمية وحده» (ص 30).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        30,
+        39
+      ],
+      "primaryPage": 39,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "سبب ثالث خفي وراء ارتباط ما",
+        "page": 39
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-15",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 15,
+    "title": "تصميم جديد في يوم عطلة",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-10",
+      "concept-6-2-09"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "عُرض تصميم قديم على مليوني زائر في أيام العمل، وتصميم جديد على مليوني زائر آخرين في أيام العطلة:\nمعدل النقر: القديم 4.00%، الجديد 4.05%\np = 0.01، وα = 0.05 محدد مسبقًا\nأي قراءة تدعمها البيانات؟",
+    "options": [
+      "2000 نقرة إضافية، والفرق دال، ونوع اليوم قد يكون عاملًا مربكًا",
+      "1000 نقرة إضافية، والفرق دال، والتصميم الجديد هو سبب الزيادة",
+      "1000 نقرة إضافية، والفرق غير دال لصغره، ونوع اليوم قد يكون عاملًا مربكًا",
+      "1000 نقرة إضافية، والفرق دال، ونوع اليوم قد يكون عاملًا مربكًا"
+    ],
+    "answer": "1000 نقرة إضافية، والفرق دال، ونوع اليوم قد يكون عاملًا مربكًا",
+    "correctAnswer": 3,
+    "correctAnswerText": "1000 نقرة إضافية، والفرق دال، ونوع اليوم قد يكون عاملًا مربكًا",
+    "misconceptionTrap": "الحكم على الدلالة من صغر الفرق، أو على السبب من الدلالة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1000 نقرة إضافية، والفرق دال، ونوع اليوم قد يكون عاملًا مربكًا\n\n**توضيح المعلومة وفهمها ببساطة:**\n0.05% × 2,000,000 = 1000 نقرة. ومع هذا الحجم «من المرجح أن يكون هذا الفرق ذا دلالة إحصائية» (ص 30) رغم صغره، لكن اختلاف نوع اليوم يترك احتمال «سبب ثالث خفي وراء ارتباط ما» (ص 39).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) ضرب 0.05% في مجموع الزوار (4 ملايين)، والتصميم الجديد رآه مليونان فقط.\n• (ب) الدلالة لا تثبت السبب، والمجموعتان تختلفان في نوع اليوم أيضًا.\n• (ج) الدلالة تُحكم بمقارنة p بـ α، و0.01 أصغر من 0.05 مهما صغر الفرق.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        30,
+        39
+      ],
+      "primaryPage": 30,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "من المرجح أن يكون هذا الفرق ذا دلالة إحصائية",
+        "page": 30
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-16",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 16,
+    "title": "أربعة ادعاءات بلا أسماء",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-12",
+      "concept-6-2-04",
+      "concept-6-2-01"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب محلل عن إعلان: (أ) «نتيجتنا أندر من الحد الذي وضعناه مسبقًا لو لم يكن هناك فرق»، (ب) «خطنا يفسر معظم تباين المبيعات»، (ج) «الزيادة تغطي تكلفة الإعلان»، (د) «الإعلان نفسه هو الذي رفع المبيعات». ما الذي تدّعيه كل عبارة بالترتيب؟",
+    "options": [
+      "ملاءمة، ثم دلالة إحصائية، ثم أهمية عملية، ثم سببية",
+      "دلالة إحصائية، ثم ملاءمة، ثم سببية، ثم أهمية عملية",
+      "دلالة إحصائية، ثم ملاءمة، ثم أهمية عملية، ثم سببية",
+      "أهمية عملية، ثم ملاءمة، ثم دلالة إحصائية، ثم سببية"
+    ],
+    "answer": "دلالة إحصائية، ثم ملاءمة، ثم أهمية عملية، ثم سببية",
+    "correctAnswer": 2,
+    "correctAnswerText": "دلالة إحصائية، ثم ملاءمة، ثم أهمية عملية، ثم سببية",
+    "misconceptionTrap": "التعامل مع الادعاءات الأربعة كأنها درجات من شيء واحد، يثبت أحدها الآخر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nدلالة إحصائية، ثم ملاءمة، ثم أهمية عملية، ثم سببية\n\n**توضيح المعلومة وفهمها ببساطة:**\n(أ) تصف p المقارنة بـ α، و(ب) تصف R² الذي «يوضح مقدار التباين الذي يفسره النموذج» (ص 37)، و(ج) معناها أن الأثر «كبير بما يكفي ليكون له أثر في الواقع» (ص 32)، و(د) ادعاء سببي لا يثبته الانحدار وحده.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل (أ) و(ب): الندرة بافتراض «لا فرق» تخص الاختبار، وتفسير التباين يخص R².\n• (ب) بدّل (ج) و(د): تغطية التكلفة أثر في الواقع، والقول «هو الذي رفع» ادعاء سبب.\n• (د) بدّل (أ) و(ج): تجاوز الحد المسبق دلالة، وقيمة الزيادة للشركة أهمية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        32,
+        37
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يوضح مقدار التباين الذي يفسره النموذج",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-17",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 17,
+    "title": "ما الذي يمنع القفز إلى السبب؟",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-6-1-06",
+      "concept-6-1-03",
+      "concept-6-2-09",
+      "concept-6-2-03"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "لاءم خط الانحدار البيانات وكانت p أصغر من α، فامتنع باحث عن القول «x يسبب y». جميع ما يلي حجة سليمة لامتناعه ما عدا:",
+    "options": [
+      "أن p هي احتمال صحة H₀، وهو احتمال لم يبلغ الصفر",
+      "أن متغيرًا ثالثًا لم يُقَس قد يكون وراء تحرك المتغيرين معًا",
+      "أن مقارنة p بـ α قاعدة إجرائية لا تحدد الحقيقة العلمية وحدها",
+      "أن الادعاء السببي يحتاج إلى تصميم دراسة وأدلة إضافية"
+    ],
+    "answer": "أن p هي احتمال صحة H₀، وهو احتمال لم يبلغ الصفر",
+    "correctAnswer": 0,
+    "correctAnswerText": "أن p هي احتمال صحة H₀، وهو احتمال لم يبلغ الصفر",
+    "misconceptionTrap": "قبول حجة خاطئة لأن النتيجة التي تدعمها (الامتناع عن السببية) صحيحة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nأن p هي احتمال صحة H₀، وهو احتمال لم يبلغ الصفر\n\n**توضيح المعلومة وفهمها ببساطة:**\nالامتناع صحيح، لكن هذه الحجة تخالف نص الكتاب: «القيمة الاحتمالية ليست \"احتمال صحة فرضية العدم\"» (ص 28). أما الحجج الأخرى فمن تنبيهات الدرسين، ومنها أن «الانحدار وحده لا يثبت السببية» (ص 37).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) حجة سليمة؛ هذا هو العامل المربك.\n• (ج) حجة سليمة؛ فالكتاب يصف القرار بهذا الوصف.\n• (د) حجة سليمة؛ فالملاءمة لا تكفي وحدها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        37
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "القيمة الاحتمالية ليست \"احتمال صحة فرضية العدم\"",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-18",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 18,
+    "title": "أداة اختارها المتفوقون",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-10",
+      "concept-6-2-09"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "حدد نادٍ مدرسي α = 0.05، ثم وجد أن متوسط مستخدمي أداته أعلى بدرجة واحدة من 100، وp = 0.04. وتبيّن أن معظم من اختاروا الأداة من المتفوقين أصلًا. أي قرار يحترم قاعدة الاختبار وحدود الدليل معًا؟",
+    "options": [
+      "يعلن الدلالة وفق α، ويؤجل التعميم لمراجعة حجم الأثر وتصميم الدراسة",
+      "يعلن الدلالة وفق α، ويعمم الأداة لأن الاختبار أثبت أنها ترفع الدرجات",
+      "يخفض α إلى 0.01 الآن، ويعلن أن النتيجة غير دالة مراعاةً لصغر الفرق",
+      "يعلن عدم الدلالة لأن الفرق درجة واحدة، ويؤجل التعميم لمراجعة التصميم"
+    ],
+    "answer": "يعلن الدلالة وفق α، ويؤجل التعميم لمراجعة حجم الأثر وتصميم الدراسة",
+    "correctAnswer": 0,
+    "correctAnswerText": "يعلن الدلالة وفق α، ويؤجل التعميم لمراجعة حجم الأثر وتصميم الدراسة",
+    "misconceptionTrap": "إصلاح مشكلة الأهمية أو السبب بتغيير حكم الدلالة نفسه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nيعلن الدلالة وفق α، ويؤجل التعميم لمراجعة حجم الأثر وتصميم الدراسة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالحكم إجرائي: p ≤ α فالنتيجة دالة، وα هي «القيمة الحدية التي يحددها الباحث مسبقًا لقرار رفض H₀» (ص 28). أما التعميم فيحتاج إلى أكثر: «راجع حجم الأثر وفترة الثقة وتصميم الدراسة وآثار القرار» (ص 32).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الاختبار لا يثبت السبب، وتفوق المستخدمين أصلًا قد يكون عاملًا مربكًا.\n• (ج) α يُحدد مسبقًا، ولا يتغير بعد رؤية p.\n• (د) التأجيل سليم، لكن الدلالة تُحكم بأن 0.04 أصغر من 0.05 لا بحجم الفرق.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        32
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "القيمة الحدية التي يحددها الباحث مسبقًا لقرار رفض H₀",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-19",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 19,
+    "title": "ثلاثة أوصاف تجتمع",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-12",
+      "concept-6-2-04",
+      "concept-6-2-09"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "يمكن أن يجتمع في دراسة واحدة: علاقة ذات دلالة إحصائية، ونموذج R² له مرتفع، ومتغير تفسيري ليس سببًا لمتغير الاستجابة.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "الظن أن اجتماع الدلالة مع الملاءمة الجيدة يعوض غياب الدليل السببي.",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nكل وصف يجيب عن سؤال مختلف. فالمتغير التفسيري «لا يصبح سببًا لمجرد دخوله النموذج» (ص 35)، وقرار p مقابل α «لا يثبت صحة النتيجة أو أهميتها العملية» (ص 30)؛ وقد يقود عامل مربك المتغيرين معًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        30,
+        35
+      ],
+      "primaryPage": 35,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا يصبح سببًا لمجرد دخوله النموذج",
+        "page": 35
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-20",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 20,
+    "title": "ثلاثة ادعاءات في ميزان واحد",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-06",
+      "concept-6-2-04",
+      "concept-6-2-09"
+    ],
+    "sourceBlockIds": [
+      "link-2"
+    ],
+    "contentOrigin": "authored",
+    "question": "قارن بين ثلاثة ادعاءات عن x وy: «العلاقة ذات دلالة إحصائية»، و«النموذج ملائم»، و«x سبب y»، من حيث: (أ) ما يدعم كل ادعاء، (ب) ما لا يثبته أو ما ينقصه. ثم بيّن لماذا لا يؤدي جمع الأول والثاني إلى الثالث.",
+    "options": [],
+    "answer": "الدلالة الإحصائية: يدعمها أن p ≤ α المحدد مسبقًا، ولا تثبت H₁ يقينًا ولا حجم الأثر ولا أهميته.\nالملاءمة: يدعمها اقتراب R² من 1 مع أخطاء تنبؤ صغيرة، ولا تضمن الأداء على بيانات جديدة ولا تثبت السبب.\nالسببية: تحتاج إلى تصميم دراسة وأدلة إضافية، كالأسبقية الزمنية واستبعاد العوامل الأخرى ووجود إطار نظري داعم.\nلا يؤدي جمع الأول والثاني إلى الثالث لأن كليهما يصف ارتباطًا في البيانات، وقد يكون وراء الارتباط عامل مربك يحرك المتغيرين معًا.",
+    "modelAnswer": "الدلالة الإحصائية: يدعمها أن p ≤ α المحدد مسبقًا، ولا تثبت H₁ يقينًا ولا حجم الأثر ولا أهميته.\nالملاءمة: يدعمها اقتراب R² من 1 مع أخطاء تنبؤ صغيرة، ولا تضمن الأداء على بيانات جديدة ولا تثبت السبب.\nالسببية: تحتاج إلى تصميم دراسة وأدلة إضافية، كالأسبقية الزمنية واستبعاد العوامل الأخرى ووجود إطار نظري داعم.\nلا يؤدي جمع الأول والثاني إلى الثالث لأن كليهما يصف ارتباطًا في البيانات، وقد يكون وراء الارتباط عامل مربك يحرك المتغيرين معًا.",
+    "keyPoints": [
+      "الدلالة: مقارنة p بـ α من دون إثبات H₁ يقينًا",
+      "الملاءمة: R² مع مؤشرات الخطأ، ولا تكفي للأداء على بيانات جديدة",
+      "السببية: تصميم دراسة وأدلة إضافية واستبعاد العوامل الأخرى",
+      "العامل المربك يفسر اجتماع الدلالة والملاءمة من دون سببية"
+    ],
+    "misconceptionTrap": "اعتبار الادعاء السببي مجموع دليلين إحصائيين، لا سؤالًا له شروطه.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nتأتي المقارنة من قاعدة الحكم «من دون إثبات H₁ يقينًا» (ص 29)، ومن أن الملاءمة الجيدة «تعكس ارتباطًا إحصائيًا فقط» (ص 40)، ومن أن السببية تتطلب «شروطًا أخرى مثل الأسبقية الزمنية، واستبعاد العوامل الأخرى، ووجود إطار نظري داعم» (ص 40).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        40
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "من دون إثبات H₁ يقينًا",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-21",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 21,
+    "title": "المحافظة والرياضة",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-3-04",
+      "concept-6-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "سجل فصل لكل طالب محافظة سكنه ورياضته المفضلة. أي العبارات صحيحة؟\n(1) تعرض الجدولة المتقاطعة عدد الطلاب في كل توليفة من المحافظة والرياضة.\n(2) يفحص اختبار كاي-تربيع للاستقلال وجود ارتباط بين المتغيرين.\n(3) يكفي أن عدد المتغيرات اثنان لاختيار المخطط المبعثر.\n(4) تمثل مساحة المستطيل في مخطط المستطيلات متوسط قيمة عددية للتوليفة.\n(5) قد تكون الأعمدة المكدسة أوضح من مخطط المستطيلات بحسب السؤال والجمهور.",
+    "options": [
+      "1 و2 و4 فقط",
+      "1 و2 و3 و5 فقط",
+      "1 و2 و5 فقط",
+      "2 و5 فقط"
+    ],
+    "answer": "1 و2 و5 فقط",
+    "correctAnswer": 2,
+    "correctAnswerText": "1 و2 و5 فقط",
+    "misconceptionTrap": "اختيار الرسم بعدد المتغيرات، وإعطاء المساحة معنى اللون في الخريطة الحرارية.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و2 و5 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمتغيران فئويان، واختبار الاستقلال هو «فحص وجود ارتباط بين متغيرين فئويين في جدول تقاطعي» (ص 29). ومخطط المستطيلات «يعرض تكرارات أو نسب توليفات متغيرين فئويين باستخدام مساحات المستطيلات. وقد تكون الأعمدة المكدسة أو النسبية أوضح أحيانًا بحسب السؤال والجمهور» (ص 44).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 4 خلطت المساحة بالخريطة الحرارية؛ فالمساحة تكرار أو نسبة، والعبارة 5 صحيحة.\n• (ب) العبارة 3 خاطئة؛ فالمبعثر لمتغيرين كميين، والعدد وحده لا يحدد الرسم.\n• (د) ترك العبارة 1 مع أن الجدولة المتقاطعة جدول لعدد الحالات لتوليفات الفئات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        44
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "فحص وجود ارتباط بين متغيرين فئويين في جدول تقاطعي",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-22",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 22,
+    "title": "مستطيل واحد من أربعة",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-3-04",
+      "concept-6-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "جدول متقاطع لـ 200 طالب:\nالعلمي: كرة القدم 70، السباحة 30\nالأدبي: كرة القدم 50، السباحة 50\nرُسم مخطط مستطيلات مساحاته نسب من مجموع الطلاب كلهم. ما نسبة مستطيل «علمي، سباحة»؟ وما الاختبار الذي يفحص ارتباط الشعبة بالرياضة؟",
+    "options": [
+      "15%، واختبار مربع كاي",
+      "30%، واختبار مربع كاي",
+      "37.5%، واختبار مربع كاي",
+      "15%، واختبار t"
+    ],
+    "answer": "15%، واختبار مربع كاي",
+    "correctAnswer": 0,
+    "correctAnswerText": "15%، واختبار مربع كاي",
+    "misconceptionTrap": "اختيار مقام الصف أو العمود بدل المقام المذكور في وصف الرسم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n15%، واختبار مربع كاي\n\n**توضيح المعلومة وفهمها ببساطة:**\n30 ÷ 200 = 15%. ولهذا يشترط الكتاب «توضيح هل يعرض الرسم أعدادًا أم نسبًا وكيف حُسبت» (ص 45). والسؤال عن ارتباط فئتين، فالاختبار هو «اختبار كاي-تربيع للاستقلال» (ص 29).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) قسم 30 على طلاب العلمي وحدهم (100)، والمخطط مبني على المجموع 200.\n• (ج) قسم 30 على من يفضلون السباحة (80)، وليس على جميع الطلاب.\n• (د) النسبة صحيحة، لكن المتغيرين فئويان، واختبار t لمقارنة المتوسطات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "توضيح هل يعرض الرسم أعدادًا أم نسبًا وكيف حُسبت",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-23",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 23,
+    "title": "أربع خلايا ومتوسط مجموعة",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-3-02",
+      "concept-6-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "مجموعتان تعلمتا بطريقتين، في فترتين:\nالمجموعة أ: صباحي 40 طالبًا بمتوسط 70، مسائي 10 طلاب بمتوسط 80\nالمجموعة ب: صباحي 20 طالبًا بمتوسط 65، مسائي 30 طالبًا بمتوسط 75\nما متوسط درجات المجموعة أ كلها؟ وبأي اختبار نقارنه بمتوسط ب؟ وما الرسم المناسب للمتوسطات الأربعة في شبكة؟",
+    "options": [
+      "75، واختبار t، وخريطة حرارية",
+      "72، واختبار t، وخريطة حرارية",
+      "72، واختبار مربع كاي، وخريطة حرارية",
+      "72، واختبار t، ومخطط مستطيلات"
+    ],
+    "answer": "72، واختبار t، وخريطة حرارية",
+    "correctAnswer": 1,
+    "correctAnswerText": "72، واختبار t، وخريطة حرارية",
+    "misconceptionTrap": "متوسط المتوسطات مع اختلاف الأعداد، والخلط بين متوسط في خلية وتكرار في خلية.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n72، واختبار t، وخريطة حرارية\n\n**توضيح المعلومة وفهمها ببساطة:**\n(40 × 70 + 10 × 80) ÷ 50 = 3600 ÷ 50 = 72. واختبار t هنا «مقارنة متوسط مجموعتين» (ص 29)، والخريطة الحرارية «تناسب وجود قيمة لكل خلية أو منطقة» (ص 44).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أخذ متوسط 70 و80 وأهمل أن عدد الصباحي 40 والمسائي 10.\n• (ج) المقارنة بين متوسطي مجموعتين، لا بين تكرارات فئتين.\n• (د) قيمة كل خلية متوسط درجة، ومساحة المستطيل تكرار أو نسبة توليفة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        44
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "مقارنة متوسط مجموعتين",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-24",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 24,
+    "title": "أربعة عروض لتوليفتين",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-6-1-06",
+      "concept-6-3-02",
+      "concept-6-3-04",
+      "concept-6-3-06"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "في ملف عن الطلاب: (أ) جدول يعدّ الحالات لكل توليفة من النوع والمادة المفضلة، (ب) شبكة يدل لون خلاياها على متوسط الغياب لكل فصل وشهر، (ج) أشكال تدل مساحتها على نسبة كل توليفة، (د) رقم يقيس ندرة النتيجة لو صح «لا ارتباط». ما المقابل لكل منها بالترتيب؟",
+    "options": [
+      "جدولة متقاطعة، ثم مخطط مستطيلات، ثم خريطة حرارية، ثم قيمة احتمالية",
+      "خريطة حرارية، ثم جدولة متقاطعة، ثم مخطط مستطيلات، ثم قيمة احتمالية",
+      "جدولة متقاطعة، ثم خريطة حرارية، ثم مخطط مستطيلات، ثم قيمة احتمالية",
+      "جدولة متقاطعة، ثم خريطة حرارية، ثم مخطط مستطيلات، ثم مستوى الدلالة"
+    ],
+    "answer": "جدولة متقاطعة، ثم خريطة حرارية، ثم مخطط مستطيلات، ثم قيمة احتمالية",
+    "correctAnswer": 2,
+    "correctAnswerText": "جدولة متقاطعة، ثم خريطة حرارية، ثم مخطط مستطيلات، ثم قيمة احتمالية",
+    "misconceptionTrap": "الخلط بين أدوات الشبكة لأنها كلها تقوم على توليفات محورين.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nجدولة متقاطعة، ثم خريطة حرارية، ثم مخطط مستطيلات، ثم قيمة احتمالية\n\n**توضيح المعلومة وفهمها ببساطة:**\nالخريطة الحرارية «شبكة أو مصفوفة يستخدم فيها اللون لتمثيل قيمة عند كل خلية» (ص 44)، ومساحة المستطيل «تكرار أو نسبة إحدى توليفات الفئات بحسب إعداد الرسم» (ص 45)، والجدولة المتقاطعة «جدول لعدد الحالات لتوليفات الفئات» (ص 48)، وp تفترض صحة H₀.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل اللون والمساحة: اللون لقيمة الخلية، والمساحة لتكرار التوليفة أو نسبتها.\n• (ب) بدّل (أ) و(ب): الجدول يعرض أعدادًا، والشبكة الملونة تعرض قيمة باللون.\n• (د) مستوى الدلالة حد يُحدد مسبقًا، أما ندرة النتيجة فتقيسها p.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        44,
+        45,
+        48
+      ],
+      "primaryPage": 44,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "شبكة أو مصفوفة يستخدم فيها اللون لتمثيل قيمة عند كل خلية",
+        "page": 44
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-25",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 25,
+    "title": "التدريب والإنجاز بثلاث صيغ",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-2-01",
+      "concept-6-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "سؤال واحد عن التدريب صيغ بثلاث طرق: (أ) «هل يختلف متوسط زمن الإنجاز بين المتدربين فرديًا وجماعيًا؟»، (ب) «ما زمن الإنجاز المتوقع بعد 12 ساعة تدريب؟»، (ج) «هل ترتبط فئة الإنجاز (مرتفع، منخفض) بنوع التدريب (فردي، جماعي)؟». ما الأداة المناسبة لكل صيغة بالترتيب؟",
+    "options": [
+      "اختبار مربع كاي، ثم انحدار بسيط، ثم اختبار t",
+      "اختبار t، ثم انحدار متعدد، ثم اختبار مربع كاي",
+      "اختبار t، ثم اختبار مربع كاي، ثم انحدار بسيط",
+      "اختبار t، ثم انحدار بسيط، ثم اختبار مربع كاي"
+    ],
+    "answer": "اختبار t، ثم انحدار بسيط، ثم اختبار مربع كاي",
+    "correctAnswer": 3,
+    "correctAnswerText": "اختبار t، ثم انحدار بسيط، ثم اختبار مربع كاي",
+    "misconceptionTrap": "اختيار الأداة من موضوع السؤال (التدريب والإنجاز) لا من نوع المتغيرات والمطلوب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nاختبار t، ثم انحدار بسيط، ثم اختبار مربع كاي\n\n**توضيح المعلومة وفهمها ببساطة:**\n«تختلف طريقة الاختبار المستخدمة باختلاف غرض التحليل ونوع البيانات» (ص 29): متوسطان في (أ)، وفئتان في (ج). أما (ب) فتنبؤ، والانحدار البسيط «نمذجة متغير الاستجابة باستخدام متغير تفسيري واحد» (ص 36).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) في (أ) متوسطا مجموعتين، وفي (ج) فئتان مقابل فئتين، والترتيب هنا معكوس.\n• (ب) في (ب) متغير تفسيري واحد هو ساعات التدريب، والمتعدد يحتاج إلى متغيرين أو أكثر.\n• (ج) في (ب) تنبؤ بقيمة عددية، وفي (ج) فحص ارتباط متغيرين فئويين.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        36
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تختلف طريقة الاختبار المستخدمة باختلاف غرض التحليل ونوع البيانات",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-26",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 26,
+    "title": "ثمانية أشهر وفصلان",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-1-11",
+      "concept-6-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد مدير أمرين: أن يرى الأهالي تغير متوسط درجات أحد الفصول عبر 8 أشهر، وأن يحكم إحصائيًا هل يختلف متوسطا فصلين في الشهر الأخير. أي قرار يناسب الأمرين؟",
+    "options": [
+      "رسم خطي للأشهر، واختبار مربع كاي للفصلين",
+      "رسم خطي للأشهر، واختبار t للفصلين",
+      "مخطط مستطيلات للأشهر، واختبار t للفصلين",
+      "رسم خطي للأشهر، ومقارنة ارتفاع عمودي الفصلين للحكم"
+    ],
+    "answer": "رسم خطي للأشهر، واختبار t للفصلين",
+    "correctAnswer": 1,
+    "correctAnswerText": "رسم خطي للأشهر، واختبار t للفصلين",
+    "misconceptionTrap": "الاكتفاء بظهور الفرق في الرسم بديلًا عن الاختبار.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nرسم خطي للأشهر، واختبار t للفصلين\n\n**توضيح المعلومة وفهمها ببساطة:**\n«الأعمدة تقارن فئات، والخطوط تعرض تغيرًا عبر زمن أو ترتيب» (ص 44). أما الحكم على الفرق فيتم حين نحسب p ثم: «قارن القيمة الاحتمالية بمستوى الدلالة واتخذ حكمًا» (ص 28).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) المقارنة بين متوسطين، ومربع كاي لارتباط متغيرين فئويين.\n• (ج) المطلوب تغير قيمة عبر الزمن، والمستطيلات لتكرارات توليفات فئتين.\n• (د) الأعمدة تُظهر الفرق، لكن الحكم الإحصائي يحتاج إلى مقارنة p بـ α.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        44
+      ],
+      "primaryPage": 44,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الأعمدة تقارن فئات، والخطوط تعرض تغيرًا عبر زمن أو ترتيب",
+        "page": 44
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-27",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 27,
+    "title": "اختبار ورسم في كل سطر",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-2-01",
+      "concept-6-3-02",
+      "concept-6-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "وضع طالب جدولًا يقرن كل سؤال بأداة تحليل ورسم. جميع سطور الجدول سليمة ما عدا:",
+    "options": [
+      "ارتباط النوع بالمادة المفضلة: اختبار مربع كاي مع مخطط المستطيلات",
+      "التنبؤ بالمبيعات من درجة الحرارة: انحدار بسيط مع مخطط مبعثر",
+      "مقارنة متوسطي درجات مجموعتين: اختبار مربع كاي مع رسم بالأعمدة",
+      "تقدير متوسط الأمطار لكل مدينة وشهر: تقدير نقطي مع خريطة حرارية"
+    ],
+    "answer": "مقارنة متوسطي درجات مجموعتين: اختبار مربع كاي مع رسم بالأعمدة",
+    "correctAnswer": 2,
+    "correctAnswerText": "مقارنة متوسطي درجات مجموعتين: اختبار مربع كاي مع رسم بالأعمدة",
+    "misconceptionTrap": "قبول السطر لأن الرسم صحيح، مع أن الاختبار لا يناسب المتوسطات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمقارنة متوسطي درجات مجموعتين: اختبار مربع كاي مع رسم بالأعمدة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالأعمدة تناسب مقارنة المتوسطين، لكن الاختبار المناسب هو t: «عائلة اختبارات لمقارنة المتوسطات في حالات محددة» (ص 29)، بينما يفحص مربع كاي «وجود ارتباط بين متغيرين فئويين في جدول تقاطعي» (ص 29).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) سليم؛ المتغيران فئويان، والاختبار والرسم كلاهما لتوليفات الفئات.\n• (ب) سليم؛ متغير تفسيري واحد، والمتغيران كميان.\n• (د) سليم؛ قيمة واحدة لكل خلية يمثلها اللون.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عائلة اختبارات لمقارنة المتوسطات في حالات محددة",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-28",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 28,
+    "title": "فئتان وكميان",
+    "cognitiveLevel": "تحليل ومقارنة",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-3-01",
+      "concept-6-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: إذا كان متغيرا السؤال فئويين، ناسبهما اختبار كاي-تربيع للاستقلال مع مخطط مبعثر للعرض.\nالعبارة الثانية: يعرض المخطط المبعثر علاقة متغيرين كميين، ويفحص اختبار كاي-تربيع ارتباط متغيرين فئويين.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "correctAnswer": 3,
+    "correctAnswerText": "العبارة الأولى خاطئة، والثانية صحيحة",
+    "misconceptionTrap": "قبول العبارة الأولى لأن نصفها الأول (الاختبار) صحيح.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارة الأولى خاطئة، والثانية صحيحة\n\n**توضيح المعلومة وفهمها ببساطة:**\nالاختبار في الأولى مناسب، لكن الرسم غير مناسب؛ لأن «المخطط المبعثر يعرض علاقة متغيرين كميين» (ص 44)، ويناسب الفئتين مخطط المستطيلات. والعبارة الثانية توافق جدول الاختبارات: «فحص وجود ارتباط بين متغيرين فئويين في جدول تقاطعي» (ص 29).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        44
+      ],
+      "primaryPage": 44,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "المخطط المبعثر يعرض علاقة متغيرين كميين",
+        "page": 44
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-29",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 29,
+    "title": "من الاستبيان إلى المستطيلات",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-1-10",
+      "concept-6-3-04",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد فريق اختبار ارتباط النوع بالمادة المفضلة، ثم عرض النتيجة على زملائه. ما الترتيب الصحيح؟\n(1) حساب p من الجدول المتقاطع بعد فحص الافتراضات.\n(2) صياغة H₀ «لا ارتباط» وH₁.\n(3) مقارنة p بـ α واتخاذ الحكم.\n(4) تحديد مستوى الدلالة.\n(5) رسم مخطط مستطيلات يتضمن عنوانه الحكم.\n(6) التحقق من أن الرسالة وصلت إلى الجمهور.",
+    "options": [
+      "2 ← 1 ← 4 ← 3 ← 5 ← 6",
+      "2 ← 4 ← 1 ← 3 ← 5 ← 6",
+      "2 ← 4 ← 1 ← 5 ← 3 ← 6",
+      "2 ← 4 ← 1 ← 3 ← 6 ← 5"
+    ],
+    "answer": "2 ← 4 ← 1 ← 3 ← 5 ← 6",
+    "correctAnswer": 1,
+    "correctAnswerText": "2 ← 4 ← 1 ← 3 ← 5 ← 6",
+    "misconceptionTrap": "تأخير α بعد p، أو كتابة العنوان قبل الحكم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 4 ← 1 ← 3 ← 5 ← 6\n\n**توضيح المعلومة وفهمها ببساطة:**\nبعد الفرضيتين: «حدّد مستوى الدلالة α مسبقًا» (ص 28) ثم p ثم الحكم. وبعد العرض: «بعد تصور البيانات، من المهم أن تضع نفسك في مكان الجمهور وتتحقق مما إذا كانت الرسالة قد وصلت» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) حسب p قبل تحديد α، وα يُحدد مسبقًا.\n• (ج) كتب الحكم في عنوان الرسم قبل أن يتخذه.\n• (د) تحقق من وصول رسالة لم تُعرض بعد؛ فالتحقق يأتي بعد التصور.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        45
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "حدّد مستوى الدلالة α مسبقًا",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-30",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 30,
+    "title": "ثلاثة أسئلة لمجلة المدرسة",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-6-1-03",
+      "concept-6-2-01",
+      "concept-6-2-02",
+      "concept-6-3-01",
+      "concept-6-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-3"
+    ],
+    "contentOrigin": "authored",
+    "question": "لدى مجلة مدرسية ثلاثة أسئلة: (أ) هل يختلف متوسط درجات فصلين؟ (ب) هل ترتبط المحافظة بوسيلة المواصلات؟ (ج) كم دقيقة نتوقع أن يستغرقها طالب يسكن على مسافة معينة؟ اختر لكل سؤال أداة تحليل ورسمًا، وعلل الاختيار بنوع المتغيرات، ثم بيّن لماذا لا يكفي أن نقول «في كل سؤال متغيران».",
+    "options": [],
+    "answer": "(أ) اختبار t مع رسم بالأعمدة؛ لأننا نقارن متوسطي مجموعتين.\n(ب) اختبار مربع كاي مع مخطط مستطيلات (أو أعمدة مكدسة أو نسبية)؛ لأن المتغيرين فئويان والمطلوب فحص ارتباطهما.\n(ج) انحدار بسيط مع مخطط مبعثر؛ لأن المسافة والزمن كميان، والزمن متغير الاستجابة والمسافة متغير تفسيري واحد.\nعدد المتغيرات واحد في الأسئلة الثلاثة، ومع ذلك اختلفت الأدوات؛ فالذي يحدد الاختيار هو نوع البيانات والسؤال وطريقة المقارنة والجمهور، لا العدد وحده.",
+    "modelAnswer": "(أ) اختبار t مع رسم بالأعمدة؛ لأننا نقارن متوسطي مجموعتين.\n(ب) اختبار مربع كاي مع مخطط مستطيلات (أو أعمدة مكدسة أو نسبية)؛ لأن المتغيرين فئويان والمطلوب فحص ارتباطهما.\n(ج) انحدار بسيط مع مخطط مبعثر؛ لأن المسافة والزمن كميان، والزمن متغير الاستجابة والمسافة متغير تفسيري واحد.\nعدد المتغيرات واحد في الأسئلة الثلاثة، ومع ذلك اختلفت الأدوات؛ فالذي يحدد الاختيار هو نوع البيانات والسؤال وطريقة المقارنة والجمهور، لا العدد وحده.",
+    "keyPoints": [
+      "متوسطا مجموعتين: اختبار t وأعمدة",
+      "متغيران فئويان: مربع كاي ومخطط مستطيلات أو أعمدة مكدسة",
+      "متغيران كميان وتنبؤ: انحدار بسيط ومخطط مبعثر مع تحديد متغير الاستجابة",
+      "العدد وحده لا يحدد الأداة؛ يحددها نوع البيانات والسؤال"
+    ],
+    "misconceptionTrap": "توحيد الأداة لأن كل سؤال فيه متغيران.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nيستند التعليل إلى أنه «لا توجد قاعدة تربط نوع الرسم بعدد المتغيرات وحده» (ص 44)، وإلى أنه «تختلف طريقة الاختبار المستخدمة باختلاف غرض التحليل ونوع البيانات» (ص 29)، وإلى أن الانحدار البسيط «نمذجة متغير الاستجابة باستخدام متغير تفسيري واحد» (ص 36).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        36,
+        44
+      ],
+      "primaryPage": 44,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا توجد قاعدة تربط نوع الرسم بعدد المتغيرات وحده",
+        "page": 44
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-31",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 31,
+    "title": "منزلان بعيدان عن الخط",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-2-05",
+      "concept-6-2-06",
+      "concept-6-3-01",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "رسم محلل مساحة كل منزل وسعره في مخطط مبعثر، ومرّر خطًا بالمربعات الصغرى، فظهر منزلان سعرهما أبعد كثيرًا من الخط. أي العبارات صحيحة؟\n(1) اختار المحلل الخط الذي يصغّر مجموع القيم المطلقة للمتبقيات.\n(2) يتأثر RMSE بهذين المنزلين أكثر من MAE.\n(3) يجوز حذف المنزلين من الرسم حتى تتضح الرسالة.\n(4) ساعد الرسم على إدراك قيم يصعب ملاحظتها في الجدول وحده.",
+    "options": [
+      "1 و2 و4 فقط",
+      "2 و3 و4 فقط",
+      "1 و4 فقط",
+      "2 و4 فقط"
+    ],
+    "answer": "2 و4 فقط",
+    "correctAnswer": 3,
+    "correctAnswerText": "2 و4 فقط",
+    "misconceptionTrap": "استبدال «مربعات» بـ «القيم المطلقة»، وتبرير الإخفاء بمبدأ اختيار العناصر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمربعات الصغرى «تصغر مجموع مربعات المتبقيات» (ص 36)، و«RMSE يميل إلى إعطاء وزن أكبر للفروق الكبيرة» (ص 37). وإبراز الرسالة مشروط بعرضها «دون إخفاء السياق أو الأدلة المخالفة» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) العبارة 1 غيّرت كلمة: الطريقة تصغر مجموع مربعات المتبقيات، لا قيمها المطلقة.\n• (ب) العبارة 3 تخفي دليلًا قد يغير التفسير بحجة وضوح الرسالة.\n• (ج) العبارة 1 خاطئة، والعبارة 2 صحيحة لأن RMSE يعطي وزنًا أكبر للفروق الكبيرة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        36,
+        37,
+        45
+      ],
+      "primaryPage": 36,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تصغر مجموع مربعات المتبقيات",
+        "page": 36
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-32",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 32,
+    "title": "نقطة بعيدة واحدة",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-2-05",
+      "concept-6-2-06",
+      "concept-6-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "القيم المطلقة لأخطاء نموذجين في أربع حالات:\nالنموذج الأول: 3، 3، 3، 3\nالنموذج الثاني: 0، 0، 2، 8\nويُظهر المخطط المبعثر نقطة بعيدة عن خط النموذج الثاني. يريد متخذ القرار المؤشر الأكثر تأثرًا بالأخطاء الكبيرة. أي نموذج يختار ولماذا؟",
+    "options": [
+      "النموذج الأول؛ لأن RMSE له 3 مقابل 4.1 تقريبًا",
+      "النموذج الثاني؛ لأن MAE له 2.5 مقابل 3",
+      "النموذج الثاني؛ لأن RMSE له 2.5 مقابل 3",
+      "النموذج الأول؛ لأن MAE له 3 مقابل 2.5"
+    ],
+    "answer": "النموذج الأول؛ لأن RMSE له 3 مقابل 4.1 تقريبًا",
+    "correctAnswer": 0,
+    "correctAnswerText": "النموذج الأول؛ لأن RMSE له 3 مقابل 4.1 تقريبًا",
+    "misconceptionTrap": "اختيار النموذج ذي MAE الأقل من دون النظر إلى نوع الخطأ الذي يهم صاحب القرار.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالنموذج الأول؛ لأن RMSE له 3 مقابل 4.1 تقريبًا\n\n**توضيح المعلومة وفهمها ببساطة:**\nRMSE للنموذج الأول = √(36 ÷ 4) = 3، وللنموذج الثاني = √(68 ÷ 4) = √17 ≈ 4.1. وهو المؤشر المطلوب لأنه «الجذر التربيعي لمتوسط مربعات الفروق بين القيم المتوقعة والفعلية» (ص 37) ويتأثر أكثر بالأخطاء الكبيرة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الحساب صحيح، لكن MAE أقل تأثرًا بالخطأ 8 الذي يهم متخذ القرار.\n• (ج) الرقم 2.5 هو MAE، أما RMSE للنموذج الثاني فجذر 17، أي نحو 4.1.\n• (د) الاختيار صحيح وتعليله معكوس؛ فالأقل في MAE أدق، ثم إن المؤشر المطلوب RMSE.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        37
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "الجذر التربيعي لمتوسط مربعات الفروق بين القيم المتوقعة والفعلية",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-33",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 33,
+    "title": "خط يمر بثلاث نقاط",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-2-01",
+      "concept-6-2-07",
+      "concept-6-2-08",
+      "concept-6-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "في مخطط مبعثر أربع نقاط:\nx: 1، 2، 3، 4\ny: 3، 5، 7، 13\nالخط الأول: y = 2x + 1\nالخط الثاني: y = 2x + 2\nأي الخطين أفضل وفق معيار المربعات الصغرى، ولماذا؟",
+    "options": [
+      "الأول؛ لأن مجموع القيم المطلقة لمتبقياته 4 مقابل 6",
+      "الثاني؛ لأن مجموع مربعات متبقياته 12 مقابل 16",
+      "الأول؛ لأنه يمر بثلاث نقاط من النقاط الأربع في الرسم",
+      "الثاني؛ لأن مجموع متبقياته بإشاراتها صفر مقابل 4"
+    ],
+    "answer": "الثاني؛ لأن مجموع مربعات متبقياته 12 مقابل 16",
+    "correctAnswer": 1,
+    "correctAnswerText": "الثاني؛ لأن مجموع مربعات متبقياته 12 مقابل 16",
+    "misconceptionTrap": "الحكم بالعين (الخط الذي يمر بنقاط أكثر) أو بمعيار آخر غير المربعات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالثاني؛ لأن مجموع مربعات متبقياته 12 مقابل 16\n\n**توضيح المعلومة وفهمها ببساطة:**\nمتبقيات الأول 0، 0، 0، 4 ومجموع مربعاتها 16، ومتبقيات الثاني سالب 1 ثلاث مرات ثم 3 ومجموع مربعاتها 12. والطريقة هي «المربعات الصغرى التي تصغر مجموع مربعات المتبقيات؛ والمتبقّي هو الفرق بين القيمة الفعلية والقيمة المتوقعة» (ص 36).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الحساب صحيح، لكن المعيار مجموع المربعات لا مجموع القيم المطلقة.\n• (ج) عدد النقاط التي يمر بها الخط ليس المعيار؛ فالمتبقي الرابع مربعه 16.\n• (د) الاختيار صحيح وسببه خاطئ؛ فالمعيار يربّع المتبقيات ولا يجمعها بإشاراتها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        36
+      ],
+      "primaryPage": 36,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "المربعات الصغرى التي تصغر مجموع مربعات المتبقيات؛ والمتبقّي هو الفرق بين القيمة الفعلية والقيمة المتوقعة",
+        "page": 36
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-34",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 34,
+    "title": "المحور بمئات الأكواب",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-2-05",
+      "concept-6-2-08",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "كُتب على المحور الرأسي لرسم: «المبيعات اليومية (بالمئة كوب)»، وعلى الأفقي «الحرارة (°م)». معادلة الخط y = 2x + 10، وRMSE = 3، والبيانات بين 20 و35 درجة. ما المبيعات المتوقعة عند 30 درجة؟ وما قيمة RMSE بالأكواب؟",
+    "options": [
+      "70 كوبًا، وRMSE يساوي 3 أكواب",
+      "6000 كوب، وRMSE يساوي 300 كوب",
+      "7000 كوب، وRMSE يساوي 3% من المبيعات",
+      "7000 كوب، وRMSE يساوي 300 كوب"
+    ],
+    "answer": "7000 كوب، وRMSE يساوي 300 كوب",
+    "correctAnswer": 3,
+    "correctAnswerText": "7000 كوب، وRMSE يساوي 300 كوب",
+    "misconceptionTrap": "قراءة المعادلة بمعزل عن وحدة المحور، واعتبار RMSE نسبة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n7000 كوب، وRMSE يساوي 300 كوب\n\n**توضيح المعلومة وفهمها ببساطة:**\ny = 2 × 30 + 10 = 70، أي 70 × 100 = 7000 كوب. وRMSE «تُقاس بوحدات متغير الاستجابة نفسها» (ص 37)، أي 3 × 100 = 300 كوب. ولهذا يطلب سرد البيانات «كتابة عنوان واضح، وتسميات المحاور والوحدات» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) أهمل وحدة المحور؛ فكل وحدة من y تساوي 100 كوب.\n• (ب) حسب 2 × 30 ونسي نقطة التقاطع 10 التي تساوي 1000 كوب.\n• (ج) RMSE يُقاس بوحدات متغير الاستجابة، وليس نسبة مئوية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        37,
+        45
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تُقاس بوحدات متغير الاستجابة نفسها",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-35",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 35,
+    "title": "القيم الشاذة بين الرسم والمؤشر",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-6-2-05",
+      "concept-6-2-06",
+      "concept-6-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: تؤثر القيم الشاذة في RMSE أكثر من تأثيرها في MAE.\nالعبارة الثانية: يساعد تصور البيانات المحلل على إدراك القيم الشاذة بصريًا.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "اعتبار رؤية القيمة الشاذة سببًا لتأثيرها في المؤشر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعبارتان صحيحتان، لكن سبب الأولى طريقة الحساب بالمربعات: «RMSE يميل إلى إعطاء وزن أكبر للفروق الكبيرة» (ص 37)، وليس ظهور القيم في الرسم. والثانية دور من أدوار التصور: «إدراك توزيع البيانات واتجاهاتها والقيم الشاذة وغيرها بصريًا واكتساب رؤى» (ص 43).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        37,
+        43
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "RMSE يميل إلى إعطاء وزن أكبر للفروق الكبيرة",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-36",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 36,
+    "title": "أربع ملاحظات على رسم مبعثر",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-6-2-09",
+      "concept-6-2-01",
+      "concept-6-3-03",
+      "concept-6-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "دوّن طالب عن رسوم مبعثرة: (أ) «كتلة نقاط لا أعرف منها أين يقع معظم الطلاب»، (ب) «الموسم يحرك المتغيرين معًا»، (ج) «المقياس يجعل الفرق الضئيل يبدو ضخمًا»، (د) «هذه النقطة أعلى من الخط بـ 5 درجات». ما المفهوم المقابل بالترتيب؟",
+    "options": [
+      "تراكب زائد، ثم رسم مضلل، ثم عامل مربك، ثم متبقٍّ",
+      "رسم مضلل، ثم عامل مربك، ثم تراكب زائد، ثم متبقٍّ",
+      "تراكب زائد، ثم عامل مربك، ثم رسم مضلل، ثم متبقٍّ",
+      "تراكب زائد، ثم عامل مربك، ثم رسم مضلل، ثم نقطة تقاطع"
+    ],
+    "answer": "تراكب زائد، ثم عامل مربك، ثم رسم مضلل، ثم متبقٍّ",
+    "correctAnswer": 2,
+    "correctAnswerText": "تراكب زائد، ثم عامل مربك، ثم رسم مضلل، ثم متبقٍّ",
+    "misconceptionTrap": "تسمية كل ما يخفي الحقيقة باسم واحد من دون تحديد مصدره: النقاط أم التصميم أم الواقع.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتراكب زائد، ثم عامل مربك، ثم رسم مضلل، ثم متبقٍّ\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتراكب «تداخل النقاط بحيث تختفي الكثافة» (ص 44)، والعامل المربك «سبب ثالث خفي وراء ارتباط ما» (ص 39)، والرسم المضلل «يشوّه تصميمه النمط الحقيقي» (ص 48)، والمتبقي فرق بين القيمة الفعلية والمتوقعة.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل (ب) و(ج): الموسم سبب ثالث في الواقع، والمقياس اختيار في التصميم.\n• (ب) بدّل (أ) و(ج): اختفاء الكثافة من تداخل النقاط، لا من المقياس.\n• (د) (د) فرق بين الفعلي والمتوقع، ونقطة التقاطع هي الثابت b في المعادلة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        39,
+        44,
+        48
+      ],
+      "primaryPage": 44,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "تداخل النقاط بحيث تختفي الكثافة",
+        "page": 44
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-37",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 37,
+    "title": "ثماني درجات خارج الرسم",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-6-2-01",
+      "concept-6-2-04",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "بُني نموذج مبيعات مقصف من أيام حرارتها بين 20 و35 درجة، وR² له 0.9. طلب المدير رقمًا عند 8 درجات ورسمًا يعرضه بعنوان من جملة واحدة. أي تصرف يراعي حدود النموذج وأمانة العرض معًا؟",
+    "options": [
+      "يمد الخط إلى 8 درجات، ويكتب R² = 0.9 دليلًا على دقة الرقم الجديد",
+      "يعرض الخط بين 20 و35 مع ذكر النطاق، ويطلب بيانات لأيام أبرد",
+      "يضيف متغيرين تفسيريين إلى النموذج، ثم يمد الخط إلى 8 درجات",
+      "يمد الخط إلى 8 درجات، ويحذف ذكر النطاق ليبقى العنوان جملة واحدة"
+    ],
+    "answer": "يعرض الخط بين 20 و35 مع ذكر النطاق، ويطلب بيانات لأيام أبرد",
+    "correctAnswer": 1,
+    "correctAnswerText": "يعرض الخط بين 20 و35 مع ذكر النطاق، ويطلب بيانات لأيام أبرد",
+    "misconceptionTrap": "اعتبار R² المرتفع تصريحًا بالتنبؤ خارج نطاق البيانات.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nيعرض الخط بين 20 و35 مع ذكر النطاق، ويطلب بيانات لأيام أبرد\n\n**توضيح المعلومة وفهمها ببساطة:**\nمن شروط استخدام النموذج عمليًا تقييم «حدود النطاق الذي بُني منه» (ص 35). وسرد البيانات يكون «مع إبقاء السياق والمعلومات التي يحتاجها القارئ لفهم البيانات وعدم إخفاء ما قد يغير التفسير» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) R² يصف الملاءمة داخل البيانات، ولا يكفي للحكم على حالة خارج نطاقها.\n• (ج) إضافة المتغيرات لا توسع نطاق الحرارة الذي بُني منه النموذج.\n• (د) اختصار العنوان لا يجيز إخفاء سياق يغير تفسير الرقم.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        35,
+        45
+      ],
+      "primaryPage": 35,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "حدود النطاق الذي بُني منه",
+        "page": 35
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-38",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 38,
+    "title": "تجميع النقاط والمعادلة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "expert",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-6-3-03",
+      "concept-6-2-07",
+      "concept-6-3-02"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "إذا حُسب خط الانحدار من نقاط الطلاب الأصلية، ثم عُرضت النقاط المتداخلة مجمعة في خلايا، فقد تصبح الكثافة أوضح للقارئ، بينما تبقى معاملات الخط المحسوب كما هي.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "صواب",
+    "correctAnswer": 0,
+    "correctAnswerText": "صواب",
+    "misconceptionTrap": "الظن أن تغيير طريقة العرض يغير نموذجًا حُسب من البيانات نفسها.",
+    "depthExplanation": "**الإجابة:** صواب\n\n**التوضيح:**\nعند التداخل «يمكن استخدام الشفافية أو تجميع النقاط في خلايا أو تمثيل كثافة ثنائية الأبعاد بحسب الحالة» (ص 44)، وهذا يغير العرض. أما المعاملات فمحسوبة من المتبقيات: «الفرق بين القيمة الفعلية والقيمة المتوقعة» (ص 36)، والقيم الأصلية لم تتغير.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        36,
+        44
+      ],
+      "primaryPage": 44,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يمكن استخدام الشفافية أو تجميع النقاط في خلايا أو تمثيل كثافة ثنائية الأبعاد بحسب الحالة",
+        "page": 44
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-39",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 39,
+    "title": "من عمودي أرقام إلى رسم منشور",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-6-2-02",
+      "concept-6-2-01",
+      "concept-6-2-06",
+      "concept-6-3-01",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد محلل أن يرى العلاقة بعينه قبل تلخيصها بمعادلة، وألا ينشر تنبؤًا لم يفحصه. ما الترتيب الصحيح؟\n(1) تمثيل المتغيرين المختارين في مخطط مبعثر.\n(2) اختيار متغير الاستجابة والمتغير التفسيري.\n(3) تقدير معاملات الخط بالمربعات الصغرى.\n(4) نشر الرسم بعنوان ووحدات ومصدر مع بيان الخطأ.\n(5) حساب RMSE وMAE على بيانات لم تستخدم في الملاءمة.",
+    "options": [
+      "2 ← 3 ← 1 ← 5 ← 4",
+      "2 ← 1 ← 3 ← 4 ← 5",
+      "1 ← 2 ← 3 ← 5 ← 4",
+      "2 ← 1 ← 3 ← 5 ← 4"
+    ],
+    "answer": "2 ← 1 ← 3 ← 5 ← 4",
+    "correctAnswer": 3,
+    "correctAnswerText": "2 ← 1 ← 3 ← 5 ← 4",
+    "misconceptionTrap": "نشر النموذج فور تقدير الخط، قبل فحص أخطائه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 1 ← 3 ← 5 ← 4\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتصور أولًا يعمّق «فهم المحلل نفسه» (ص 43)، ثم يُقدّر الخط، ثم «افحص أخطاء التنبؤ والافتراضات والأداء على بيانات لم تستخدم في الملاءمة» (ص 37)، وبعد ذلك يأتي التواصل بالعنوان والوحدات والمصدر.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) لخّص العلاقة بمعادلة قبل أن يراها في الرسم، وهذا خلاف ما أراده المحلل.\n• (ب) نشر الرسم مع بيان الخطأ قبل أن يحسب هذا الخطأ.\n• (ج) المخطط في الخطوة 1 للمتغيرين المختارين، فلا يسبق اختيارهما.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        37,
+        43
+      ],
+      "primaryPage": 43,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "فهم المحلل نفسه",
+        "page": 43
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-40",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 40,
+    "title": "إعلان المدير",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-6-2-04",
+      "concept-6-2-09",
+      "concept-6-2-05",
+      "concept-6-3-05",
+      "concept-6-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-4"
+    ],
+    "contentOrigin": "authored",
+    "question": "قررت إدارة متجر عند عرض علاقة الإنفاق على الإعلانات بالمبيعات: (أ) حذف ثلاث نقاط بعيدة عن الخط من الرسم من دون ذكر ذلك، (ب) الاكتفاء بـ R² = 0.9 دليلًا على جودة النموذج، (ج) العنوان: «الإعلان يرفع المبيعات». انقد كل قرار، ثم اقترح عنوانًا صادقًا.",
+    "options": [],
+    "answer": "(أ) الحذف الصامت يخفي أدلة مخالفة قد تغير التفسير؛ والصواب إبقاء النقاط ظاهرة، ولو بألوان باهتة واضحة، مع الإشارة إليها.\n(ب) R² يصف التباين المفسَّر ولا يكفي وحده؛ فيُضاف RMSE وMAE، ويُفحص الأداء على بيانات لم تستخدم في الملاءمة.\n(ج) العنوان ادعاء سببي لا يثبته الانحدار؛ فقد يحرك عامل مربك، كالموسم، الإنفاق والمبيعات معًا.\nعنوان مقترح: «ارتبطت زيادة الإنفاق على الإعلانات بزيادة المبيعات في بيانات المتجر»، مع ذكر الفترة والوحدات والمصدر.",
+    "modelAnswer": "(أ) الحذف الصامت يخفي أدلة مخالفة قد تغير التفسير؛ والصواب إبقاء النقاط ظاهرة، ولو بألوان باهتة واضحة، مع الإشارة إليها.\n(ب) R² يصف التباين المفسَّر ولا يكفي وحده؛ فيُضاف RMSE وMAE، ويُفحص الأداء على بيانات لم تستخدم في الملاءمة.\n(ج) العنوان ادعاء سببي لا يثبته الانحدار؛ فقد يحرك عامل مربك، كالموسم، الإنفاق والمبيعات معًا.\nعنوان مقترح: «ارتبطت زيادة الإنفاق على الإعلانات بزيادة المبيعات في بيانات المتجر»، مع ذكر الفترة والوحدات والمصدر.",
+    "keyPoints": [
+      "حذف النقاط من دون ذكر ذلك يخفي أدلة مخالفة",
+      "لا يُعتمد على R² وحده؛ تُفحص الأخطاء والأداء على بيانات جديدة",
+      "الانحدار لا يثبت السببية، وقد يوجد عامل مربك",
+      "العنوان المقترح يصف ارتباطًا لا سببًا، مع معلومات داعمة"
+    ],
+    "misconceptionTrap": "قبول القرارات الثلاثة لأنها تجعل الرسالة أوضح، مع أن الوضوح غير الصدق.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالقرار (أ) يخالف الإبراز «دون إخفاء السياق أو الأدلة المخالفة» (ص 45)، والقرار (ب) يخالف «لا تعتمد على R² وحده» (ص 37)، والقرار (ج) يخالف «لا تخلط بين الارتباط والسببية» (ص 37).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        37,
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "دون إخفاء السياق أو الأدلة المخالفة",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-41",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 41,
+    "title": "عمودان وفرق 0.1 نقطة",
+    "cognitiveLevel": "تحليل واستنتاج",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-12",
+      "concept-6-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "قورن تصميمان على 10 ملايين زائر: معدل النقر 50.0% للقديم و50.1% للجديد، وp أصغر من α. رُسم عمودان يبدأ محورهما من 49.9%. أي العبارات صحيحة؟\n(1) يجعل المحور الفرق الضئيل يبدو كبيرًا.\n(2) ظهور العمود الجديد بارتفاع مضاعف هو ما يجعل الفرق ذا دلالة إحصائية.\n(3) قد يرجع ظهور الدلالة إلى كبر حجم البيانات.\n(4) أهمية الفرق عمليًا تحتاج إلى حكم منفصل عن p.",
+    "options": [
+      "1 و3 و4 فقط",
+      "1 و2 و4 فقط",
+      "1 و4 فقط",
+      "3 و4 فقط"
+    ],
+    "answer": "1 و3 و4 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "1 و3 و4 فقط",
+    "misconceptionTrap": "الربط بين ارتفاع العمود والدلالة، والأول تصميم والثانية حساب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n1 و3 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nفرق 0.1 نقطة مئوية «بسبب كبر حجم مجموعة البيانات، من المرجح أن يكون هذا الفرق ذا دلالة إحصائية» (ص 30)، وأثره الفعلي يُحكم عليه من منظور منفصل. ويجب أن يتجنب التصميم «المقاييس والاختيارات التي تمنح انطباعًا لا تدعمه البيانات» (ص 43).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) العبارة 2 جعلت مظهر الرسم سببًا للدلالة، والدلالة من مقارنة p بـ α.\n• (ج) ترك العبارة 3 مع أن الكتاب يربط دلالة الفرق الضئيل بكبر البيانات.\n• (د) ترك العبارة 1 مع أن ارتفاع العمودين المرسوم صار 0.1 مقابل 0.2.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        30,
+        43
+      ],
+      "primaryPage": 30,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بسبب كبر حجم مجموعة البيانات، من المرجح أن يكون هذا الفرق ذا دلالة إحصائية",
+        "page": 30
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-42",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 42,
+    "title": "عنوان «فرق مهم»",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-6-1-10",
+      "concept-6-1-12",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد يضلل عنوان الرسم «فرق مهم» القارئ حتى لو كانت p أصغر من α.\nالعبارة الثانية: يُحدد مستوى الدلالة قبل النظر إلى النتيجة.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "correctAnswer": 1,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+    "misconceptionTrap": "الربط بين العبارتين لأن كلتيهما تذكر α.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية لا تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nكلتاهما صحيحة، لكن سبب الأولى أن «كون النتيجة ذات دلالة إحصائية وكونها مهمة عمليًا أمران مختلفان» (ص 30)، لا توقيت تحديد الحد. والثانية قاعدة إجراء: «حدّد مستوى الدلالة α مسبقًا» (ص 28).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        30
+      ],
+      "primaryPage": 30,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "كون النتيجة ذات دلالة إحصائية وكونها مهمة عمليًا أمران مختلفان",
+        "page": 30
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-43",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 43,
+    "title": "محور يبدأ من 70",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-1-06",
+      "concept-6-1-11",
+      "concept-6-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "رسم بالأعمدة لمتوسط درجتي فصلين، يبدأ محوره من 70:\nالفصل أ: 72\nالفصل ب: 78\np = 0.20، وα = 0.05\nكم مرة يبدو ارتفاع عمود (ب) المرسوم مقارنة بـ (أ)؟ وما الفرق الفعلي؟ وما الحكم؟",
+    "options": [
+      "4 مرات، والفرق 6 درجات، والنتيجة ذات دلالة إحصائية",
+      "4 مرات، والفرق 6 درجات، ولا دلالة إحصائية",
+      "3 مرات، والفرق 6 درجات، ولا دلالة إحصائية",
+      "4 مرات، والفرق 8 درجات، ولا دلالة إحصائية"
+    ],
+    "answer": "4 مرات، والفرق 6 درجات، ولا دلالة إحصائية",
+    "correctAnswer": 1,
+    "correctAnswerText": "4 مرات، والفرق 6 درجات، ولا دلالة إحصائية",
+    "misconceptionTrap": "قراءة الارتفاع المرسوم كأنه القيمة، ثم استنتاج الدلالة منه.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n4 مرات، والفرق 6 درجات، ولا دلالة إحصائية\n\n**توضيح المعلومة وفهمها ببساطة:**\nالارتفاعان المرسومان 2 و8، فالنسبة 4، والفرق 6 درجات. ولأن p > α فالحكم «عدم رفض فرضية العدم (لا يمكن القول بوجود دلالة إحصائية)» (ص 29). وهذا «رسم بياني يشوّه تصميمه النمط الحقيقي» (ص 48).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) انخدع بمظهر العمودين أو عكس القاعدة؛ فـ 0.20 أكبر من 0.05.\n• (ج) قسم الفرق 6 على ارتفاع (أ)، والمطلوب ارتفاع (ب) 8 على ارتفاع (أ) 2.\n• (د) الرقم 8 هو الارتفاع المرسوم فوق 70، والفرق بين المتوسطين 78 − 72.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        48
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "عدم رفض فرضية العدم (لا يمكن القول بوجود دلالة إحصائية)",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-44",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 44,
+    "title": "فترة ثقة أمام الجمهور",
+    "cognitiveLevel": "تركيب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-3-01",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "يريد باحث تقدير متوسط زمن الانتظار وعرضه على غير المتخصصين، ولا يسأل الجمهور عما فهمه إلا بعد اكتمال الرسم. ما الترتيب الصحيح؟\n(1) بناء الفترة من بيانات العينة.\n(2) اختيار مستوى الثقة وفق الغرض.\n(3) رسم التقدير والفترة مع الوحدة والمستوى.\n(4) إبراز التقدير باللون في الرسم مع إبقاء الفترة واضحة.\n(5) التحقق من أن الجمهور فهم الرسالة.",
+    "options": [
+      "1 ← 2 ← 3 ← 4 ← 5",
+      "2 ← 1 ← 3 ← 4 ← 5",
+      "2 ← 1 ← 4 ← 3 ← 5",
+      "2 ← 1 ← 3 ← 5 ← 4"
+    ],
+    "answer": "2 ← 1 ← 3 ← 4 ← 5",
+    "correctAnswer": 1,
+    "correctAnswerText": "2 ← 1 ← 3 ← 4 ← 5",
+    "misconceptionTrap": "اختيار مستوى الثقة بعد رؤية الفترة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 ← 1 ← 3 ← 4 ← 5\n\n**توضيح المعلومة وفهمها ببساطة:**\nمستوى الثقة: «ويُختار المستوى قبل التحليل وفق الغرض» (ص 27)، ثم تُبنى الفترة وتُرسم وتُبرز الرسالة، وبعد التصور «تتحقق مما إذا كانت الرسالة قد وصلت» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بنى الفترة قبل اختيار مستواها، والمستوى يُختار قبل التحليل.\n• (ج) أبرز عنصرًا في رسم لم يُرسم بعد.\n• (د) سأل الجمهور قبل اكتمال الرسم، وهذا خلاف شرط الباحث.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        27,
+        45
+      ],
+      "primaryPage": 27,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ويُختار المستوى قبل التحليل وفق الغرض",
+        "page": 27
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-45",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 45,
+    "title": "أربعة أسطر من سجل مصمم",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-12",
+      "concept-6-3-05",
+      "concept-6-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "في سجل عمل على رسم واحد: (أ) «لوّنت الفصل الثالث وتركت البقية باهتة واضحة»، (ب) «ضيّقت مدى المحور فبدا الفرق هائلًا»، (ج) «كتبت: نرفض H₀ عند α = 0.05»، (د) «كتبت: الزيادة تستحق تكلفة البرنامج». ما الذي يمثله كل سطر بالترتيب؟",
+    "options": [
+      "تضليل، ثم اختيار العناصر، ثم دلالة إحصائية، ثم أهمية عملية",
+      "اختيار العناصر، ثم تضليل، ثم أهمية عملية، ثم دلالة إحصائية",
+      "اختيار العناصر، ثم تضليل، ثم دلالة إحصائية، ثم أهمية عملية",
+      "معلومات داعمة، ثم تضليل، ثم دلالة إحصائية، ثم أهمية عملية"
+    ],
+    "answer": "اختيار العناصر، ثم تضليل، ثم دلالة إحصائية، ثم أهمية عملية",
+    "correctAnswer": 2,
+    "correctAnswerText": "اختيار العناصر، ثم تضليل، ثم دلالة إحصائية، ثم أهمية عملية",
+    "misconceptionTrap": "اعتبار كل إبراز تضليلًا، أو كل تلوين معلومات داعمة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nاختيار العناصر، ثم تضليل، ثم دلالة إحصائية، ثم أهمية عملية\n\n**توضيح المعلومة وفهمها ببساطة:**\nاختيار العناصر: «اجعل العناصر التي تريد لفت الانتباه إليها وحدها بارزة بالألوان، مع إبقاء بقية العناصر بألوان باهتة تظل واضحة» (ص 45). والتضليل «يشوّه تصميمه النمط الحقيقي» (ص 48). والأهمية العملية أن يكون الأثر «كبير بما يكفي ليكون له أثر في الواقع» (ص 32).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل (أ) و(ب): الإبراز مع بقاء السياق واضحًا مقبول، وتشويه الفرق بالمقياس تضليل.\n• (ب) بدّل (ج) و(د): الرفض عند α حكم اختبار، واستحقاق التكلفة أثر في الواقع.\n• (د) المعلومات الداعمة هي العنوان والوحدات والمصدر، أما التلوين للفت الانتباه فاختيار عناصر.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        32,
+        45,
+        48
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "اجعل العناصر التي تريد لفت الانتباه إليها وحدها بارزة بالألوان، مع إبقاء بقية العناصر بألوان باهتة تظل واضحة",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-46",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 46,
+    "title": "نشر نتيجة p = 0.03",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-6-1-06",
+      "concept-6-1-11",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "حصل فريق على p = 0.03 عند α = 0.05 محدد مسبقًا، ويجهز رسمًا للنشر. جميع ما يلي يزيد صدق العرض ما عدا:",
+    "options": [
+      "كتابة حجم الفرق بوحدته بجوار حكم الدلالة",
+      "إبقاء الأشهر التي خالفت الاتجاه ظاهرة بألوان باهتة",
+      "ذكر المصدر والفترة وتعريف المقياس أسفل الرسم",
+      "شرح p للقارئ بعبارة «الفرق حقيقي باحتمال 97%»"
+    ],
+    "answer": "شرح p للقارئ بعبارة «الفرق حقيقي باحتمال 97%»",
+    "correctAnswer": 3,
+    "correctAnswerText": "شرح p للقارئ بعبارة «الفرق حقيقي باحتمال 97%»",
+    "misconceptionTrap": "طرح p من 1 واعتبار الناتج احتمال صحة الفرق.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nشرح p للقارئ بعبارة «الفرق حقيقي باحتمال 97%»\n\n**توضيح المعلومة وفهمها ببساطة:**\np تُحسب «بافتراض صحة H₀ وبحسب نموذج الاختبار» (ص 28)، فلا تقيس احتمال صحة H₀ ولا مكملها احتمال صحة الفرق. أما الخيارات الأخرى فتوافق «توفير معلومات داعمة» (ص 45) وعدم إخفاء ما يغير التفسير.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يزيد الصدق؛ لأن الدلالة لا تخبر القارئ بحجم الأثر.\n• (ب) يزيد الصدق؛ فلا يجوز إخفاء الأدلة المخالفة.\n• (ج) يزيد الصدق؛ فهذه من المعلومات الداعمة للرسالة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        45
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "بافتراض صحة H₀ وبحسب نموذج الاختبار",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-47",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 47,
+    "title": "عنوان لنتيجة غير دالة",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-6-1-04",
+      "concept-6-1-08",
+      "concept-6-1-10",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "حدد باحث α = 0.05 وحصل على p = 0.07 عند مقارنة متوسطي فصلين. يطلب رئيس التحرير عنوانًا واضحًا للرسم. أي قرار يحقق الوضوح ويلتزم بحدود النتيجة؟",
+    "options": [
+      "عنوان «لم يظهر دليل كافٍ على فرق»، مع إبقاء بيانات الفصلين ظاهرة",
+      "عنوان «ثبت أن الفصلين متساويان»، مع إبقاء بيانات الفصلين ظاهرة",
+      "عنوان «فرق ذو دلالة»، مع ذكر أن α صار 0.10 بعد التحليل",
+      "عنوان «تفوق واضح لفصل»، اعتمادًا على اختلاف ارتفاع العمودين"
+    ],
+    "answer": "عنوان «لم يظهر دليل كافٍ على فرق»، مع إبقاء بيانات الفصلين ظاهرة",
+    "correctAnswer": 0,
+    "correctAnswerText": "عنوان «لم يظهر دليل كافٍ على فرق»، مع إبقاء بيانات الفصلين ظاهرة",
+    "misconceptionTrap": "مساواة «لم نرفض» بـ «أثبتنا عدم الفرق» بحثًا عن عنوان حاسم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nعنوان «لم يظهر دليل كافٍ على فرق»، مع إبقاء بيانات الفصلين ظاهرة\n\n**توضيح المعلومة وفهمها ببساطة:**\nاختبار الفرضيات يقيّم الدليل «ولا يثبت صحة فرضية أو خطأها يقينًا» (ص 28)، فالعنوان يصف الدليل لا الحقيقة. وهو يحقق توضيح الرسالة: «التعبير في جملة واحدة عما تريد نقله من خلال الرسم البياني» (ص 45).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) عدم رفض H₀ لا يثبت صحتها، وقد يكون خطأ من النوع الثاني.\n• (ج) α يُحدد مسبقًا، وذكر التعديل لا يجعله سليمًا.\n• (د) اختلاف الارتفاع لا يغني عن الحكم، و0.07 أكبر من 0.05.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        45
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "ولا يثبت صحة فرضية أو خطأها يقينًا",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-48",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 48,
+    "title": "زمن الانتظار بين جمهورين",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-1-01",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "قُدّر متوسط زمن الانتظار في مجتمع المرضى من عينة بـ 12 دقيقة، والفترة من 9 إلى 15 بمستوى ثقة 95%. يريد الجمهور جملة واحدة، ويريد المجلس رؤية عدم اليقين. أي عرض يلبي الطلبين من دون خطأ؟",
+    "options": [
+      "عنوان «متوسط الانتظار نحو 12 دقيقة»، مع حذف الفترة لأنها عنصر زائد",
+      "عنوان «متوسط الانتظار نحو 12 دقيقة»، مع رسم الفترة من 9 إلى 15 ومستواها",
+      "عنوان «95% من المرضى ينتظرون بين 9 و15 دقيقة»، مع رسم الفترة",
+      "عنوان «المتوسط الحقيقي بين 9 و15 باحتمال 95%»، مع رسم الفترة"
+    ],
+    "answer": "عنوان «متوسط الانتظار نحو 12 دقيقة»، مع رسم الفترة من 9 إلى 15 ومستواها",
+    "correctAnswer": 1,
+    "correctAnswerText": "عنوان «متوسط الانتظار نحو 12 دقيقة»، مع رسم الفترة من 9 إلى 15 ومستواها",
+    "misconceptionTrap": "ترجمة مستوى الثقة إلى نسبة أفراد أو احتمال لفترة واحدة طلبًا للتبسيط.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nعنوان «متوسط الانتظار نحو 12 دقيقة»، مع رسم الفترة من 9 إلى 15 ومستواها\n\n**توضيح المعلومة وفهمها ببساطة:**\nالتقدير الفاصل «يتميز بإظهار درجة عدم اليقين أيضًا» (ص 28)، والتقدير النقطي أسهل فهمًا، فجمعهما يلبي الطلبين. واختيار العناصر يزيل «العناصر غير المرتبطة بالرسالة» (ص 45)، والفترة ليست منها.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الفترة هي ما يُظهر عدم اليقين المطلوب، وحذفها يخفي ما قد يغير التفسير.\n• (ج) الفترة لمتوسط المجتمع، وليست مدى لانتظار 95% من الأفراد.\n• (د) مستوى الثقة يصف طريقة بناء الفترات، لا احتمالًا لهذه الفترة بعينها.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        45
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يتميز بإظهار درجة عدم اليقين أيضًا",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-49",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 49,
+    "title": "فترة واسعة وعنوان واضح",
+    "cognitiveLevel": "كشف مفهوم خاطئ",
+    "difficulty": "very-hard",
+    "type": "true_false",
+    "examForm": "true_false",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "لأن سرد قصص البيانات يطلب إزالة العناصر غير المرتبطة بالرسالة، يصح حذف فترة الثقة من الرسم متى كانت واسعة تُضعف حسم العنوان.",
+    "options": [
+      "صواب",
+      "خطأ"
+    ],
+    "answer": "خطأ",
+    "correctAnswer": 1,
+    "correctAnswerText": "خطأ",
+    "correction": "الإزالة للعناصر غير المرتبطة بالرسالة فقط؛ أما الفترة الواسعة فتُظهر عدم يقين قد يغير التفسير، فيجب إبقاؤها.",
+    "misconceptionTrap": "اعتبار ما يُضعف العنوان عنصرًا غير مرتبط بالرسالة.",
+    "depthExplanation": "**الإجابة:** خطأ\n\n**التوضيح:**\nالمبدأ مشروط: «وعدم إخفاء ما قد يغير التفسير» (ص 45). وسعة الفترة معلومة؛ فالتقدير الفاصل «له عرض، لذا يلزم الحذر في تفسير النتيجة» (ص 28).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        45
+      ],
+      "primaryPage": 45,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "وعدم إخفاء ما قد يغير التفسير",
+        "page": 45
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-50",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 50,
+    "title": "خريطة حرارية بلا مفتاح",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-6-1-10",
+      "concept-6-1-12",
+      "concept-6-3-02",
+      "concept-6-3-07"
+    ],
+    "sourceBlockIds": [
+      "link-5"
+    ],
+    "contentOrigin": "authored",
+    "question": "نشر متجر خريطة حرارية لمعدل النقر حسب اليوم والتصميم، يتدرج لونها من 4.0% إلى 4.1% فقط بلا مفتاح ألوان، وعنوانها: «التصميم الجديد أفضل بكثير لأن p = 0.01». استخرج أربعة مواضع خلل في الرسم والعنوان، وصحح كلًا منها من دون تغيير البيانات.",
+    "options": [],
+    "answer": "1. لا يوجد مفتاح ألوان، فلا يعرف القارئ معنى اللون؛ ويُضاف مفتاح بالقيم والوحدة.\n2. مدى اللون ضيق فيضخم فرقًا أقصاه 0.1 نقطة مئوية؛ ويُختار مقياس لا يمنح انطباعًا لا تدعمه البيانات ويُوضَّح في الرسم.\n3. كلمة «بكثير» مستنتجة من p، وp الصغيرة لا تعني أن التأثير كبير؛ فيُكتب حجم الفرق ويُناقش أثره العملي منفصلًا.\n4. لم يُذكر مستوى الدلالة المحدد مسبقًا، فلا يمكن للقارئ الحكم على الدلالة؛ فيُذكر α بجوار p.\nعنوان مقترح: «معدل النقر للتصميم الجديد أعلى بما لا يزيد على 0.1 نقطة مئوية».",
+    "modelAnswer": "1. لا يوجد مفتاح ألوان، فلا يعرف القارئ معنى اللون؛ ويُضاف مفتاح بالقيم والوحدة.\n2. مدى اللون ضيق فيضخم فرقًا أقصاه 0.1 نقطة مئوية؛ ويُختار مقياس لا يمنح انطباعًا لا تدعمه البيانات ويُوضَّح في الرسم.\n3. كلمة «بكثير» مستنتجة من p، وp الصغيرة لا تعني أن التأثير كبير؛ فيُكتب حجم الفرق ويُناقش أثره العملي منفصلًا.\n4. لم يُذكر مستوى الدلالة المحدد مسبقًا، فلا يمكن للقارئ الحكم على الدلالة؛ فيُذكر α بجوار p.\nعنوان مقترح: «معدل النقر للتصميم الجديد أعلى بما لا يزيد على 0.1 نقطة مئوية».",
+    "keyPoints": [
+      "إضافة مفتاح يوضح معنى الألوان",
+      "تصحيح المقياس اللوني الذي يضخم فرقًا ضئيلًا",
+      "p الصغيرة لا تعني تأثيرًا كبيرًا ولا أهمية عملية",
+      "ذكر α المحدد مسبقًا للحكم على الدلالة"
+    ],
+    "misconceptionTrap": "الاكتفاء بنقد الرسم وترك العنوان الذي استنتج حجم الأثر من p.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nالخريطة الحرارية تكون «مع مفتاح يوضح معنى الألوان» (ص 44)، والتصميم يتجنب «المقاييس والاختيارات التي تمنح انطباعًا لا تدعمه البيانات» (ص 43)، و«القيمة الاحتمالية الصغيرة لا تعني \"أن التأثير كبير.\"» (ص 29)، والحكم يحتاج إلى α محدد مسبقًا.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        43,
+        44
+      ],
+      "primaryPage": 44,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "مع مفتاح يوضح معنى الألوان",
+        "page": 44
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-51",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 51,
+    "title": "خمسمئة طالب ومعادلة",
+    "cognitiveLevel": "أسئلة مركبة صعبة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-1-04",
+      "concept-6-2-04",
+      "concept-6-2-07",
+      "concept-6-2-08",
+      "concept-6-3-01"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "من بيانات 500 طالب ذاكروا بين ساعة و8 ساعات: الدرجة y = 3x + 40، وR² = 0.64، واختبار «لا علاقة» أعطى p أصغر من 0.001 عند α = 0.01. أي العبارات صحيحة؟\n(1) طابقت تنبؤات النموذج درجات 64% من الطلاب.\n(2) نرفض H₀ وفق α المحدد.\n(3) القيمة المتوقعة لمن ذاكر ساعة واحدة 40 درجة.\n(4) ترتبط زيادة x ساعة واحدة بزيادة القيمة المتوقعة 3 درجات.\n(5) المخطط المبعثر مناسب لعرض العلاقة.",
+    "options": [
+      "2 و4 و5 فقط",
+      "2 و3 و4 فقط",
+      "1 و2 و5 فقط",
+      "4 و5 فقط"
+    ],
+    "answer": "2 و4 و5 فقط",
+    "correctAnswer": 0,
+    "correctAnswerText": "2 و4 و5 فقط",
+    "misconceptionTrap": "قراءة الثابت كأنه القيمة عند أول البيانات، وقراءة R² نسبةَ إجابات صحيحة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n2 و4 و5 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمعامل «يصف مقدار تغير التنبؤ المرتبط بزيادة وحدة واحدة منه» (ص 36)، وعند x = 1 تكون y = 43. والمتغيران كميان فيناسبهما المبعثر، والحكم p ≤ α «نرفض H₀، وتكون النتيجة ذات دلالة إحصائية وفق α المحدد» (ص 29).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) العبارة 3 خاطئة؛ فعند x = 1 تكون القيمة 43، و40 هو الثابت، والعبارة 5 صحيحة.\n• (ج) العبارة 1 خلطت تفسير التباين بعدد التنبؤات المطابقة، والعبارة 4 صحيحة.\n• (د) ترك العبارة 2 مع أن p أصغر من α فالحكم هو الرفض.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        36
+      ],
+      "primaryPage": 36,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يصف مقدار تغير التنبؤ المرتبط بزيادة وحدة واحدة منه",
+        "page": 36
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-52",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 52,
+    "title": "أربع جمل من تقرير",
+    "cognitiveLevel": "اكتشاف خطأ وتريكات",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "statements",
+    "conceptIds": [
+      "concept-6-1-10",
+      "concept-6-1-08",
+      "concept-6-2-04",
+      "concept-6-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "راجعت معلمة تقريرًا فيه أربع جمل. أيها لا خطأ منهجيًا فيه؟\n(1) «رأينا p = 0.02 فاخترنا α = 0.01 لنكون أكثر حذرًا».\n(2) «الفرق غير دال، إذن متوسطا المجموعتين متساويان».\n(3) «قارنا نموذجًا بمتغير ونموذجًا بأربعة متغيرات، فاستعنّا بـ R² المعدل».\n(4) «كتبنا على مخطط المستطيلات أن المساحات نسب، وبيّنا كيف حُسبت».",
+    "options": [
+      "1 و3 و4 فقط",
+      "3 و4 فقط",
+      "2 و4 فقط",
+      "1 و4 فقط"
+    ],
+    "answer": "3 و4 فقط",
+    "correctAnswer": 1,
+    "correctAnswerText": "3 و4 فقط",
+    "misconceptionTrap": "قبول تشديد α بعد النتيجة لأنه يبدو أكثر حذرًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\n3 و4 فقط\n\n**توضيح المعلومة وفهمها ببساطة:**\n«يمكن استخدام R² المعدل عند مقارنة نماذج مختلفة في عدد المتغيرات» (ص 37)، و«يجب توضيح هل يعرض الرسم أعدادًا أم نسبًا وكيف حُسبت» (ص 45). أما α فيحدد «مسبقًا»، وعدم الرفض لا يثبت صحة H₀.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) الجملة 1 اختارت α بعد رؤية p، ونية الحذر لا تصلح مخالفة الترتيب.\n• (ج) الجملة 2 حوّلت عدم الرفض إلى إثبات التساوي، والجملة 3 سليمة.\n• (د) الجملة 1 مخالفة لتحديد α مسبقًا، والجملة 3 سليمة.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        37,
+        45
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يمكن استخدام R² المعدل عند مقارنة نماذج مختلفة في عدد المتغيرات",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-53",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 53,
+    "title": "نتائج سليمة وعنوان مضلل",
+    "cognitiveLevel": "تحليل وربط",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "assertion",
+    "conceptIds": [
+      "concept-6-1-12",
+      "concept-6-2-09",
+      "concept-6-3-07",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "العبارة الأولى: قد يضلل عنوان الرسم الجمهور مع أن حساب p وR² في الدراسة سليم.\nالعبارة الثانية: الدلالة وR² المرتفع لا يثبتان الأهمية العملية ولا السببية، وقد يدّعي العنوان إحداهما.\nأي مما يلي صحيح؟",
+    "options": [
+      "العبارتان صحيحتان، والثانية تفسر الأولى",
+      "العبارتان صحيحتان، والثانية لا تفسر الأولى",
+      "العبارة الأولى صحيحة، والثانية خاطئة",
+      "العبارة الأولى خاطئة، والثانية صحيحة"
+    ],
+    "answer": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "correctAnswer": 0,
+    "correctAnswerText": "العبارتان صحيحتان، والثانية تفسر الأولى",
+    "misconceptionTrap": "الظن أن صحة الحساب تضمن صدق الجملة المكتوبة فوق الرسم.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالعبارتان صحيحتان، والثانية تفسر الأولى\n\n**توضيح المعلومة وفهمها ببساطة:**\nالثانية هي السبب: الحساب السليم يدعم الدلالة والملاءمة فقط، والعنوان الذي يزيد عليهما أهمية أو سببًا يتجاوز الدليل. فقرار p مقابل α «لا يثبت صحة النتيجة أو أهميتها العملية» (ص 30)، و«الانحدار وحده لا يثبت السببية» (ص 37).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        30,
+        37
+      ],
+      "primaryPage": 30,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "لا يثبت صحة النتيجة أو أهميتها العملية",
+        "page": 30
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-54",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 54,
+    "title": "سعر المنزل الفعلي",
+    "cognitiveLevel": "تطبيق مركب",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-2-07",
+      "concept-6-2-08",
+      "concept-6-2-02",
+      "concept-6-3-01",
+      "concept-6-1-02"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "نموذج سعر المنزل بالألف جنيه: y = 8x₁ − 5x₂ + 300، حيث x₁ المساحة (م²) وx₂ العمر (سنة). منزل مساحته 100 م² وعمره 10 سنوات بيع بسعر 1000 ألف جنيه. ما المتبقي؟ وأي رسم يعرض علاقة المساحة بالسعر في عينة المنازل؟",
+    "options": [
+      "موجب 50 ألف جنيه، والمخطط المبعثر",
+      "سالب 150 ألف جنيه، والمخطط المبعثر",
+      "سالب 50 ألف جنيه، والمخطط المبعثر",
+      "سالب 50 ألف جنيه، والخريطة الحرارية"
+    ],
+    "answer": "سالب 50 ألف جنيه، والمخطط المبعثر",
+    "correctAnswer": 2,
+    "correctAnswerText": "سالب 50 ألف جنيه، والمخطط المبعثر",
+    "misconceptionTrap": "عكس اتجاه الطرح في المتبقي، أو إهمال إشارة المعامل السالب.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nسالب 50 ألف جنيه، والمخطط المبعثر\n\n**توضيح المعلومة وفهمها ببساطة:**\nالمتوقع = 800 − 50 + 300 = 1050، والمتبقي = 1000 − 1050 = سالب 50. «والمتبقّي هو الفرق بين القيمة الفعلية والقيمة المتوقعة» (ص 36)، و«المخطط المبعثر مناسب أساسًا لعلاقة متغيرين كميين» (ص 44).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) طرح الفعلي من المتوقع (1050 − 1000)، والمتبقي هو الفعلي ناقص المتوقع.\n• (ب) جمع أثر العمر بدل طرحه، فحسب المتوقع 1150.\n• (د) المتبقي صحيح، لكن المتغيرين كميان، والخريطة الحرارية لقيمة في كل خلية.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        36,
+        44
+      ],
+      "primaryPage": 36,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "والمتبقّي هو الفرق بين القيمة الفعلية والقيمة المتوقعة",
+        "page": 36
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-55",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 55,
+    "title": "أربع فرق وعنوان واحد",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "data",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-12",
+      "concept-6-2-09",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "تعدّ المدرسة الفرق مهمًا عمليًا إذا بلغ 3 درجات، وα محدد مسبقًا:\nالفريق الأول: p = 0.03، α = 0.01، الفرق 6 درجات، المجموعتان متكافئتان\nالفريق الثاني: p = 0.004، α = 0.01، الفرق 0.2 درجة، المجموعتان متكافئتان\nالفريق الثالث: p = 0.02، α = 0.05، الفرق 5 درجات، المجموعتان متكافئتان\nالفريق الرابع: p = 0.01، α = 0.05، الفرق 5 درجات، المتفوقون في مجموعة واحدة\nمن يحق له العنوان: «فرق دال ومهم عمليًا، ولم يظهر عامل مربك في توزيع المجموعتين»؟",
+    "options": [
+      "الفريق الثالث وحده",
+      "الفريقان الأول والثالث",
+      "الفريقان الثاني والثالث",
+      "الفريقان الثالث والرابع"
+    ],
+    "answer": "الفريق الثالث وحده",
+    "correctAnswer": 0,
+    "correctAnswerText": "الفريق الثالث وحده",
+    "misconceptionTrap": "قياس كل الفرق بحد 0.05، أو الاكتفاء بشرطين من ثلاثة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nالفريق الثالث وحده\n\n**توضيح المعلومة وفهمها ببساطة:**\nالعنوان ثلاثة ادعاءات: دلالة وفق α الخاص بكل فريق، وأهمية أي أثر «كبير بما يكفي ليكون له أثر في الواقع» (ص 32)، وغياب «سبب ثالث خفي وراء ارتباط ما» (ص 39). ولا يستوفيها كلها إلا الفريق الثالث.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (ب) الفريق الأول حدد α = 0.01، و0.03 أكبر منه فلا دلالة إحصائية.\n• (ج) الفرق عند الثاني 0.2 درجة، أقل من 3 درجات فلا يُعد مهمًا عمليًا.\n• (د) تفوق إحدى مجموعتي الفريق الرابع أصلًا عامل مربك محتمل ينقض نهاية العنوان.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        32,
+        39
+      ],
+      "primaryPage": 32,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "كبير بما يكفي ليكون له أثر في الواقع",
+        "page": 32
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-56",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 56,
+    "title": "خطة تحتاج إلى تبديلين",
+    "cognitiveLevel": "استكشاف أخطاء ونمذجة",
+    "difficulty": "expert",
+    "type": "mcq",
+    "examForm": "sequence",
+    "conceptIds": [
+      "concept-6-1-10",
+      "concept-6-1-03",
+      "concept-6-2-05",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب فريق خطته بهذا الترتيب:\n(1) صياغة H₀ وH₁.\n(2) حساب p من البيانات.\n(3) تحديد α.\n(4) الحكم على H₀، ثم تقدير خط الانحدار.\n(5) نشر الرسم بعنوان يذكر دقة التنبؤ.\n(6) حساب RMSE على بيانات لم تستخدم في الملاءمة.\nما التبديل الذي يصلح الخطة كلها؟",
+    "options": [
+      "تبديل 2 مع 3 فقط",
+      "تبديل 2 مع 3، وتبديل 5 مع 6",
+      "تبديل 5 مع 6 فقط",
+      "تبديل 1 مع 2، وتبديل 5 مع 6"
+    ],
+    "answer": "تبديل 2 مع 3، وتبديل 5 مع 6",
+    "correctAnswer": 1,
+    "correctAnswerText": "تبديل 2 مع 3، وتبديل 5 مع 6",
+    "misconceptionTrap": "التوقف عند أول خطأ ترتيب، وترك الخطأ الثاني في درس آخر.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتبديل 2 مع 3، وتبديل 5 مع 6\n\n**توضيح المعلومة وفهمها ببساطة:**\nα هي «القيمة الحدية التي يحددها الباحث مسبقًا لقرار رفض H₀» (ص 28)، فتسبق حساب p. و«النموذج لا يكتمل بمجرد إنشائه» (ص 37)، فتُفحص أخطاؤه قبل أن يعلن العنوان دقته.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يبقى العنوان يذكر دقة لم تُحسب بعد؛ لأن حساب RMSE جاء بعد النشر.\n• (ج) يبقى α محددًا بعد معرفة p، وهو يُحدد مسبقًا.\n• (د) صياغة الفرضيتين أول خطوة في مكانها الصحيح، ويبقى α بعد حساب p.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        28,
+        37
+      ],
+      "primaryPage": 28,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "القيمة الحدية التي يحددها الباحث مسبقًا لقرار رفض H₀",
+        "page": 28
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-57",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 57,
+    "title": "ملاحظات منهجية أسفل التقرير",
+    "cognitiveLevel": "تقييم واتخاذ قرار",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "except",
+    "conceptIds": [
+      "concept-6-1-09",
+      "concept-6-2-04",
+      "concept-6-2-07",
+      "concept-6-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "كتب فريق ملاحظات منهجية أسفل تقريره. جميعها يوافق ما ورد في الوحدة ما عدا:",
+    "options": [
+      "قد يزيد خفض α احتمال خطأ النوع الثاني إذا بقي حجم العينة كما هو",
+      "يُقرأ معامل كل متغير مع ثبات المتغيرات الأخرى، من دون تفسير سببي تلقائي",
+      "قد تكون الأعمدة النسبية أوضح من مخطط المستطيلات لبعض الجماهير والأسئلة",
+      "ارتفع R² بعد إضافة متغير تفسيري، وهذا يكفي للحكم بأن النموذج صار أفضل"
+    ],
+    "answer": "ارتفع R² بعد إضافة متغير تفسيري، وهذا يكفي للحكم بأن النموذج صار أفضل",
+    "correctAnswer": 3,
+    "correctAnswerText": "ارتفع R² بعد إضافة متغير تفسيري، وهذا يكفي للحكم بأن النموذج صار أفضل",
+    "misconceptionTrap": "قبول R² المرتفع دليلًا كافيًا متى زاد بعد إضافة متغير.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nارتفع R² بعد إضافة متغير تفسيري، وهذا يكفي للحكم بأن النموذج صار أفضل\n\n**توضيح المعلومة وفهمها ببساطة:**\n«إضافة المزيد من المتغيرات التفسيرية لا يُحسّن النموذج بالضرورة» (ص 37)، وR² لا يُعتمد عليه وحده؛ بل تُفحص الأخطاء والأداء على بيانات جديدة. أما مفاضلة الخطأين فنصها: «يقلل خفض α احتمال خطأ النوع الأول، لكنه قد يزيد احتمال خطأ النوع الثاني» (ص 29).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) يوافق الوحدة؛ وهذا معنى المفاضلة بين الخطأين.\n• (ب) يوافق الوحدة؛ فهذا وصف المعامل في الانحدار المتعدد.\n• (ج) يوافق الوحدة؛ فالاختيار بحسب السؤال والجمهور.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        37
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "إضافة المزيد من المتغيرات التفسيرية لا يُحسّن النموذج بالضرورة",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-58",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 58,
+    "title": "أربعة أرقام بقيمة 0.95",
+    "cognitiveLevel": "تمييز بين المفاهيم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "lookalike",
+    "conceptIds": [
+      "concept-6-1-02",
+      "concept-6-1-06",
+      "concept-6-2-04",
+      "concept-6-3-04"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "تكرر الرقم 0.95 أربع مرات في تقرير: (أ) نسبة الفترات التي تحتوي القيمة الحقيقية لو كررنا الطريقة مرات كثيرة، (ب) ما فسره النموذج من التباين، (ج) مساحة مستطيل توليفة من فئتين، (د) احتمال نتيجة بهذا التطرف أو أشد لو صحت H₀. ما اسم كل منها بالترتيب؟",
+    "options": [
+      "قيمة احتمالية، ثم R²، ثم نسبة توليفة، ثم مستوى ثقة",
+      "مستوى ثقة، ثم نسبة توليفة، ثم R²، ثم قيمة احتمالية",
+      "مستوى ثقة، ثم R²، ثم نسبة توليفة، ثم قيمة احتمالية",
+      "مستوى ثقة، ثم R²، ثم نسبة توليفة، ثم مستوى دلالة"
+    ],
+    "answer": "مستوى ثقة، ثم R²، ثم نسبة توليفة، ثم قيمة احتمالية",
+    "correctAnswer": 2,
+    "correctAnswerText": "مستوى ثقة، ثم R²، ثم نسبة توليفة، ثم قيمة احتمالية",
+    "misconceptionTrap": "التعامل مع الأرقام المتساوية كأنها تقيس شيئًا واحدًا.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nمستوى ثقة، ثم R²، ثم نسبة توليفة، ثم قيمة احتمالية\n\n**توضيح المعلومة وفهمها ببساطة:**\n(أ) «يصف مستوى الثقة أداء طريقة بناء الفترات عند تكرار أخذ العينات» (ص 27)، و(ب) R² «مدى قدرة النموذج على تفسير التباين في البيانات» (ص 36)، و(ج) «تمثل مساحة كل مستطيل تكرار أو نسبة إحدى توليفات الفئات» (ص 45)، و(د) p.\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) بدّل (أ) و(د): تكرار بناء الفترات يصف مستوى الثقة، وافتراض صحة H₀ يصف p.\n• (ب) بدّل (ب) و(ج): تفسير التباين هو R²، والمساحة لتكرار التوليفة أو نسبتها.\n• (د) مستوى الدلالة حد يختاره الباحث مسبقًا، و(د) احتمال يُحسب من البيانات.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        27,
+        36,
+        45
+      ],
+      "primaryPage": 27,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "يصف مستوى الثقة أداء طريقة بناء الفترات عند تكرار أخذ العينات",
+        "page": 27
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-59",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 59,
+    "title": "نموذج شركة المياه",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "very-hard",
+    "type": "mcq",
+    "examForm": "decision",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-2-04",
+      "concept-6-2-06",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "لدى شركة مياه نموذج متعدد: R² = 0.9 وp = 0.001 عند α = 0.05، وMAE على بيانات الملاءمة 10 وحدات، وعلى بيانات لم تستخدم فيها 30 وحدة. تريد نشر رسم للتنبؤات والاعتماد عليها. أي قرار أسلم؟",
+    "options": [
+      "تعتمد على التنبؤات لاتفاق p مع R²، وتذكر الخطأ 10 في الرسم",
+      "تضيف متغيرات حتى يقترب R² من 1، ثم تعتمد على التنبؤات وتنشر الرسم",
+      "تؤجل الاعتماد على التنبؤات، وتراجع المتغيرات، وتذكر الخطأ 30 في الرسم",
+      "تؤجل الاعتماد على التنبؤات، وتنشر الرسم بالخطأ 10 حتى لا يرتبك الجمهور"
+    ],
+    "answer": "تؤجل الاعتماد على التنبؤات، وتراجع المتغيرات، وتذكر الخطأ 30 في الرسم",
+    "correctAnswer": 2,
+    "correctAnswerText": "تؤجل الاعتماد على التنبؤات، وتراجع المتغيرات، وتذكر الخطأ 30 في الرسم",
+    "misconceptionTrap": "الاطمئنان إلى مؤشرين ممتازين وتجاهل الأداء على بيانات جديدة.",
+    "depthExplanation": "**الإجابة النموذجية المباشرة:**\nتؤجل الاعتماد على التنبؤات، وتراجع المتغيرات، وتذكر الخطأ 30 في الرسم\n\n**توضيح المعلومة وفهمها ببساطة:**\n«افحص أخطاء التنبؤ والافتراضات والأداء على بيانات لم تستخدم في الملاءمة» (ص 37)، والخطأ فيها ثلاثة أمثال الخطأ على بيانات الملاءمة. والعرض الأمين لا يخفي ذلك: «لا يجوز إخفاء ما يغير التفسير» (ص 48).\n\n**لماذا الخيارات الأخرى غير صحيحة؟**\n• (أ) اتفاقهما لا يغني عن الأداء على بيانات جديدة، والخطأ هناك 30 لا 10.\n• (ب) زيادة المتغيرات لا تحسن النموذج بالضرورة، وR² لا يكفي وحده.\n• (د) التأجيل سليم، لكن إخفاء الخطأ 30 يحجب ما يغير التفسير.",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        37,
+        48
+      ],
+      "primaryPage": 37,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "افحص أخطاء التنبؤ والافتراضات والأداء على بيانات لم تستخدم في الملاءمة",
+        "page": 37
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  },
+  {
+    "id": "unit-6-link-60",
+    "lessonId": "chapter-6-connections",
+    "lessonNumber": "6-connections",
+    "index": 60,
+    "title": "إعلان مركز التدريب",
+    "cognitiveLevel": "تركيب وتقييم",
+    "difficulty": "expert",
+    "type": "essay",
+    "examForm": "essay",
+    "conceptIds": [
+      "concept-6-1-11",
+      "concept-6-1-12",
+      "concept-6-2-07",
+      "concept-6-2-09",
+      "concept-6-3-05"
+    ],
+    "sourceBlockIds": [
+      "link-6"
+    ],
+    "contentOrigin": "authored",
+    "question": "أعلن مركز: «كل ساعة تدريب إضافية تسبب زيادة درجتين»، مستندًا إلى y = 2x + 50، وR² = 0.8، وp = 0.01 عند α = 0.05 محدد مسبقًا، ورسم بلا وحدات ولا مصدر. قيّم الإعلان في أربعة محاور: الدلالة، وقراءة المعامل، والسببية، والعرض، ثم أعد صياغة الجملة، واذكر دليلًا واحدًا على الأقل ما زال مطلوبًا قبل القرار.",
+    "options": [],
+    "answer": "الدلالة: p أصغر من α، فالنتيجة ذات دلالة إحصائية وفق الحد المحدد، من دون إثبات H₁ يقينًا، ولا يعني ذلك أن درجتين أثر مهم عمليًا.\nالمعامل: 2 يعني أن زيادة ساعة ترتبط بزيادة القيمة المتوقعة درجتين، داخل نطاق البيانات.\nالسببية: كلمة «تسبب» غير مدعومة؛ فقد يكون الأكثر اجتهادًا هم الأكثر تدريبًا (عامل مربك)، وR² = 0.8 يصف التباين المفسَّر فقط.\nالعرض: ينقص الرسم عنوان المحاور والوحدات والمصدر والفترة.\nالصياغة: «في بيانات المركز، ارتبطت كل ساعة تدريب إضافية بزيادة متوقعة قدرها درجتان».\nالمطلوب بعد ذلك: مثل خطأ التنبؤ على بيانات جديدة، أو فترة ثقة، أو تصميم دراسة يسمح بالاستدلال السببي.",
+    "modelAnswer": "الدلالة: p أصغر من α، فالنتيجة ذات دلالة إحصائية وفق الحد المحدد، من دون إثبات H₁ يقينًا، ولا يعني ذلك أن درجتين أثر مهم عمليًا.\nالمعامل: 2 يعني أن زيادة ساعة ترتبط بزيادة القيمة المتوقعة درجتين، داخل نطاق البيانات.\nالسببية: كلمة «تسبب» غير مدعومة؛ فقد يكون الأكثر اجتهادًا هم الأكثر تدريبًا (عامل مربك)، وR² = 0.8 يصف التباين المفسَّر فقط.\nالعرض: ينقص الرسم عنوان المحاور والوحدات والمصدر والفترة.\nالصياغة: «في بيانات المركز، ارتبطت كل ساعة تدريب إضافية بزيادة متوقعة قدرها درجتان».\nالمطلوب بعد ذلك: مثل خطأ التنبؤ على بيانات جديدة، أو فترة ثقة، أو تصميم دراسة يسمح بالاستدلال السببي.",
+    "keyPoints": [
+      "النتيجة دالة وفق α، والدلالة غير الأهمية العملية",
+      "المعامل تغير في القيمة المتوقعة مرتبط بزيادة وحدة، لا أثر سببي",
+      "العامل المربك المحتمل، وR² لا يثبت السبب",
+      "إكمال المحاور والوحدات والمصدر",
+      "صياغة بلفظ «ارتبطت» مع تسمية دليل إضافي مطلوب"
+    ],
+    "misconceptionTrap": "رفض الإعلان كله أو قبوله كله، بدل فصل ما يدعمه الدليل عما يتجاوزه.",
+    "depthExplanation": "**من أين تأتي عناصر الإجابة؟**\nقاعدة الحكم «من دون إثبات H₁ يقينًا» (ص 29)، وقراءة المعامل «من دون تفسير سببي تلقائي» (ص 36)، والعرض يحتاج إلى «تسميات المحاور والوحدات، والمصدر والفترة» (ص 45)، والقرار يراجع «حجم الأثر وفترة الثقة وتصميم الدراسة وآثار القرار» (ص 32).",
+    "isExamLikely": true,
+    "isUnitReview": true,
+    "source": {
+      "term": 2,
+      "lessonId": "chapter-6-connections",
+      "pages": [
+        29,
+        32,
+        36,
+        45
+      ],
+      "primaryPage": 29,
+      "sourceType": "official-page-scan",
+      "curriculumEvidence": {
+        "excerpt": "من دون إثبات H₁ يقينًا",
+        "page": 29
+      }
+    },
+    "contentProvenance": {
+      "question": "derived-from-curriculum",
+      "explanation": "pedagogical-explanation",
+      "teacherPrompt": "pedagogical-extension"
+    }
+  }
+]

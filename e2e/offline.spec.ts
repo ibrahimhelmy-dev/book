@@ -36,6 +36,19 @@ test("term-1 offline pack works without network", async ({ page, context }) => {
   await page.reload();
   await expect(page.getByRole("link", { name: "شرح الدرس في الكتاب المدرسي" })).toBeVisible();
   await context.setOffline(false);
+
+  // Wi-Fi without internet: requests are sent and never answered. The first page may wait for the
+  // timeout once; the next ones come from the pack right away.
+  await context.route("**/*.{html,txt,json}*", () => {});
+  await context.route(/\/$/, () => {});
+  await page.goto(part("chapters/chapter-1/how-ai-works/"));
+  const start = Date.now();
+  for (const slug of ["chapter-2/network-security-design", "chapter-4/website-evaluation-methods"]) {
+    await page.goto(part(`chapters/${slug}/`));
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  }
+  expect(Date.now() - start, "two pages, without waiting for the dead network").toBeLessThan(4000);
+  await context.unrouteAll({ behavior: "ignoreErrors" });
 });
 
 test("offline pack button is shown on catalog pages and follows the last visited part", async ({ page }) => {

@@ -18,6 +18,7 @@ import {
   Layers,
   ListFilter,
 } from "lucide-react";
+import { lessonNo } from "@/lib/bidi";
 
 export interface UserAnswerRecord {
   selectedOption: string;
@@ -176,7 +177,7 @@ export function SingleQuestionPlayer({
             </span>
           ) : (
             <span className="hidden md:inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-slate-800/80 text-slate-300 border border-slate-700/60 shrink-0 truncate max-w-[180px]">
-              <span>درس {currentQ.lessonKey}</span>
+              <span>درس {lessonNo(currentQ.lessonKey)}</span>
             </span>
           )}
         </div>

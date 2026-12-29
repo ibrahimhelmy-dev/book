@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { RotateCcw, Star, X } from "lucide-react";
 import { getCategoryLabel, type ChapterMeta } from "./glossary-meta";
 import type { GlossaryFiltersState } from "./useGlossaryFilters";
+import { lessonNo } from "@/lib/bidi";
 
 interface ActiveFiltersBarProps {
   filters: GlossaryFiltersState;
@@ -56,7 +57,7 @@ export function ActiveFiltersBar({ filters, chapterMap, totalTerms }: ActiveFilt
 
         {selectedLessons.map((num) => (
           <FilterChip key={num} className="bg-sky-500/15 text-sky-300 border-sky-500/30" onRemove={() => toggleLesson(num)}>
-            <span>درس {num}</span>
+            <span>درس {lessonNo(num)}</span>
           </FilterChip>
         ))}
 

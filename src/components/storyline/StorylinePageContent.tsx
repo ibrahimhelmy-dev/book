@@ -6,6 +6,7 @@ import type { BookQuote, BookTable, IdeaStep, LessonStoryline } from "@/types/st
 import type { SimulatorMeta } from "@/types";
 import { LessonSimulators } from "../simulators/LessonSimulators";
 import { ArrowDown, ArrowRight, BookOpen, Compass, Flag, HelpCircle } from "lucide-react";
+import { lessonNo } from "@/lib/bidi";
 
 interface Props {
   storyline: LessonStoryline;
@@ -237,7 +238,7 @@ export function StorylinePageContent({ storyline, lessonUrl, simulators = [] }: 
             <span>العودة لشرح الدرس</span>
           </Link>
           <span className="text-xs font-bold text-indigo-300 truncate">
-            تسلسل الأفكار 🧭 • الدرس {storyline.lessonNumber}
+            تسلسل الأفكار 🧭 • الدرس {lessonNo(storyline.lessonNumber)}
           </span>
         </div>
         <div className="w-full h-1 bg-slate-800">
@@ -253,7 +254,7 @@ export function StorylinePageContent({ storyline, lessonUrl, simulators = [] }: 
         <section className="rounded-3xl bg-gradient-to-b from-indigo-950/50 to-slate-900/60 border border-indigo-500/30 p-5 sm:p-8 space-y-4">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/20 text-indigo-300 text-xs font-bold border border-indigo-500/40">
             <Compass className="w-4 h-4" />
-            <span>تسلسل الأفكار • الدرس {storyline.lessonNumber}</span>
+            <span>تسلسل الأفكار • الدرس {lessonNo(storyline.lessonNumber)}</span>
           </div>
           <h1 className="text-2xl sm:text-3xl font-black text-white leading-tight">{storyline.title}</h1>
 

@@ -8,6 +8,7 @@ import type { ExamsIndex, NavChapter, NavLesson } from "@/types/catalog";
 import type { OfficialAssessmentQuestion, OfficialAssessmentSectionType } from "@/types/assessments";
 import type { EnrichedSimpleQuestion, SimpleDifficulty } from "@/lib/practice";
 import { matchesSearch } from "@/lib/arabic";
+import { lessonNo } from "@/lib/bidi";
 
 export type ExamsTab = "official" | "practice" | "presets" | "traps";
 export type OfficialSectionFilter = OfficialAssessmentSectionType | "all";
@@ -341,7 +342,7 @@ export function officialScopeSummary(
   } else if (chCount > 1 && lCount === 0) {
     base = `${chCount} وحدات محددة من كتاب التقييمات`;
   } else if (lCount === 1) {
-    base = `الدرس ${f.lessonKeys[0]}: ${findLesson(chapters, f.lessonKeys[0])?.title || ""}`;
+    base = `الدرس ${lessonNo(f.lessonKeys[0])}: ${findLesson(chapters, f.lessonKeys[0])?.title || ""}`;
   } else {
     base = `${lCount} دروس محددة`;
   }
@@ -379,7 +380,7 @@ export function practiceScopeSummary(chapters: NavChapter[], scope: ScopeSelecti
     if (key.endsWith("-review")) {
       return `مراجعة شاملة على ${unitOrdinalLabel(Number.parseInt(key, 10))} (أسئلة الربط والتحليل)`;
     }
-    return `الدرس ${key}: ${findLesson(chapters, key)?.title || ""}`;
+    return `الدرس ${lessonNo(key)}: ${findLesson(chapters, key)?.title || ""}`;
   }
   return `${lCount} دروس ومراجعات محددة من المنهج`;
 }
@@ -388,12 +389,12 @@ export function practiceExamTitle(chapters: NavChapter[], scope: Pick<ScopeSelec
   if (scope.chapterIds.length === 1) {
     return `اختبار ${findChapter(chapters, scope.chapterIds[0])?.title || "الفصل"}`;
   }
-  if (scope.lessonKeys.length === 1) return `اختبار الدرس ${scope.lessonKeys[0]}`;
+  if (scope.lessonKeys.length === 1) return `اختبار الدرس ${lessonNo(scope.lessonKeys[0])}`;
   return "اختبار تدريبي مخصص على الدروس المحددة";
 }
 
 export function officialExamTitle(chapters: NavChapter[], scope: Pick<ScopeSelection, "chapterIds" | "lessonKeys">): string {
-  if (scope.lessonKeys.length === 1) return `اختبار التقييمات الرسمية للوزارة: الدرس ${scope.lessonKeys[0]}`;
+  if (scope.lessonKeys.length === 1) return `اختبار التقييمات الرسمية للوزارة: الدرس ${lessonNo(scope.lessonKeys[0])}`;
   if (scope.chapterIds.length === 1) {
     return `اختبار التقييمات الرسمية: ${findChapter(chapters, scope.chapterIds[0])?.title || "الوحدة"}`;
   }

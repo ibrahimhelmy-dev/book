@@ -14,12 +14,12 @@ test("chapter 2 page opens its mixed question bank, filtered by lesson", async (
   const errs = trackPageErrors(page);
   await page.goto(part("chapters/chapter-2/"));
   const bankRequest = page.waitForRequest((r) => /\/deep\/2-review\.json$/.test(r.url()));
-  await page.getByRole("button", { name: /بنك أسئلة الوحدة \(200 سؤالًا\)/ }).click();
+  await page.getByRole("button", { name: /بنك أسئلة الوحدة \(260 سؤالًا\)/ }).click();
   await bankRequest;
-  await expect(page.getByLabel("النوع")).toContainText("كل الأنواع (200)");
+  await expect(page.getByLabel("النوع")).toContainText("كل الأنواع (260)");
   await expect(page.getByLabel("النوع")).toContainText("مقالي (30)");
-  await selectByText(page.getByLabel("الدرس"), "أسئلة شاملة تربط دروس الوحدة (30)");
-  await expect(page.getByText(/سؤال 1 من 30/).first()).toBeVisible();
+  await selectByText(page.getByLabel("الدرس"), "أسئلة شاملة تربط دروس الوحدة (90)");
+  await expect(page.getByText(/سؤال 1 من 90/).first()).toBeVisible();
   errs.assertNone();
 });
 
@@ -27,9 +27,9 @@ test("the lessons index icon opens the unit bank on the chapter page", async ({ 
   await page.goto(part("chapters/chapter-2/encryption-authentication-technologies/"));
   await page.getByRole("button", { name: "القائمة" }).click();
   await page.getByRole("button", { name: /فهرس المنهج والدروس/ }).click();
-  await page.getByRole("link", { name: /بنك أسئلة الوحدة 2 \(200 سؤالًا\)/ }).click();
+  await page.getByRole("link", { name: /بنك أسئلة الوحدة 2 \(260 سؤالًا\)/ }).click();
   await expect(page).toHaveURL(/chapters\/chapter-2\/#unit-bank$/);
-  await expect(page.getByLabel("النوع")).toContainText("كل الأنواع (200)");
+  await expect(page.getByLabel("النوع")).toContainText("كل الأنواع (260)");
 });
 
 test.describe("desktop sidebar unit bank icon", () => {
@@ -38,11 +38,11 @@ test.describe("desktop sidebar unit bank icon", () => {
   test("opens the unit bank from a lesson page, and again from the chapter page", async ({ page }) => {
     const errs = trackPageErrors(page);
     await page.goto(LESSON);
-    const icon = page.locator("aside").getByRole("link", { name: /بنك أسئلة الوحدة 2 \(200 سؤالًا\)/ });
+    const icon = page.locator("aside").getByRole("link", { name: /بنك أسئلة الوحدة 2 \(260 سؤالًا\)/ });
     await icon.click();
     await expect(page).toHaveURL(/chapters\/chapter-2\/#unit-bank$/);
     const allKinds = page.getByLabel("النوع");
-    await expect(allKinds).toContainText("كل الأنواع (200)");
+    await expect(allKinds).toContainText("كل الأنواع (260)");
     await expect(allKinds).toBeInViewport();
 
     // Scrolled away on the same page: the icon brings the (already loaded) bank back into view.

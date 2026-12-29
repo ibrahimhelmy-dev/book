@@ -1,5 +1,6 @@
 import type { GlossaryTerm } from "@/types";
 import type { NavChapter } from "@/types/catalog";
+import { lessonNo } from "@/lib/bidi";
 
 export type CategoryFilter = "ALL" | "AI" | "Cybersecurity" | "WebDev" | "Design" | "Data" | "General" | "Hardware" | "Networking";
 export type ActiveTab = "terms" | "acronyms";
@@ -79,6 +80,6 @@ export function buildCopyText(term: GlossaryTerm, chapterName: string, lessonNam
   return `المصطلح: ${term.termAr} (${term.termEn})
 التعريف العلمي: ${term.definitionAr}${term.definitionEn ? `\nDefinition: ${term.definitionEn}` : ""}
 الوحدة: ${chapterName}
-الدرس: ${term.lessonNumber} - ${lessonName}
+الدرس: ${lessonNo(term.lessonNumber)} - ${lessonName}
 ${primaryPage ? `الكتاب المدرسي: ${primaryPage}` : ""}`.trim();
 }

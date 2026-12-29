@@ -7,6 +7,7 @@ import { Bookmark, CheckCircle, Volume2, VolumeX, Users, Presentation, CheckSqua
 import { toggleBookmark, toggleLessonComplete, getStoredProgress } from "@/lib/storage";
 import { storylineHref } from "@/content/paths";
 import { usePart } from "@/components/layout/PartProvider";
+import { lessonNo } from "@/lib/bidi";
 
 export type LessonFontSize = "normal" | "large" | "xlarge" | "2xlarge" | "3xlarge" | "4xlarge" | "5xlarge";
 
@@ -104,7 +105,7 @@ export function LessonHeader({
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/80 pb-4 mb-5">
         <div className="flex items-center gap-2 text-xs">
           <span className="px-2.5 py-1 bg-indigo-500/15 text-indigo-300 font-bold rounded-md border border-indigo-500/30">
-            الدرس {lesson.number}
+            الدرس {lessonNo(lesson.number)}
           </span>
           <span className="text-slate-500">•</span>
           <span className="text-slate-400 font-medium">الفصل {lesson.chapterNumber}</span>

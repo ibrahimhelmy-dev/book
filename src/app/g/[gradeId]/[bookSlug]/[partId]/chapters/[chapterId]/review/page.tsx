@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
   chapterHref,
-  getLesson,
   getUnitReview,
   getUnitReviewLinkCounts,
   lessonHref,
@@ -51,17 +50,12 @@ export default async function UnitReviewPage({ params }: Props) {
   const { part, chapter, review } = await load(params);
   const chapterUrl = chapterHref(part.key, chapter.id);
   const questionsPerLink = getUnitReviewLinkCounts(part.key, chapter.id);
-  const lessons = chapter.lessons.map((ref) => {
-    const lesson = getLesson(part.key, ref.id)!;
-    return {
-      id: ref.id,
-      number: ref.number,
-      title: ref.title,
-      href: lessonHref(part.key, chapter.id, ref.slug),
-      summary: lesson.summary ?? [],
-      terms: lesson.keyConcepts.map((k) => ({ ar: k.termAr, en: k.termEn, definition: k.definition })),
-    };
-  });
+  const lessons = chapter.lessons.map((ref) => ({
+    id: ref.id,
+    number: ref.number,
+    title: ref.title,
+    href: lessonHref(part.key, chapter.id, ref.slug),
+  }));
 
   return (
     <div className="max-w-5xl mx-auto w-full px-4 py-8">
@@ -81,14 +75,12 @@ export default async function UnitReviewPage({ params }: Props) {
           ]}
         />
       </div>
-      <header className="mb-8 space-y-4">
-        <h1 className="text-2xl sm:text-4xl font-black text-white leading-tight">
+      <header className="mb-6 space-y-2">
+        <h1 className="text-2xl sm:text-3xl font-black text-white leading-tight">
           مراجعة الوحدة {chapter.number}: {chapter.title}
         </h1>
-        <p className="text-base sm:text-lg text-slate-200 leading-relaxed max-w-3xl">{review.bigIdea}</p>
-        <p className="text-xs text-amber-200/90 leading-relaxed max-w-3xl">
-          💡 توضيح إضافي: هذه الصفحة شرح للمراجعة وليست من نص الكتاب. ما تحت عنوان «من الكتاب» منقول منه حرفيًا.
-        </p>
+        <p className="text-base font-bold text-indigo-200 leading-relaxed">{review.bigIdea}</p>
+        <p className="text-xs text-amber-200/90">💡 توضيح إضافي: خلاصة بالعامية، مش نص الكتاب. ورقم الصفحة عشان ترجع للأصل.</p>
       </header>
       <UnitReviewView
         partKey={part.key}

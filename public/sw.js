@@ -14,7 +14,13 @@ const packCacheName = (partKey) => `${PACK_CACHE_PREFIX}${partKey}`;
 const PACK_FETCH_CONCURRENCY = 6;
 // Online, pages / RSC payloads / data are fetched fresh first; past this delay (slow or flaky
 // connection) the cached copy is served instead and the network answer still refreshes the cache.
-const NETWORK_TIMEOUT_MS = 4000;
+const NETWORK_TIMEOUT_MS = 2500;
+// After a request that failed or timed out (e.g. Wi-Fi without internet), cached copies are served
+// right away for this long instead of waiting again on every request; one good answer ends it.
+const NETWORK_BAD_MS = 30000;
+// A request whose answer was already served from the cache is given up after this long.
+const BACKGROUND_REFRESH_MS = 15000;
+let networkBadUntil = 0;
 
 // Pre-cached App Shell assets
 const PRECACHE_ASSETS = [
@@ -54,6 +60,28 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+/**
+ * Cached copy of a page or RSC payload. Downloaded packs come first: a pack holds one complete build
+ * (page, payloads and lazy chunks together), while the shell cache may hold a page of a newer deploy
+ * without the chunks it loads later. Exact keys only: `ignoreSearch` makes the browser scan the whole
+ * cache on every lookup, which is slow on phones.
+ */
+async function matchPackFirst(urls) {
+  const names = await caches.keys();
+  const ordered = [...names.filter((n) => n.startsWith(PACK_CACHE_PREFIX)), ...names.filter((n) => n === APP_SHELL_CACHE)];
+  for (const name of ordered) {
+    const cache = await caches.open(name);
+    for (const url of urls) {
+      const hit = await cache.match(url);
+      if (hit) return hit;
+    }
+  }
+  return null;
+}
+
+/** Static asset: the exact url first, the slow `ignoreSearch` scan only when that misses. */
+const matchAsset = async (request) => (await caches.match(request)) || caches.match(request, { ignoreSearch: true });
+
 /** Store a fresh response in every cache that already holds `cacheKey` (pack caches included), else the shell cache. */
 async function refreshCachedEverywhere(cacheKey, response) {
   const names = await caches.keys();
@@ -61,7 +89,7 @@ async function refreshCachedEverywhere(cacheKey, response) {
   for (const name of names) {
     if (name !== APP_SHELL_CACHE && !name.startsWith(PACK_CACHE_PREFIX)) continue;
     const cache = await caches.open(name);
-    if (await cache.match(cacheKey, { ignoreSearch: true })) {
+    if (await cache.match(cacheKey)) {
       await cache.put(cacheKey, response.clone());
       stored = true;
     }
@@ -75,7 +103,8 @@ async function refreshCachedEverywhere(cacheKey, response) {
 /**
  * Network first: a fresh copy (`no-cache` revalidates the HTTP cache, so a new deploy is never hidden
  * behind GitHub Pages' max-age) when online; the cached copy when offline, on a network error, a 5xx,
- * or after NETWORK_TIMEOUT_MS. `store` receives every 200 response, even one that arrives too late.
+ * or after NETWORK_TIMEOUT_MS. `store` receives every 200 response, even one that arrives too late; the
+ * page does not wait for it.
  */
 function networkFirst(event, request, { lookup, store, fallback }) {
   // A navigate-mode request cannot be re-issued with options; rebuild it (redirects stay manual,
@@ -84,14 +113,20 @@ function networkFirst(event, request, { lookup, store, fallback }) {
     request.mode === 'navigate'
       ? new Request(request.url, { cache: 'no-cache', credentials: request.credentials, redirect: 'manual' })
       : new Request(request, { cache: 'no-cache' });
-  const network = fetch(fresh).then(async (response) => {
-    if (response && response.status === 200) await store(response.clone()).catch(() => {});
-    return response;
-  });
-  event.waitUntil(network.catch(() => {}));
+  const aborter = new AbortController();
+  const network = fetch(fresh, { signal: aborter.signal });
+  event.waitUntil(
+    network
+      .then((response) => {
+        networkBadUntil = 0;
+        if (response && response.status === 200) return store(response.clone());
+      })
+      .catch(() => {})
+  );
 
   const fromCache = async () => (await lookup()) || fallback();
   if (self.navigator && self.navigator.onLine === false) return fromCache();
+  const giveUpLater = () => setTimeout(() => aborter.abort(), BACKGROUND_REFRESH_MS);
 
   return new Promise((resolve) => {
     let settled = false;
@@ -103,12 +138,25 @@ function networkFirst(event, request, { lookup, store, fallback }) {
     };
     const timer = setTimeout(async () => {
       // Too slow: answer from the cache if there is a copy, otherwise keep waiting for the network
-      const cached = await lookup();
-      if (cached) finish(cached);
+      const cached = settled ? null : await lookup();
+      if (!cached || settled) return;
+      networkBadUntil = Date.now() + NETWORK_BAD_MS;
+      finish(cached);
+      giveUpLater();
     }, NETWORK_TIMEOUT_MS);
+    if (Date.now() < networkBadUntil) {
+      lookup().then((cached) => {
+        if (!cached || settled) return;
+        finish(cached);
+        giveUpLater();
+      });
+    }
     network.then(
       async (response) => finish(response && response.status >= 500 ? (await lookup()) || response : response),
-      () => finish(fromCache())
+      () => {
+        if (!settled) networkBadUntil = Date.now() + NETWORK_BAD_MS;
+        finish(fromCache());
+      }
     );
   });
 }
@@ -134,7 +182,7 @@ self.addEventListener('fetch', (event) => {
     const cacheKey = `${url.origin}${url.pathname}`;
     event.respondWith(
       networkFirst(event, request, {
-        lookup: () => caches.match(cacheKey, { ignoreSearch: true }),
+        lookup: () => caches.match(cacheKey),
         store: (response) => refreshCachedEverywhere(cacheKey, response),
         fallback: () => new Response('', { status: 504, statusText: 'Offline Data Unavailable' }),
       })
@@ -170,7 +218,7 @@ self.addEventListener('fetch', (event) => {
             return networkResponse;
           })
           .catch(async () => {
-            const cachedResponse = await caches.match(request, { ignoreSearch: true });
+            const cachedResponse = await matchAsset(request);
             if (cachedResponse) return cachedResponse;
             if (request.destination === 'image' || url.pathname.match(/\.(png|jpg|jpeg|svg|webp)$/i)) {
               const iconFallback = (await caches.match('./icon.svg')) || (await caches.match('/icon.svg'));
@@ -184,7 +232,7 @@ self.addEventListener('fetch', (event) => {
 
     // Production: Cache First for instant performance
     event.respondWith(
-      caches.match(request, { ignoreSearch: true }).then((cachedResponse) => {
+      matchAsset(request).then((cachedResponse) => {
         if (cachedResponse) {
           return cachedResponse;
         }
@@ -216,7 +264,7 @@ self.addEventListener('fetch', (event) => {
     const cacheKey = `${url.origin}${url.pathname}`;
     event.respondWith(
       networkFirst(event, request, {
-        lookup: () => caches.match(cacheKey, { ignoreSearch: true }),
+        lookup: () => matchPackFirst([cacheKey]),
         store: (response) => caches.open(APP_SHELL_CACHE).then((cache) => cache.put(cacheKey, response)),
         // A non-OK response (not a network error) makes Next.js fall back to a full navigation
         // to the page URL with `/index.txt` stripped, which Strategy 3 can serve from cache.
@@ -228,18 +276,13 @@ self.addEventListener('fetch', (event) => {
 
   // Strategy 3: Navigation & HTML Pages -> Network First with Offline Fallback
   if (request.mode === 'navigate' || request.destination === 'document') {
-    // 1. Direct match with ignoreSearch, then trailing-slash/index.html variations
+    // 1. The route itself, then its trailing-slash / index.html variations; the query is ignored
     const findCachedPage = async () => {
-      const cachedRoute = await caches.match(request, { ignoreSearch: true });
-      if (cachedRoute) return cachedRoute;
-
-      const cleanPath = url.pathname;
-      const altPath = cleanPath.endsWith('/') ? cleanPath.slice(0, -1) : `${cleanPath}/`;
+      const page = `${url.origin}${url.pathname}`;
+      const slash = page.endsWith('/') ? page : `${page}/`;
       return (
-        (await caches.match(altPath, { ignoreSearch: true })) ||
-        (await caches.match(`${url.origin}${altPath}`, { ignoreSearch: true })) ||
-        (await caches.match(`${cleanPath}index.html`, { ignoreSearch: true })) ||
-        (await caches.match(`${url.origin}${cleanPath}index.html`, { ignoreSearch: true })) ||
+        (await matchPackFirst([page, slash, slash.slice(0, -1), `${slash}index.html`])) ||
+        (await caches.match(request, { ignoreSearch: true })) ||
         null
       );
     };
@@ -273,7 +316,7 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       networkFirst(event, request, {
         lookup: findCachedPage,
-        store: (response) => caches.open(APP_SHELL_CACHE).then((cache) => cache.put(request, response)),
+        store: (response) => caches.open(APP_SHELL_CACHE).then((cache) => cache.put(`${url.origin}${url.pathname}`, response)),
         fallback: offlineFallback,
       })
     );
@@ -380,6 +423,7 @@ async function cacheOfflinePack(partKey, urlsToCache, prune, sourceClient, runId
   const writtenKeys = run ? run.writtenKeys : new Set();
   const cachedChunks = run ? run.cachedChunks : new Set();
   let successful = 0;
+  let quotaExceeded = false;
 
   const put = async (key, response) => {
     const fullKey = new URL(key, self.location.href).href;
@@ -393,14 +437,9 @@ async function cacheOfflinePack(partKey, urlsToCache, prune, sourceClient, runId
     const response = await fetch(fullUrl, { cache: 'no-cache' });
     if (!response || response.status !== 200) throw new Error(`HTTP ${response && response.status}`);
 
+    // One copy per page, under its trailing-slash url: the lookup tries the other forms itself
     await put(fullUrl, response.clone());
     const pathname = new URL(fullUrl).pathname;
-    if (pathname.endsWith('/')) {
-      const noSlash = pathname.slice(0, -1);
-      if (noSlash) await put(noSlash, response.clone());
-    } else if (!pathname.includes('.')) {
-      await put(`${pathname}/`, response.clone());
-    }
 
     // If HTML route, discover and cache its static JS chunks and CSS stylesheets for seamless offline navigation
     if (pathname.endsWith('/') || pathname.endsWith('.html') || !pathname.includes('.')) {
@@ -438,6 +477,7 @@ async function cacheOfflinePack(partKey, urlsToCache, prune, sourceClient, runId
       } catch (e) {
         console.warn(`Failed to cache ${url} in offline pack ${partKey}:`, e);
         failedUrls.push(url);
+        if (e && e.name === 'QuotaExceededError') quotaExceeded = true;
       }
       post({
         type: 'OFFLINE_PACK_PROGRESS',
@@ -467,6 +507,7 @@ async function cacheOfflinePack(partKey, urlsToCache, prune, sourceClient, runId
     total,
     successful,
     failedUrls,
+    quotaExceeded,
     isFullSuccess: failedUrls.length === 0
   });
 }

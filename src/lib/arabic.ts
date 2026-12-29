@@ -18,6 +18,8 @@ export function normalizeArabicText(text: string): string {
   return text
     // Remove diacritics (tashkeel)
     .replace(/[\u064B-\u065F\u0670]/g, "")
+    // Remove invisible direction isolates (see bidi.ts)
+    .replace(/[\u2066-\u2069]/g, "")
     // Remove tatweel (kashida)
     .replace(/\u0640/g, "")
     // Normalize alifs

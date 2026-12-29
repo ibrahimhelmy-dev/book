@@ -3,6 +3,7 @@
 import { ChevronLeft, ChevronRight, Shuffle, Star, Volume2 } from "lucide-react";
 import type { GlossaryTerm } from "@/types";
 import type { ChapterMeta } from "./glossary-meta";
+import { lessonNo } from "@/lib/bidi";
 
 export interface FlashcardState {
   index: number;
@@ -69,7 +70,7 @@ export function GlossaryFlashcards({
         >
           <div className="flex items-center justify-between text-[11px] text-slate-400 border-b border-slate-800/60 pb-2">
             <span>
-              و{chapterMeta?.number || currentTerm.chapterId} • درس {currentTerm.lessonNumber}
+              و{chapterMeta?.number || currentTerm.chapterId} • درس {lessonNo(currentTerm.lessonNumber)}
             </span>
             <div className="flex items-center gap-1" onClick={(e) => e.stopPropagation()}>
               <button onClick={() => onToggleBookmark(currentTerm.id)} className="p-1 rounded text-slate-500 hover:text-amber-400">

@@ -4,6 +4,7 @@ import { memo } from "react";
 import { CheckCheck, Copy, Star, Volume2, VolumeX } from "lucide-react";
 import type { GlossaryTerm } from "@/types";
 import { getCategoryLabel } from "./glossary-meta";
+import { lessonNo } from "@/lib/bidi";
 
 export interface TermActions {
   onSpeak: (id: string, text: string, lang?: string) => void;
@@ -114,7 +115,7 @@ export const GlossaryTermCard = memo(function GlossaryTermCard({
         <div className="flex items-center gap-1.5">
           <span>و{chapterLabel}</span>
           <span>•</span>
-          <span>درس {term.lessonNumber}</span>
+          <span>درس {lessonNo(term.lessonNumber)}</span>
           {term.source?.primaryPage && (
             <>
               <span>•</span>
